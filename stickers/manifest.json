@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "baseUrl": "https://raw.githubusercontent.com/mestarious/Assets-/main/stickers",
+  "categories": [
+    {
+      "id": "icons",
+      "label": "Icons",
+      "stickers": [
+        { "id": "waveform_white",   "file": "icons/waveform_white.png",   "label": "Waveform" },
+        { "id": "waveform_gray",    "file": "icons/waveform_gray.png",    "label": "Waveform 2" },
+        { "id": "social_cta",       "file": "icons/social_cta.png",       "label": "Like · Comment · Share" },
+        { "id": "loading_spinner",  "file": "icons/loading_spinner.png",  "label": "Loading" },
+        { "id": "music_player",     "file": "icons/music_player.png",     "label": "Music Player" },
+        { "id": "subscribe_red",    "file": "icons/subscribe_red.png",    "label": "Subscribe (YT)" },
+        { "id": "like_circle",      "file": "icons/like_circle.png",      "label": "Like" },
+        { "id": "subscribe_simple", "file": "icons/subscribe_simple.png", "label": "Subscribe" },
+        { "id": "subscribed_pill",  "file": "icons/subscribed_pill.png",  "label": "Subscribed" },
+        { "id": "subscribe_yt",     "file": "icons/subscribe_yt.png",     "label": "Subscribe (logo)" },
+        { "id": "like_pink",        "file": "icons/like_pink.png",        "label": "Like (pink)" },
+        { "id": "bar_chart",        "file": "icons/bar_chart.png",        "label": "Equalizer" },
+        { "id": "share_comment",    "file": "icons/share_comment.png",    "label": "Share · Comment" },
+        { "id": "countdown_3",      "file": "icons/countdown_3.png",      "label": "Countdown" },
+        { "id": "music_card",       "file": "icons/music_card.png",       "label": "Now Playing" }
+      ]
+    }
+  ]
+}
