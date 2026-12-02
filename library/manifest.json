@@ -432,6 +432,86 @@
       "bytes": 5473,
       "license": "CC0-1.0",
       "creator": "Kenney"
+    },
+    {
+      "id": "jingle-07",
+      "name": "Music jingle 07",
+      "category": "audio",
+      "file": "audio/music-jingles/jingle-07.ogg",
+      "bytes": 22460,
+      "license": "CC0-1.0",
+      "creator": "Kenney",
+      "source": "https://kenney.nl/assets/music-jingles"
+    },
+    {
+      "id": "jingle-10",
+      "name": "Music jingle 10",
+      "category": "audio",
+      "file": "audio/music-jingles/jingle-10.ogg",
+      "bytes": 16151,
+      "license": "CC0-1.0",
+      "creator": "Kenney",
+      "source": "https://kenney.nl/assets/music-jingles"
+    },
+    {
+      "id": "jingle-14",
+      "name": "Music jingle 14",
+      "category": "audio",
+      "file": "audio/music-jingles/jingle-14.ogg",
+      "bytes": 20532,
+      "license": "CC0-1.0",
+      "creator": "Kenney",
+      "source": "https://kenney.nl/assets/music-jingles"
+    },
+    {
+      "id": "jingle-15",
+      "name": "Music jingle 15",
+      "category": "audio",
+      "file": "audio/music-jingles/jingle-15.ogg",
+      "bytes": 16113,
+      "license": "CC0-1.0",
+      "creator": "Kenney",
+      "source": "https://kenney.nl/assets/music-jingles"
+    },
+    {
+      "id": "footstep-00",
+      "name": "Footstep 00",
+      "category": "audio",
+      "file": "audio/rpg-audio/footstep-00.ogg",
+      "bytes": 9475,
+      "license": "CC0-1.0",
+      "creator": "Kenney",
+      "source": "https://kenney.nl/assets/rpg-audio"
+    },
+    {
+      "id": "footstep-02",
+      "name": "Footstep 02",
+      "category": "audio",
+      "file": "audio/rpg-audio/footstep-02.ogg",
+      "bytes": 9528,
+      "license": "CC0-1.0",
+      "creator": "Kenney",
+      "source": "https://kenney.nl/assets/rpg-audio"
+    },
+    {
+      "id": "footstep-06",
+      "name": "Footstep 06",
+      "category": "audio",
+      "file": "audio/rpg-audio/footstep-06.ogg",
+      "bytes": 9885,
+      "license": "CC0-1.0",
+      "creator": "Kenney",
+      "source": "https://kenney.nl/assets/rpg-audio"
+    },
+    {
+      "id": "footstep-09",
+      "name": "Footstep 09",
+      "category": "audio",
+      "file": "audio/rpg-audio/footstep-09.ogg",
+      "bytes": 9356,
+      "license": "CC0-1.0",
+      "creator": "Kenney",
+      "source": "https://kenney.nl/assets/rpg-audio"
     }
   ]
 }
