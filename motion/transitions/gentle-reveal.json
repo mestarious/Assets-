@@ -1,0 +1,1 @@
+{"name":"Gentle Reveal","ms":800,"exit":false,"frames":[{"t":0,"scale":0.95,"x":0,"y":0.08,"opacity":0},{"t":1000,"scale":1,"x":0,"y":0,"opacity":1}]}

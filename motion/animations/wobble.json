@@ -1,0 +1,1 @@
+{"name":"Wobble","ms":600,"exit":false,"frames":[{"t":0,"scale":1,"x":0,"y":0,"opacity":1},{"t":250,"scale":1,"x":-0.05,"y":0,"opacity":1},{"t":500,"scale":1,"x":0.05,"y":0,"opacity":1},{"t":750,"scale":1,"x":-0.025,"y":0,"opacity":1},{"t":1000,"scale":1,"x":0,"y":0,"opacity":1}]}

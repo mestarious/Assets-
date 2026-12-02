@@ -1,0 +1,1 @@
+{"name":"Bounce In","ms":650,"exit":false,"frames":[{"t":0,"scale":0.25,"x":0,"y":0,"opacity":0},{"t":500,"scale":1.15,"x":0,"y":0,"opacity":1},{"t":800,"scale":0.95,"x":0,"y":0,"opacity":1},{"t":1000,"scale":1,"x":0,"y":0,"opacity":1}]}

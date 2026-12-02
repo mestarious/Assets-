@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "slow-fade",
+      "name": "Slow Fade",
+      "category": "transitions",
+      "file": "motion/transitions/slow-fade.json",
+      "bytes": 187,
+      "license": "Original Catcut preset"
+    },
+    {
+      "id": "fade-from-black",
+      "name": "Fade from Black",
+      "category": "transitions",
+      "file": "motion/transitions/fade-from-black.json",
+      "bytes": 193,
+      "license": "Original Catcut preset"
+    },
+    {
+      "id": "slide-left",
+      "name": "Slide Left",
+      "category": "transitions",
+      "file": "motion/transitions/slide-left.json",
+      "bytes": 189,
+      "license": "Original Catcut preset"
+    },
+    {
+      "id": "slide-right",
+      "name": "Slide Right",
+      "category": "transitions",
+      "file": "motion/transitions/slide-right.json",
+      "bytes": 188,
+      "license": "Original Catcut preset"
+    },
+    {
+      "id": "slide-up",
+      "name": "Slide Up",
+      "category": "transitions",
+      "file": "motion/transitions/slide-up.json",
+      "bytes": 185,
+      "license": "Original Catcut preset"
+    },
+    {
+      "id": "slide-down",
+      "name": "Slide Down",
+      "category": "transitions",
+      "file": "motion/transitions/slide-down.json",
+      "bytes": 189,
+      "license": "Original Catcut preset"
+    },
+    {
+      "id": "zoom-in",
+      "name": "Zoom In",
+      "category": "transitions",
+      "file": "motion/transitions/zoom-in.json",
+      "bytes": 192,
+      "license": "Original Catcut preset"
+    },
+    {
+      "id": "zoom-out",
+      "name": "Zoom Out",
+      "category": "transitions",
+      "file": "motion/transitions/zoom-out.json",
+      "bytes": 191,
+      "license": "Original Catcut preset"
+    },
+    {
+      "id": "diagonal-sweep",
+      "name": "Diagonal Sweep",
+      "category": "transitions",
+      "file": "motion/transitions/diagonal-sweep.json",
+      "bytes": 202,
+      "license": "Original Catcut preset"
+    },
+    {
+      "id": "bounce-zoom",
+      "name": "Bounce Zoom",
+      "category": "transitions",
+      "file": "motion/transitions/bounce-zoom.json",
+      "bytes": 239,
+      "license": "Original Catcut preset"
+    },
+    {
+      "id": "soft-push",
+      "name": "Soft Push",
+      "category": "transitions",
+      "file": "motion/transitions/soft-push.json",
+      "bytes": 197,
+      "license": "Original Catcut preset"
+    },
+    {
+      "id": "quick-pop",
+      "name": "Quick Pop",
+      "category": "transitions",
+      "file": "motion/transitions/quick-pop.json",
+      "bytes": 190,
+      "license": "Original Catcut preset"
+    },
+    {
+      "id": "snap-zoom",
+      "name": "Snap Zoom",
+      "category": "transitions",
+      "file": "motion/transitions/snap-zoom.json",
+      "bytes": 191,
+      "license": "Original Catcut preset"
+    },
+    {
+      "id": "diagonal-left",
+      "name": "Diagonal Left",
+      "category": "transitions",
+      "file": "motion/transitions/diagonal-left.json",
+      "bytes": 149,
+      "license": "Original Catcut preset"
+    },
+    {
+      "id": "diagonal-right",
+      "name": "Diagonal Right",
+      "category": "transitions",
+      "file": "motion/transitions/diagonal-right.json",
+      "bytes": 150,
+      "license": "Original Catcut preset"
+    },
+    {
+      "id": "gentle-reveal",
+      "name": "Gentle Reveal",
+      "category": "transitions",
+      "file": "motion/transitions/gentle-reveal.json",
+      "bytes": 150,
+      "license": "Original Catcut preset"
+    },
+    {
+      "id": "spring-slide",
+      "name": "Spring Slide",
+      "category": "transitions",
+      "file": "motion/transitions/spring-slide.json",
+      "bytes": 191,
+      "license": "Original Catcut preset"
+    },
+    {
+      "id": "center-pop",
+      "name": "Center Pop",
+      "category": "transitions",
+      "file": "motion/transitions/center-pop.json",
+      "bytes": 191,
+      "license": "Original Catcut preset"
+    },
+    {
+      "id": "fade-in",
+      "name": "Fade In",
+      "category": "animations",
+      "file": "motion/animations/fade-in.json",
+      "bytes": 185,
+      "license": "Original Catcut preset"
+    },
+    {
+      "id": "rise-in",
+      "name": "Rise In",
+      "category": "animations",
+      "file": "motion/animations/rise-in.json",
+      "bytes": 192,
+      "license": "Original Catcut preset"
+    },
+    {
+      "id": "drop-in",
+      "name": "Drop In",
+      "category": "animations",
+      "file": "motion/animations/drop-in.json",
+      "bytes": 194,
+      "license": "Original Catcut preset"
+    },
+    {
+      "id": "fly-left",
+      "name": "Fly Left",
+      "category": "animations",
+      "file": "motion/animations/fly-left.json",
+      "bytes": 191,
+      "license": "Original Catcut preset"
+    },
+    {
+      "id": "fly-right",
+      "name": "Fly Right",
+      "category": "animations",
+      "file": "motion/animations/fly-right.json",
+      "bytes": 194,
+      "license": "Original Catcut preset"
+    },
+    {
+      "id": "zoom-in",
+      "name": "Zoom In",
+      "category": "animations",
+      "file": "motion/animations/zoom-in.json",
+      "bytes": 190,
+      "license": "Original Catcut preset"
+    },
+    {
+      "id": "bounce-in",
+      "name": "Bounce In",
+      "category": "animations",
+      "file": "motion/animations/bounce-in.json",
+      "bytes": 237,
+      "license": "Original Catcut preset"
+    },
+    {
+      "id": "pulse",
+      "name": "Pulse",
+      "category": "animations",
+      "file": "motion/animations/pulse.json",
+      "bytes": 182,
+      "license": "Original Catcut preset"
+    },
+    {
+      "id": "shake",
+      "name": "Shake",
+      "category": "animations",
+      "file": "motion/animations/shake.json",
+      "bytes": 330,
+      "license": "Original Catcut preset"
+    },
+    {
+      "id": "fade-out",
+      "name": "Fade Out",
+      "category": "animations",
+      "file": "motion/animations/fade-out.json",
+      "bytes": 184,
+      "license": "Original Catcut preset"
+    },
+    {
+      "id": "zoom-out",
+      "name": "Zoom Out",
+      "category": "animations",
+      "file": "motion/animations/zoom-out.json",
+      "bytes": 188,
+      "license": "Original Catcut preset"
+    },
+    {
+      "id": "slide-out",
+      "name": "Slide Out",
+      "category": "animations",
+      "file": "motion/animations/slide-out.json",
+      "bytes": 190,
+      "license": "Original Catcut preset"
+    },
+    {
+      "id": "float-up",
+      "name": "Float Up",
+      "category": "animations",
+      "file": "motion/animations/float-up.json",
+      "bytes": 187,
+      "license": "Original Catcut preset"
+    },
+    {
+      "id": "float-down",
+      "name": "Float Down",
+      "category": "animations",
+      "file": "motion/animations/float-down.json",
+      "bytes": 188,
+      "license": "Original Catcut preset"
+    },
+    {
+      "id": "wobble",
+      "name": "Wobble",
+      "category": "animations",
+      "file": "motion/animations/wobble.json",
+      "bytes": 281,
+      "license": "Original Catcut preset"
+    },
+    {
+      "id": "blink",
+      "name": "Blink",
+      "category": "animations",
+      "file": "motion/animations/blink.json",
+      "bytes": 272,
+      "license": "Original Catcut preset"
+    },
+    {
+      "id": "shrink-out",
+      "name": "Shrink Out",
+      "category": "animations",
+      "file": "motion/animations/shrink-out.json",
+      "bytes": 142,
+      "license": "Original Catcut preset"
+    },
+    {
+      "id": "rise-out",
+      "name": "Rise Out",
+      "category": "animations",
+      "file": "motion/animations/rise-out.json",
+      "bytes": 141,
+      "license": "Original Catcut preset"
+    }
+  ]
+}

@@ -344,6 +344,153 @@
           "opacity": 1
         }
       ]
+    },
+    {
+      "name": "Snap Zoom",
+      "ms": 220,
+      "exit": false,
+      "frames": [
+        {
+          "t": 0,
+          "scale": 1.8,
+          "x": 0,
+          "y": 0,
+          "opacity": 0.2
+        },
+        {
+          "t": 600,
+          "scale": 0.95,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        },
+        {
+          "t": 1000,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "name": "Diagonal Left",
+      "ms": 450,
+      "exit": false,
+      "frames": [
+        {
+          "t": 0,
+          "scale": 1,
+          "x": -0.9,
+          "y": 0.9,
+          "opacity": 1
+        },
+        {
+          "t": 1000,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "name": "Diagonal Right",
+      "ms": 450,
+      "exit": false,
+      "frames": [
+        {
+          "t": 0,
+          "scale": 1,
+          "x": 0.9,
+          "y": -0.9,
+          "opacity": 1
+        },
+        {
+          "t": 1000,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "name": "Gentle Reveal",
+      "ms": 800,
+      "exit": false,
+      "frames": [
+        {
+          "t": 0,
+          "scale": 0.95,
+          "x": 0,
+          "y": 0.08,
+          "opacity": 0
+        },
+        {
+          "t": 1000,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "name": "Spring Slide",
+      "ms": 600,
+      "exit": false,
+      "frames": [
+        {
+          "t": 0,
+          "scale": 1,
+          "x": 1,
+          "y": 0,
+          "opacity": 1
+        },
+        {
+          "t": 700,
+          "scale": 1,
+          "x": -0.08,
+          "y": 0,
+          "opacity": 1
+        },
+        {
+          "t": 1000,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "name": "Center Pop",
+      "ms": 400,
+      "exit": false,
+      "frames": [
+        {
+          "t": 0,
+          "scale": 0.15,
+          "x": 0,
+          "y": 0,
+          "opacity": 0
+        },
+        {
+          "t": 750,
+          "scale": 1.08,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        },
+        {
+          "t": 1000,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        }
+      ]
     }
   ],
   "animations": [
@@ -707,6 +854,188 @@
           "scale": 1,
           "x": 0.6,
           "y": 0,
+          "opacity": 0
+        }
+      ]
+    },
+    {
+      "name": "Float Up",
+      "ms": 800,
+      "exit": false,
+      "frames": [
+        {
+          "t": 0,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        },
+        {
+          "t": 500,
+          "scale": 1,
+          "x": 0,
+          "y": -0.08,
+          "opacity": 1
+        },
+        {
+          "t": 1000,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "name": "Float Down",
+      "ms": 800,
+      "exit": false,
+      "frames": [
+        {
+          "t": 0,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        },
+        {
+          "t": 500,
+          "scale": 1,
+          "x": 0,
+          "y": 0.08,
+          "opacity": 1
+        },
+        {
+          "t": 1000,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "name": "Wobble",
+      "ms": 600,
+      "exit": false,
+      "frames": [
+        {
+          "t": 0,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        },
+        {
+          "t": 250,
+          "scale": 1,
+          "x": -0.05,
+          "y": 0,
+          "opacity": 1
+        },
+        {
+          "t": 500,
+          "scale": 1,
+          "x": 0.05,
+          "y": 0,
+          "opacity": 1
+        },
+        {
+          "t": 750,
+          "scale": 1,
+          "x": -0.025,
+          "y": 0,
+          "opacity": 1
+        },
+        {
+          "t": 1000,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "name": "Blink",
+      "ms": 500,
+      "exit": false,
+      "frames": [
+        {
+          "t": 0,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        },
+        {
+          "t": 250,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 0.2
+        },
+        {
+          "t": 500,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        },
+        {
+          "t": 750,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 0.2
+        },
+        {
+          "t": 1000,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "name": "Shrink Out",
+      "ms": 500,
+      "exit": true,
+      "frames": [
+        {
+          "t": 0,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        },
+        {
+          "t": 1000,
+          "scale": 0.1,
+          "x": 0,
+          "y": 0,
+          "opacity": 0
+        }
+      ]
+    },
+    {
+      "name": "Rise Out",
+      "ms": 550,
+      "exit": true,
+      "frames": [
+        {
+          "t": 0,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        },
+        {
+          "t": 1000,
+          "scale": 1,
+          "x": 0,
+          "y": -0.4,
           "opacity": 0
         }
       ]

@@ -1,0 +1,1 @@
+{"name":"Blink","ms":500,"exit":false,"frames":[{"t":0,"scale":1,"x":0,"y":0,"opacity":1},{"t":250,"scale":1,"x":0,"y":0,"opacity":0.2},{"t":500,"scale":1,"x":0,"y":0,"opacity":1},{"t":750,"scale":1,"x":0,"y":0,"opacity":0.2},{"t":1000,"scale":1,"x":0,"y":0,"opacity":1}]}

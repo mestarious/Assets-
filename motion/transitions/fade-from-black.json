@@ -1,0 +1,1 @@
+{"name":"Fade from Black","ms":450,"exit":false,"frames":[{"t":0,"scale":1,"x":0,"y":0,"opacity":0},{"t":450,"scale":1,"x":0,"y":0,"opacity":0.75},{"t":1000,"scale":1,"x":0,"y":0,"opacity":1}]}
