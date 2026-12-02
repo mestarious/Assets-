@@ -1,0 +1,715 @@
+{
+  "version": 1,
+  "source": "https://github.com/animate-css/animate.css/tree/3.7.2",
+  "transitions": [
+    {
+      "name": "Slow Fade",
+      "ms": 850,
+      "exit": false,
+      "frames": [
+        {
+          "t": 0,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 0
+        },
+        {
+          "t": 450,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 0.75
+        },
+        {
+          "t": 1000,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "name": "Fade from Black",
+      "ms": 450,
+      "exit": false,
+      "frames": [
+        {
+          "t": 0,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 0
+        },
+        {
+          "t": 450,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 0.75
+        },
+        {
+          "t": 1000,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "name": "Slide Left",
+      "ms": 450,
+      "exit": false,
+      "frames": [
+        {
+          "t": 0,
+          "scale": 1,
+          "x": -1,
+          "y": 0,
+          "opacity": 1
+        },
+        {
+          "t": 550,
+          "scale": 1,
+          "x": -0.2,
+          "y": 0,
+          "opacity": 1
+        },
+        {
+          "t": 1000,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "name": "Slide Right",
+      "ms": 450,
+      "exit": false,
+      "frames": [
+        {
+          "t": 0,
+          "scale": 1,
+          "x": 1,
+          "y": 0,
+          "opacity": 1
+        },
+        {
+          "t": 550,
+          "scale": 1,
+          "x": 0.2,
+          "y": 0,
+          "opacity": 1
+        },
+        {
+          "t": 1000,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "name": "Slide Up",
+      "ms": 450,
+      "exit": false,
+      "frames": [
+        {
+          "t": 0,
+          "scale": 1,
+          "x": 0,
+          "y": 1,
+          "opacity": 1
+        },
+        {
+          "t": 550,
+          "scale": 1,
+          "x": 0,
+          "y": 0.2,
+          "opacity": 1
+        },
+        {
+          "t": 1000,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "name": "Slide Down",
+      "ms": 450,
+      "exit": false,
+      "frames": [
+        {
+          "t": 0,
+          "scale": 1,
+          "x": 0,
+          "y": -1,
+          "opacity": 1
+        },
+        {
+          "t": 550,
+          "scale": 1,
+          "x": 0,
+          "y": -0.2,
+          "opacity": 1
+        },
+        {
+          "t": 1000,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "name": "Zoom In",
+      "ms": 500,
+      "exit": false,
+      "frames": [
+        {
+          "t": 0,
+          "scale": 0.65,
+          "x": 0,
+          "y": 0,
+          "opacity": 0
+        },
+        {
+          "t": 450,
+          "scale": 0.895,
+          "x": 0,
+          "y": 0,
+          "opacity": 0.75
+        },
+        {
+          "t": 1000,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "name": "Zoom Out",
+      "ms": 500,
+      "exit": false,
+      "frames": [
+        {
+          "t": 0,
+          "scale": 1.5,
+          "x": 0,
+          "y": 0,
+          "opacity": 0
+        },
+        {
+          "t": 450,
+          "scale": 1.15,
+          "x": 0,
+          "y": 0,
+          "opacity": 0.75
+        },
+        {
+          "t": 1000,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "name": "Diagonal Sweep",
+      "ms": 500,
+      "exit": false,
+      "frames": [
+        {
+          "t": 0,
+          "scale": 1,
+          "x": 0.8,
+          "y": 0.8,
+          "opacity": 0
+        },
+        {
+          "t": 450,
+          "scale": 1,
+          "x": 0.24,
+          "y": 0.24,
+          "opacity": 0.75
+        },
+        {
+          "t": 1000,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "name": "Bounce Zoom",
+      "ms": 650,
+      "exit": false,
+      "frames": [
+        {
+          "t": 0,
+          "scale": 0.45,
+          "x": 0,
+          "y": 0,
+          "opacity": 0
+        },
+        {
+          "t": 550,
+          "scale": 1.12,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        },
+        {
+          "t": 800,
+          "scale": 0.97,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        },
+        {
+          "t": 1000,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "name": "Soft Push",
+      "ms": 500,
+      "exit": false,
+      "frames": [
+        {
+          "t": 0,
+          "scale": 1.15,
+          "x": 0.7,
+          "y": 0,
+          "opacity": 0.3
+        },
+        {
+          "t": 600,
+          "scale": 1.03,
+          "x": 0.12,
+          "y": 0,
+          "opacity": 1
+        },
+        {
+          "t": 1000,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "name": "Quick Pop",
+      "ms": 250,
+      "exit": false,
+      "frames": [
+        {
+          "t": 0,
+          "scale": 0.85,
+          "x": 0,
+          "y": 0,
+          "opacity": 0
+        },
+        {
+          "t": 650,
+          "scale": 1.06,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        },
+        {
+          "t": 1000,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        }
+      ]
+    }
+  ],
+  "animations": [
+    {
+      "name": "Fade In",
+      "ms": 500,
+      "exit": false,
+      "frames": [
+        {
+          "t": 0,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 0
+        },
+        {
+          "t": 450,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 0.75
+        },
+        {
+          "t": 1000,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "name": "Rise In",
+      "ms": 550,
+      "exit": false,
+      "frames": [
+        {
+          "t": 0,
+          "scale": 1,
+          "x": 0,
+          "y": 0.22,
+          "opacity": 0
+        },
+        {
+          "t": 450,
+          "scale": 1,
+          "x": 0,
+          "y": 0.066,
+          "opacity": 0.75
+        },
+        {
+          "t": 1000,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "name": "Drop In",
+      "ms": 550,
+      "exit": false,
+      "frames": [
+        {
+          "t": 0,
+          "scale": 1,
+          "x": 0,
+          "y": -0.22,
+          "opacity": 0
+        },
+        {
+          "t": 450,
+          "scale": 1,
+          "x": 0,
+          "y": -0.066,
+          "opacity": 0.75
+        },
+        {
+          "t": 1000,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "name": "Fly Left",
+      "ms": 500,
+      "exit": false,
+      "frames": [
+        {
+          "t": 0,
+          "scale": 1,
+          "x": 0.5,
+          "y": 0,
+          "opacity": 0
+        },
+        {
+          "t": 450,
+          "scale": 1,
+          "x": 0.15,
+          "y": 0,
+          "opacity": 0.75
+        },
+        {
+          "t": 1000,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "name": "Fly Right",
+      "ms": 500,
+      "exit": false,
+      "frames": [
+        {
+          "t": 0,
+          "scale": 1,
+          "x": -0.5,
+          "y": 0,
+          "opacity": 0
+        },
+        {
+          "t": 450,
+          "scale": 1,
+          "x": -0.15,
+          "y": 0,
+          "opacity": 0.75
+        },
+        {
+          "t": 1000,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "name": "Zoom In",
+      "ms": 500,
+      "exit": false,
+      "frames": [
+        {
+          "t": 0,
+          "scale": 0.3,
+          "x": 0,
+          "y": 0,
+          "opacity": 0
+        },
+        {
+          "t": 450,
+          "scale": 0.79,
+          "x": 0,
+          "y": 0,
+          "opacity": 0.75
+        },
+        {
+          "t": 1000,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "name": "Bounce In",
+      "ms": 650,
+      "exit": false,
+      "frames": [
+        {
+          "t": 0,
+          "scale": 0.25,
+          "x": 0,
+          "y": 0,
+          "opacity": 0
+        },
+        {
+          "t": 500,
+          "scale": 1.15,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        },
+        {
+          "t": 800,
+          "scale": 0.95,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        },
+        {
+          "t": 1000,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "name": "Pulse",
+      "ms": 650,
+      "exit": false,
+      "frames": [
+        {
+          "t": 0,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        },
+        {
+          "t": 500,
+          "scale": 1.2,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        },
+        {
+          "t": 1000,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "name": "Shake",
+      "ms": 450,
+      "exit": false,
+      "frames": [
+        {
+          "t": 0,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        },
+        {
+          "t": 200,
+          "scale": 1,
+          "x": -0.035,
+          "y": 0,
+          "opacity": 1
+        },
+        {
+          "t": 400,
+          "scale": 1,
+          "x": 0.035,
+          "y": 0,
+          "opacity": 1
+        },
+        {
+          "t": 600,
+          "scale": 1,
+          "x": -0.025,
+          "y": 0,
+          "opacity": 1
+        },
+        {
+          "t": 800,
+          "scale": 1,
+          "x": 0.015,
+          "y": 0,
+          "opacity": 1
+        },
+        {
+          "t": 1000,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "name": "Fade Out",
+      "ms": 500,
+      "exit": true,
+      "frames": [
+        {
+          "t": 0,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        },
+        {
+          "t": 600,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 0.4
+        },
+        {
+          "t": 1000,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 0
+        }
+      ]
+    },
+    {
+      "name": "Zoom Out",
+      "ms": 500,
+      "exit": true,
+      "frames": [
+        {
+          "t": 0,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        },
+        {
+          "t": 500,
+          "scale": 0.8,
+          "x": 0,
+          "y": 0,
+          "opacity": 0.8
+        },
+        {
+          "t": 1000,
+          "scale": 0.3,
+          "x": 0,
+          "y": 0,
+          "opacity": 0
+        }
+      ]
+    },
+    {
+      "name": "Slide Out",
+      "ms": 500,
+      "exit": true,
+      "frames": [
+        {
+          "t": 0,
+          "scale": 1,
+          "x": 0,
+          "y": 0,
+          "opacity": 1
+        },
+        {
+          "t": 500,
+          "scale": 1,
+          "x": 0.12,
+          "y": 0,
+          "opacity": 0.8
+        },
+        {
+          "t": 1000,
+          "scale": 1,
+          "x": 0.6,
+          "y": 0,
+          "opacity": 0
+        }
+      ]
+    }
+  ]
+}
