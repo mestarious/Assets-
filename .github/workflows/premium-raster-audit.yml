@@ -1,0 +1,28 @@
+name: Premium animation raster audit
+on:
+  push:
+    paths:
+      - tools/render_audit_premium.py
+      - .github/workflows/premium-raster-audit.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  raster-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install cairosvg pillow
+      - run: python3 tools/render_audit_premium.py
+      - name: Publish audit and preview sheets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add library/premium-render-audit.json quality-previews
+          if ! git diff --cached --quiet; then
+            git commit -m "Verify alpha and motion in all premium animation reference renders"
+            git push origin HEAD
+          fi
