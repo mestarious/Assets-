@@ -360,6 +360,78 @@
       "bytes": 6317,
       "license": "CC0-1.0",
       "creator": "Kenney"
+    },
+    {
+      "id": "bong_001",
+      "name": "bong 001",
+      "category": "audio",
+      "file": "audio/kenney/bong_001.ogg",
+      "bytes": 4848,
+      "license": "CC0-1.0",
+      "creator": "Kenney"
+    },
+    {
+      "id": "open_001",
+      "name": "open 001",
+      "category": "audio",
+      "file": "audio/kenney/open_001.ogg",
+      "bytes": 9834,
+      "license": "CC0-1.0",
+      "creator": "Kenney"
+    },
+    {
+      "id": "close_001",
+      "name": "close 001",
+      "category": "audio",
+      "file": "audio/kenney/close_001.ogg",
+      "bytes": 9915,
+      "license": "CC0-1.0",
+      "creator": "Kenney"
+    },
+    {
+      "id": "tick_001",
+      "name": "tick 001",
+      "category": "audio",
+      "file": "audio/kenney/tick_001.ogg",
+      "bytes": 4497,
+      "license": "CC0-1.0",
+      "creator": "Kenney"
+    },
+    {
+      "id": "toggle_001",
+      "name": "toggle 001",
+      "category": "audio",
+      "file": "audio/kenney/toggle_001.ogg",
+      "bytes": 7369,
+      "license": "CC0-1.0",
+      "creator": "Kenney"
+    },
+    {
+      "id": "switch_001",
+      "name": "switch 001",
+      "category": "audio",
+      "file": "audio/kenney/switch_001.ogg",
+      "bytes": 6753,
+      "license": "CC0-1.0",
+      "creator": "Kenney"
+    },
+    {
+      "id": "confirmation_002",
+      "name": "confirmation 002",
+      "category": "audio",
+      "file": "audio/kenney/confirmation_002.ogg",
+      "bytes": 14169,
+      "license": "CC0-1.0",
+      "creator": "Kenney"
+    },
+    {
+      "id": "glitch_002",
+      "name": "glitch 002",
+      "category": "audio",
+      "file": "audio/kenney/glitch_002.ogg",
+      "bytes": 5473,
+      "license": "CC0-1.0",
+      "creator": "Kenney"
     }
   ]
 }
