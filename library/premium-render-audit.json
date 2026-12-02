@@ -1,0 +1,3508 @@
+{
+  "count": 500,
+  "sampledFrames": 4000,
+  "minimumFullyTransparentFraction": 0.8297,
+  "renderer": "SVG reference rasterizer; Android may differ",
+  "items": [
+    {
+      "file": "animated/premium/social/social-01-follow-me.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8661
+    },
+    {
+      "file": "animated/premium/social/social-02-like-share.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9127
+    },
+    {
+      "file": "animated/premium/social/social-03-new-post.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8977
+    },
+    {
+      "file": "animated/premium/social/social-04-going-viral.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8439
+    },
+    {
+      "file": "animated/premium/social/social-05-link-in-bio.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8893
+    },
+    {
+      "file": "animated/premium/social/social-06-subscribe.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8954
+    },
+    {
+      "file": "animated/premium/social/social-07-comment-below.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8574
+    },
+    {
+      "file": "animated/premium/social/social-08-save-this.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9179
+    },
+    {
+      "file": "animated/premium/social/social-09-share-the-love.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9408
+    },
+    {
+      "file": "animated/premium/social/social-10-story-time.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8886
+    },
+    {
+      "file": "animated/premium/social/social-11-repost.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9408
+    },
+    {
+      "file": "animated/premium/social/social-12-trending-now.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9115
+    },
+    {
+      "file": "animated/premium/social/social-13-watch-next.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8918
+    },
+    {
+      "file": "animated/premium/social/social-14-new-reel.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8439
+    },
+    {
+      "file": "animated/premium/social/social-15-live-now.json",
+      "frames": 8,
+      "visibleFrames": 8,
+      "distinctVisibleFrames": 7,
+      "minimumFullyTransparentFraction": 0.9068
+    },
+    {
+      "file": "animated/premium/social/social-16-thank-you.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8866
+    },
+    {
+      "file": "animated/premium/social/social-17-stay-tuned.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9177
+    },
+    {
+      "file": "animated/premium/social/social-18-dm-me.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9053
+    },
+    {
+      "file": "animated/premium/social/social-19-hit-the-bell.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8439
+    },
+    {
+      "file": "animated/premium/social/social-20-creator-mode.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8845
+    },
+    {
+      "file": "animated/premium/social/social-21-for-you.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9082
+    },
+    {
+      "file": "animated/premium/social/social-22-join-us.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9339
+    },
+    {
+      "file": "animated/premium/social/social-23-swipe-up.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9465
+    },
+    {
+      "file": "animated/premium/social/social-24-new-drop.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8434
+    },
+    {
+      "file": "animated/premium/social/social-25-let-s-connect.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8856
+    },
+    {
+      "file": "animated/premium/christmas/christmas-01-merry-christmas.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9331
+    },
+    {
+      "file": "animated/premium/christmas/christmas-02-ho-ho-ho.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8879
+    },
+    {
+      "file": "animated/premium/christmas/christmas-03-let-it-snow.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9292
+    },
+    {
+      "file": "animated/premium/christmas/christmas-04-joy-to-all.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9394
+    },
+    {
+      "file": "animated/premium/christmas/christmas-05-santa-season.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8434
+    },
+    {
+      "file": "animated/premium/christmas/christmas-06-holiday-magic.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9288
+    },
+    {
+      "file": "animated/premium/christmas/christmas-07-winter-wishes.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9173
+    },
+    {
+      "file": "animated/premium/christmas/christmas-08-jingle-bells.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9157
+    },
+    {
+      "file": "animated/premium/christmas/christmas-09-christmas-eve.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9071
+    },
+    {
+      "file": "animated/premium/christmas/christmas-10-festive-cheer.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8435
+    },
+    {
+      "file": "animated/premium/christmas/christmas-11-warm-wishes.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9214
+    },
+    {
+      "file": "animated/premium/christmas/christmas-12-snow-day.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9288
+    },
+    {
+      "file": "animated/premium/christmas/christmas-13-deck-the-halls.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9101
+    },
+    {
+      "file": "animated/premium/christmas/christmas-14-peace-joy.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9318
+    },
+    {
+      "file": "animated/premium/christmas/christmas-15-gift-time.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8441
+    },
+    {
+      "file": "animated/premium/christmas/christmas-16-cozy-christmas.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9228
+    },
+    {
+      "file": "animated/premium/christmas/christmas-17-holiday-spirit.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8986
+    },
+    {
+      "file": "animated/premium/christmas/christmas-18-sweet-season.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9113
+    },
+    {
+      "file": "animated/premium/christmas/christmas-19-christmas-star.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9227
+    },
+    {
+      "file": "animated/premium/christmas/christmas-20-under-the-tree.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8441
+    },
+    {
+      "file": "animated/premium/christmas/christmas-21-merry-bright.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9354
+    },
+    {
+      "file": "animated/premium/christmas/christmas-22-noel.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9221
+    },
+    {
+      "file": "animated/premium/christmas/christmas-23-season-s-greetings.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8723
+    },
+    {
+      "file": "animated/premium/christmas/christmas-24-christmas-countdown.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8754
+    },
+    {
+      "file": "animated/premium/christmas/christmas-25-happy-holidays.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8441
+    },
+    {
+      "file": "animated/premium/eid/eid-01-eid-mubarak.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9248
+    },
+    {
+      "file": "animated/premium/eid/eid-02-eid-al-fitr.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9413
+    },
+    {
+      "file": "animated/premium/eid/eid-03-eid-al-adha.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8667
+    },
+    {
+      "file": "animated/premium/eid/eid-04-blessed-eid.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.909
+    },
+    {
+      "file": "animated/premium/eid/eid-05-eid-greetings.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9243
+    },
+    {
+      "file": "animated/premium/eid/eid-06-eid-joy.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9539
+    },
+    {
+      "file": "animated/premium/eid/eid-07-eid-wishes.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9279
+    },
+    {
+      "file": "animated/premium/eid/eid-08-peace-blessings.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.892
+    },
+    {
+      "file": "animated/premium/eid/eid-09-eid-celebration.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9204
+    },
+    {
+      "file": "animated/premium/eid/eid-10-eid-gifts.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8899
+    },
+    {
+      "file": "animated/premium/eid/eid-11-family-time.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.927
+    },
+    {
+      "file": "animated/premium/eid/eid-12-eid-feast.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9348
+    },
+    {
+      "file": "animated/premium/eid/eid-13-eid-night.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9089
+    },
+    {
+      "file": "animated/premium/eid/eid-14-golden-crescent.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9041
+    },
+    {
+      "file": "animated/premium/eid/eid-15-eid-sparkle.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9311
+    },
+    {
+      "file": "animated/premium/eid/eid-16-eid-memories.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9047
+    },
+    {
+      "file": "animated/premium/eid/eid-17-eid-morning.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9342
+    },
+    {
+      "file": "animated/premium/eid/eid-18-happy-eid.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9001
+    },
+    {
+      "file": "animated/premium/eid/eid-19-eid-together.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9107
+    },
+    {
+      "file": "animated/premium/eid/eid-20-eid-smiles.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9112
+    },
+    {
+      "file": "animated/premium/eid/eid-21-festive-lantern.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9138
+    },
+    {
+      "file": "animated/premium/eid/eid-22-eid-moments.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9214
+    },
+    {
+      "file": "animated/premium/eid/eid-23-eid-blessings.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9194
+    },
+    {
+      "file": "animated/premium/eid/eid-24-eid-day.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9011
+    },
+    {
+      "file": "animated/premium/eid/eid-25-joyful-eid.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9377
+    },
+    {
+      "file": "animated/premium/ramadan/ramadan-01-ramadan-mubarak.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9061
+    },
+    {
+      "file": "animated/premium/ramadan/ramadan-02-ramadan-kareem.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9063
+    },
+    {
+      "file": "animated/premium/ramadan/ramadan-03-iftar-time.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9346
+    },
+    {
+      "file": "animated/premium/ramadan/ramadan-04-suhoor-time.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9008
+    },
+    {
+      "file": "animated/premium/ramadan/ramadan-05-blessed-month.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8855
+    },
+    {
+      "file": "animated/premium/ramadan/ramadan-06-peaceful-nights.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9105
+    },
+    {
+      "file": "animated/premium/ramadan/ramadan-07-ramadan-nights.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9202
+    },
+    {
+      "file": "animated/premium/ramadan/ramadan-08-golden-lantern.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9279
+    },
+    {
+      "file": "animated/premium/ramadan/ramadan-09-crescent-moon.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8943
+    },
+    {
+      "file": "animated/premium/ramadan/ramadan-10-family-iftar.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8944
+    },
+    {
+      "file": "animated/premium/ramadan/ramadan-11-gratitude.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9189
+    },
+    {
+      "file": "animated/premium/ramadan/ramadan-12-kindness.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9166
+    },
+    {
+      "file": "animated/premium/ramadan/ramadan-13-reflection.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9305
+    },
+    {
+      "file": "animated/premium/ramadan/ramadan-14-ramadan-countdown.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.849
+    },
+    {
+      "file": "animated/premium/ramadan/ramadan-15-ramadan-journey.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8819
+    },
+    {
+      "file": "animated/premium/ramadan/ramadan-16-sharing-caring.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9094
+    },
+    {
+      "file": "animated/premium/ramadan/ramadan-17-evening-glow.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9275
+    },
+    {
+      "file": "animated/premium/ramadan/ramadan-18-ramadan-wishes.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.925
+    },
+    {
+      "file": "animated/premium/ramadan/ramadan-19-ramadan-moments.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8433
+    },
+    {
+      "file": "animated/premium/ramadan/ramadan-20-new-moon.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9176
+    },
+    {
+      "file": "animated/premium/ramadan/ramadan-21-blessings.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.943
+    },
+    {
+      "file": "animated/premium/ramadan/ramadan-22-ramadan-peace.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9176
+    },
+    {
+      "file": "animated/premium/ramadan/ramadan-23-iftar-together.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9249
+    },
+    {
+      "file": "animated/premium/ramadan/ramadan-24-lantern-lights.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8894
+    },
+    {
+      "file": "animated/premium/ramadan/ramadan-25-month-of-mercy.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9023
+    },
+    {
+      "file": "animated/premium/birthday/birthday-01-happy-birthday.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8794
+    },
+    {
+      "file": "animated/premium/birthday/birthday-02-make-a-wish.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9382
+    },
+    {
+      "file": "animated/premium/birthday/birthday-03-birthday-vibes.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9188
+    },
+    {
+      "file": "animated/premium/birthday/birthday-04-party-time.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9441
+    },
+    {
+      "file": "animated/premium/birthday/birthday-05-cake-day.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9022
+    },
+    {
+      "file": "animated/premium/birthday/birthday-06-birthday-queen.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8795
+    },
+    {
+      "file": "animated/premium/birthday/birthday-07-birthday-king.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.915
+    },
+    {
+      "file": "animated/premium/birthday/birthday-08-surprise.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9189
+    },
+    {
+      "file": "animated/premium/birthday/birthday-09-another-year.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.925
+    },
+    {
+      "file": "animated/premium/birthday/birthday-10-best-day-ever.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9198
+    },
+    {
+      "file": "animated/premium/birthday/birthday-11-birthday-glow.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8816
+    },
+    {
+      "file": "animated/premium/birthday/birthday-12-cheers-to-you.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9374
+    },
+    {
+      "file": "animated/premium/birthday/birthday-13-celebrate-you.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9188
+    },
+    {
+      "file": "animated/premium/birthday/birthday-14-birthday-bash.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9254
+    },
+    {
+      "file": "animated/premium/birthday/birthday-15-sweet-wishes.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8947
+    },
+    {
+      "file": "animated/premium/birthday/birthday-16-big-day.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8913
+    },
+    {
+      "file": "animated/premium/birthday/birthday-17-party-on.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9482
+    },
+    {
+      "file": "animated/premium/birthday/birthday-18-birthday-star.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9314
+    },
+    {
+      "file": "animated/premium/birthday/birthday-19-wish-big.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.949
+    },
+    {
+      "file": "animated/premium/birthday/birthday-20-confetti-time.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9198
+    },
+    {
+      "file": "animated/premium/birthday/birthday-21-birthday-love.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8831
+    },
+    {
+      "file": "animated/premium/birthday/birthday-22-a-year-wiser.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8905
+    },
+    {
+      "file": "animated/premium/birthday/birthday-23-happy-moments.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8945
+    },
+    {
+      "file": "animated/premium/birthday/birthday-24-birthday-countdown.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9253
+    },
+    {
+      "file": "animated/premium/birthday/birthday-25-birthday-memories.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.841
+    },
+    {
+      "file": "animated/premium/new-year/new-year-01-happy-new-year.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8438
+    },
+    {
+      "file": "animated/premium/new-year/new-year-02-new-beginnings.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8751
+    },
+    {
+      "file": "animated/premium/new-year/new-year-03-countdown.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8996
+    },
+    {
+      "file": "animated/premium/new-year/new-year-04-hello-new-year.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9296
+    },
+    {
+      "file": "animated/premium/new-year/new-year-05-midnight-magic.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9232
+    },
+    {
+      "file": "animated/premium/new-year/new-year-06-fresh-start.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8436
+    },
+    {
+      "file": "animated/premium/new-year/new-year-07-cheers.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8975
+    },
+    {
+      "file": "animated/premium/new-year/new-year-08-new-chapter.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8885
+    },
+    {
+      "file": "animated/premium/new-year/new-year-09-new-goals.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9159
+    },
+    {
+      "file": "animated/premium/new-year/new-year-10-golden-night.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9267
+    },
+    {
+      "file": "animated/premium/new-year/new-year-11-make-it-count.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8432
+    },
+    {
+      "file": "animated/premium/new-year/new-year-12-year-in-review.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8824
+    },
+    {
+      "file": "animated/premium/new-year/new-year-13-goodbye-old-year.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9353
+    },
+    {
+      "file": "animated/premium/new-year/new-year-14-new-adventures.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8996
+    },
+    {
+      "file": "animated/premium/new-year/new-year-15-celebrate-tonight.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9372
+    },
+    {
+      "file": "animated/premium/new-year/new-year-16-fireworks.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8431
+    },
+    {
+      "file": "animated/premium/new-year/new-year-17-bright-future.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8842
+    },
+    {
+      "file": "animated/premium/new-year/new-year-18-new-memories.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.887
+    },
+    {
+      "file": "animated/premium/new-year/new-year-19-new-energy.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9385
+    },
+    {
+      "file": "animated/premium/new-year/new-year-20-dream-big.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9433
+    },
+    {
+      "file": "animated/premium/new-year/new-year-21-new-year-vibes.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8439
+    },
+    {
+      "file": "animated/premium/new-year/new-year-22-midnight-glow.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8804
+    },
+    {
+      "file": "animated/premium/new-year/new-year-23-fresh-page.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8919
+    },
+    {
+      "file": "animated/premium/new-year/new-year-24-new-year-wishes.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8935
+    },
+    {
+      "file": "animated/premium/new-year/new-year-25-here-we-go.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9451
+    },
+    {
+      "file": "animated/premium/love/love-01-love-you.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9187
+    },
+    {
+      "file": "animated/premium/love/love-02-with-love.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8412
+    },
+    {
+      "file": "animated/premium/love/love-03-forever.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8932
+    },
+    {
+      "file": "animated/premium/love/love-04-be-mine.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9236
+    },
+    {
+      "file": "animated/premium/love/love-05-sweetheart.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9227
+    },
+    {
+      "file": "animated/premium/love/love-06-love-notes.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9007
+    },
+    {
+      "file": "animated/premium/love/love-07-true-love.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8411
+    },
+    {
+      "file": "animated/premium/love/love-08-together.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.889
+    },
+    {
+      "file": "animated/premium/love/love-09-my-person.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9236
+    },
+    {
+      "file": "animated/premium/love/love-10-love-wins.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9303
+    },
+    {
+      "file": "animated/premium/love/love-11-hugs-kisses.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9001
+    },
+    {
+      "file": "animated/premium/love/love-12-heartfelt.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8398
+    },
+    {
+      "file": "animated/premium/love/love-13-you-me.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8958
+    },
+    {
+      "file": "animated/premium/love/love-14-anniversary.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.89
+    },
+    {
+      "file": "animated/premium/love/love-15-love-story.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9129
+    },
+    {
+      "file": "animated/premium/love/love-16-all-my-love.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9103
+    },
+    {
+      "file": "animated/premium/love/love-17-special-someone.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8392
+    },
+    {
+      "file": "animated/premium/love/love-18-valentine-wishes.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8729
+    },
+    {
+      "file": "animated/premium/love/love-19-date-night.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9399
+    },
+    {
+      "file": "animated/premium/love/love-20-sweet-moments.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8958
+    },
+    {
+      "file": "animated/premium/love/love-21-love-spark.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9325
+    },
+    {
+      "file": "animated/premium/love/love-22-from-the-heart.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8396
+    },
+    {
+      "file": "animated/premium/love/love-23-always.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8946
+    },
+    {
+      "file": "animated/premium/love/love-24-love-letter.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9073
+    },
+    {
+      "file": "animated/premium/love/love-25-happy-hearts.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9184
+    },
+    {
+      "file": "animated/premium/travel/travel-01-adventure-awaits.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.883
+    },
+    {
+      "file": "animated/premium/travel/travel-02-let-s-go.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9519
+    },
+    {
+      "file": "animated/premium/travel/travel-03-travel-diary.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8416
+    },
+    {
+      "file": "animated/premium/travel/travel-04-road-trip.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8954
+    },
+    {
+      "file": "animated/premium/travel/travel-05-wanderlust.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9001
+    },
+    {
+      "file": "animated/premium/travel/travel-06-explore-more.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8918
+    },
+    {
+      "file": "animated/premium/travel/travel-07-take-flight.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9202
+    },
+    {
+      "file": "animated/premium/travel/travel-08-new-destination.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8416
+    },
+    {
+      "file": "animated/premium/travel/travel-09-weekend-away.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8809
+    },
+    {
+      "file": "animated/premium/travel/travel-10-vacation-mode.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9216
+    },
+    {
+      "file": "animated/premium/travel/travel-11-city-break.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.901
+    },
+    {
+      "file": "animated/premium/travel/travel-12-mountain-escape.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8939
+    },
+    {
+      "file": "animated/premium/travel/travel-13-beach-days.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8416
+    },
+    {
+      "file": "animated/premium/travel/travel-14-on-the-road.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8896
+    },
+    {
+      "file": "animated/premium/travel/travel-15-travel-memories.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8823
+    },
+    {
+      "file": "animated/premium/travel/travel-16-around-the-world.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8857
+    },
+    {
+      "file": "animated/premium/travel/travel-17-next-stop.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9113
+    },
+    {
+      "file": "animated/premium/travel/travel-18-get-lost.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8419
+    },
+    {
+      "file": "animated/premium/travel/travel-19-scenic-route.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8878
+    },
+    {
+      "file": "animated/premium/travel/travel-20-passport-ready.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8892
+    },
+    {
+      "file": "animated/premium/travel/travel-21-journey-begins.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.928
+    },
+    {
+      "file": "animated/premium/travel/travel-22-explore-today.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8842
+    },
+    {
+      "file": "animated/premium/travel/travel-23-holiday-trip.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8414
+    },
+    {
+      "file": "animated/premium/travel/travel-24-hidden-gems.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8857
+    },
+    {
+      "file": "animated/premium/travel/travel-25-travel-vibes.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9268
+    },
+    {
+      "file": "animated/premium/nature/nature-01-nature-lover.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8715
+    },
+    {
+      "file": "animated/premium/nature/nature-02-fresh-air.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9345
+    },
+    {
+      "file": "animated/premium/nature/nature-03-spring-bloom.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.893
+    },
+    {
+      "file": "animated/premium/nature/nature-04-golden-hour.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.831
+    },
+    {
+      "file": "animated/premium/nature/nature-05-forest-walk.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8867
+    },
+    {
+      "file": "animated/premium/nature/nature-06-green-days.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8726
+    },
+    {
+      "file": "animated/premium/nature/nature-07-rainy-mood.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9051
+    },
+    {
+      "file": "animated/premium/nature/nature-08-wild-free.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9167
+    },
+    {
+      "file": "animated/premium/nature/nature-09-sunshine.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.833
+    },
+    {
+      "file": "animated/premium/nature/nature-10-bloom-today.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8853
+    },
+    {
+      "file": "animated/premium/nature/nature-11-earth-day.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8771
+    },
+    {
+      "file": "animated/premium/nature/nature-12-mountain-view.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9032
+    },
+    {
+      "file": "animated/premium/nature/nature-13-garden-time.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9006
+    },
+    {
+      "file": "animated/premium/nature/nature-14-morning-light.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8297
+    },
+    {
+      "file": "animated/premium/nature/nature-15-autumn-leaves.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8795
+    },
+    {
+      "file": "animated/premium/nature/nature-16-summer-breeze.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9101
+    },
+    {
+      "file": "animated/premium/nature/nature-17-peaceful-place.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9061
+    },
+    {
+      "file": "animated/premium/nature/nature-18-outdoor-life.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9109
+    },
+    {
+      "file": "animated/premium/nature/nature-19-nature-escape.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8298
+    },
+    {
+      "file": "animated/premium/nature/nature-20-flower-power.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8848
+    },
+    {
+      "file": "animated/premium/nature/nature-21-little-wonders.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9147
+    },
+    {
+      "file": "animated/premium/nature/nature-22-sky-watch.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9119
+    },
+    {
+      "file": "animated/premium/nature/nature-23-wild-beauty.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9127
+    },
+    {
+      "file": "animated/premium/nature/nature-24-green-planet.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8311
+    },
+    {
+      "file": "animated/premium/nature/nature-25-calm-moments.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.883
+    },
+    {
+      "file": "animated/premium/education/education-01-study-time.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9293
+    },
+    {
+      "file": "animated/premium/education/education-02-class-notes.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8611
+    },
+    {
+      "file": "animated/premium/education/education-03-learn-today.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9186
+    },
+    {
+      "file": "animated/premium/education/education-04-exam-ready.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8955
+    },
+    {
+      "file": "animated/premium/education/education-05-focus-mode.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.844
+    },
+    {
+      "file": "animated/premium/education/education-06-study-with-me.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9144
+    },
+    {
+      "file": "animated/premium/education/education-07-new-lesson.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8631
+    },
+    {
+      "file": "animated/premium/education/education-08-school-days.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.895
+    },
+    {
+      "file": "animated/premium/education/education-09-homework.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9333
+    },
+    {
+      "file": "animated/premium/education/education-10-reading-time.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.844
+    },
+    {
+      "file": "animated/premium/education/education-11-graduation.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9341
+    },
+    {
+      "file": "animated/premium/education/education-12-keep-learning.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9026
+    },
+    {
+      "file": "animated/premium/education/education-13-brain-break.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8963
+    },
+    {
+      "file": "animated/premium/education/education-14-study-goals.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8873
+    },
+    {
+      "file": "animated/premium/education/education-15-quiz-time.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8443
+    },
+    {
+      "file": "animated/premium/education/education-16-knowledge.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9373
+    },
+    {
+      "file": "animated/premium/education/education-17-lesson-recap.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8573
+    },
+    {
+      "file": "animated/premium/education/education-18-practice-makes-progress.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9033
+    },
+    {
+      "file": "animated/premium/education/education-19-top-marks.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9358
+    },
+    {
+      "file": "animated/premium/education/education-20-study-session.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8438
+    },
+    {
+      "file": "animated/premium/education/education-21-campus-life.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9279
+    },
+    {
+      "file": "animated/premium/education/education-22-back-to-school.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8677
+    },
+    {
+      "file": "animated/premium/education/education-23-learn-something-new.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8986
+    },
+    {
+      "file": "animated/premium/education/education-24-study-break.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8904
+    },
+    {
+      "file": "animated/premium/education/education-25-you-got-this.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8439
+    },
+    {
+      "file": "animated/premium/sports/sports-01-game-day.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9222
+    },
+    {
+      "file": "animated/premium/sports/sports-02-goal.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9559
+    },
+    {
+      "file": "animated/premium/sports/sports-03-champion.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.899
+    },
+    {
+      "file": "animated/premium/sports/sports-04-match-point.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8926
+    },
+    {
+      "file": "animated/premium/sports/sports-05-team-spirit.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9138
+    },
+    {
+      "file": "animated/premium/sports/sports-06-big-win.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9361
+    },
+    {
+      "file": "animated/premium/sports/sports-07-training-day.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9371
+    },
+    {
+      "file": "animated/premium/sports/sports-08-play-hard.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8823
+    },
+    {
+      "file": "animated/premium/sports/sports-09-final-score.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8971
+    },
+    {
+      "file": "animated/premium/sports/sports-10-victory.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9204
+    },
+    {
+      "file": "animated/premium/sports/sports-11-mvp.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9618
+    },
+    {
+      "file": "animated/premium/sports/sports-12-game-on.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9411
+    },
+    {
+      "file": "animated/premium/sports/sports-13-half-time.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8787
+    },
+    {
+      "file": "animated/premium/sports/sports-14-full-time.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9028
+    },
+    {
+      "file": "animated/premium/sports/sports-15-sports-vibes.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9288
+    },
+    {
+      "file": "animated/premium/sports/sports-16-new-record.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9299
+    },
+    {
+      "file": "animated/premium/sports/sports-17-teamwork.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9411
+    },
+    {
+      "file": "animated/premium/sports/sports-18-ready-set-go.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9227
+    },
+    {
+      "file": "animated/premium/sports/sports-19-keep-moving.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9333
+    },
+    {
+      "file": "animated/premium/sports/sports-20-match-day.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8977
+    },
+    {
+      "file": "animated/premium/sports/sports-21-fan-zone.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9483
+    },
+    {
+      "file": "animated/premium/sports/sports-22-game-highlights.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9208
+    },
+    {
+      "file": "animated/premium/sports/sports-23-winning-moment.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.881
+    },
+    {
+      "file": "animated/premium/sports/sports-24-best-play.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9344
+    },
+    {
+      "file": "animated/premium/sports/sports-25-good-game.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8992
+    },
+    {
+      "file": "animated/premium/music/music-01-now-playing.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9279
+    },
+    {
+      "file": "animated/premium/music/music-02-music-vibes.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9363
+    },
+    {
+      "file": "animated/premium/music/music-03-on-repeat.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9439
+    },
+    {
+      "file": "animated/premium/music/music-04-turn-it-up.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9152
+    },
+    {
+      "file": "animated/premium/music/music-05-good-beats.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9284
+    },
+    {
+      "file": "animated/premium/music/music-06-sound-on.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.929
+    },
+    {
+      "file": "animated/premium/music/music-07-new-track.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9188
+    },
+    {
+      "file": "animated/premium/music/music-08-playlist.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9504
+    },
+    {
+      "file": "animated/premium/music/music-09-studio-time.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9164
+    },
+    {
+      "file": "animated/premium/music/music-10-live-music.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.927
+    },
+    {
+      "file": "animated/premium/music/music-11-sing-along.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9329
+    },
+    {
+      "file": "animated/premium/music/music-12-dance-break.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9342
+    },
+    {
+      "file": "animated/premium/music/music-13-beat-drop.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9469
+    },
+    {
+      "file": "animated/premium/music/music-14-music-mood.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9154
+    },
+    {
+      "file": "animated/premium/music/music-15-feel-the-rhythm.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9173
+    },
+    {
+      "file": "animated/premium/music/music-16-acoustic-session.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9136
+    },
+    {
+      "file": "animated/premium/music/music-17-sound-check.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9262
+    },
+    {
+      "file": "animated/premium/music/music-18-concert-night.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9288
+    },
+    {
+      "file": "animated/premium/music/music-19-music-lover.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8966
+    },
+    {
+      "file": "animated/premium/music/music-20-chill-beats.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9286
+    },
+    {
+      "file": "animated/premium/music/music-21-remix.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9039
+    },
+    {
+      "file": "animated/premium/music/music-22-new-release.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9092
+    },
+    {
+      "file": "animated/premium/music/music-23-mic-check.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9436
+    },
+    {
+      "file": "animated/premium/music/music-24-rhythm.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9323
+    },
+    {
+      "file": "animated/premium/music/music-25-volume-up.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9196
+    },
+    {
+      "file": "animated/premium/gaming/gaming-01-game-on.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8943
+    },
+    {
+      "file": "animated/premium/gaming/gaming-02-level-up.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9557
+    },
+    {
+      "file": "animated/premium/gaming/gaming-03-victory-royale.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.914
+    },
+    {
+      "file": "animated/premium/gaming/gaming-04-new-high-score.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9209
+    },
+    {
+      "file": "animated/premium/gaming/gaming-05-gg.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8932
+    },
+    {
+      "file": "animated/premium/gaming/gaming-06-boss-level.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8922
+    },
+    {
+      "file": "animated/premium/gaming/gaming-07-power-up.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.948
+    },
+    {
+      "file": "animated/premium/gaming/gaming-08-loading.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9589
+    },
+    {
+      "file": "animated/premium/gaming/gaming-09-game-over.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.934
+    },
+    {
+      "file": "animated/premium/gaming/gaming-10-next-level.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9387
+    },
+    {
+      "file": "animated/premium/gaming/gaming-11-player-one.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8918
+    },
+    {
+      "file": "animated/premium/gaming/gaming-12-ready-player.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9133
+    },
+    {
+      "file": "animated/premium/gaming/gaming-13-epic-win.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9345
+    },
+    {
+      "file": "animated/premium/gaming/gaming-14-quest-complete.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9304
+    },
+    {
+      "file": "animated/premium/gaming/gaming-15-checkpoint.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8922
+    },
+    {
+      "file": "animated/premium/gaming/gaming-16-achievement.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8863
+    },
+    {
+      "file": "animated/premium/gaming/gaming-17-clutch.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9073
+    },
+    {
+      "file": "animated/premium/gaming/gaming-18-combo.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9541
+    },
+    {
+      "file": "animated/premium/gaming/gaming-19-gaming-night.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9242
+    },
+    {
+      "file": "animated/premium/gaming/gaming-20-new-game.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8973
+    },
+    {
+      "file": "animated/premium/gaming/gaming-21-speed-run.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.891
+    },
+    {
+      "file": "animated/premium/gaming/gaming-22-respawn.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9475
+    },
+    {
+      "file": "animated/premium/gaming/gaming-23-bonus-round.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9052
+    },
+    {
+      "file": "animated/premium/gaming/gaming-24-multiplayer.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9317
+    },
+    {
+      "file": "animated/premium/gaming/gaming-25-let-s-play.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8766
+    },
+    {
+      "file": "animated/premium/technology/technology-01-tech-mode.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8434
+    },
+    {
+      "file": "animated/premium/technology/technology-02-new-update.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8851
+    },
+    {
+      "file": "animated/premium/technology/technology-03-innovation.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.929
+    },
+    {
+      "file": "animated/premium/technology/technology-04-digital-world.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9083
+    },
+    {
+      "file": "animated/premium/technology/technology-05-future-ready.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9349
+    },
+    {
+      "file": "animated/premium/technology/technology-06-ai-tools.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8434
+    },
+    {
+      "file": "animated/premium/technology/technology-07-system-online.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8819
+    },
+    {
+      "file": "animated/premium/technology/technology-08-code-time.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.948
+    },
+    {
+      "file": "animated/premium/technology/technology-09-launch-day.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9324
+    },
+    {
+      "file": "animated/premium/technology/technology-10-smart-ideas.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9353
+    },
+    {
+      "file": "animated/premium/technology/technology-11-tech-news.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8434
+    },
+    {
+      "file": "animated/premium/technology/technology-12-new-feature.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8851
+    },
+    {
+      "file": "animated/premium/technology/technology-13-connected.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9179
+    },
+    {
+      "file": "animated/premium/technology/technology-14-data-flow.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.943
+    },
+    {
+      "file": "animated/premium/technology/technology-15-debug-mode.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9352
+    },
+    {
+      "file": "animated/premium/technology/technology-16-build-it.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8431
+    },
+    {
+      "file": "animated/premium/technology/technology-17-upgrade.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8897
+    },
+    {
+      "file": "animated/premium/technology/technology-18-future-tech.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9099
+    },
+    {
+      "file": "animated/premium/technology/technology-19-creative-code.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.935
+    },
+    {
+      "file": "animated/premium/technology/technology-20-tech-review.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9262
+    },
+    {
+      "file": "animated/premium/technology/technology-21-online-now.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8428
+    },
+    {
+      "file": "animated/premium/technology/technology-22-next-gen.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8896
+    },
+    {
+      "file": "animated/premium/technology/technology-23-digital-life.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9019
+    },
+    {
+      "file": "animated/premium/technology/technology-24-tech-tips.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9384
+    },
+    {
+      "file": "animated/premium/technology/technology-25-loading-complete.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9372
+    },
+    {
+      "file": "animated/premium/food/food-01-bon-appetit.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8893
+    },
+    {
+      "file": "animated/premium/food/food-02-foodie.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8425
+    },
+    {
+      "file": "animated/premium/food/food-03-coffee-time.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8838
+    },
+    {
+      "file": "animated/premium/food/food-04-sweet-treat.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9229
+    },
+    {
+      "file": "animated/premium/food/food-05-lunch-break.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9106
+    },
+    {
+      "file": "animated/premium/food/food-06-dinner-time.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.888
+    },
+    {
+      "file": "animated/premium/food/food-07-breakfast-club.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8428
+    },
+    {
+      "file": "animated/premium/food/food-08-fresh-tasty.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8826
+    },
+    {
+      "file": "animated/premium/food/food-09-snack-time.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9225
+    },
+    {
+      "file": "animated/premium/food/food-10-recipe-day.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9095
+    },
+    {
+      "file": "animated/premium/food/food-11-home-cooking.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.891
+    },
+    {
+      "file": "animated/premium/food/food-12-chef-mode.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8434
+    },
+    {
+      "file": "animated/premium/food/food-13-dessert-first.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8859
+    },
+    {
+      "file": "animated/premium/food/food-14-food-vlog.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8954
+    },
+    {
+      "file": "animated/premium/food/food-15-taste-test.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9155
+    },
+    {
+      "file": "animated/premium/food/food-16-yummy.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.919
+    },
+    {
+      "file": "animated/premium/food/food-17-tea-time.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8426
+    },
+    {
+      "file": "animated/premium/food/food-18-weekend-brunch.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.871
+    },
+    {
+      "file": "animated/premium/food/food-19-made-with-love.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.907
+    },
+    {
+      "file": "animated/premium/food/food-20-fresh-bites.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9154
+    },
+    {
+      "file": "animated/premium/food/food-21-kitchen-magic.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8882
+    },
+    {
+      "file": "animated/premium/food/food-22-meal-time.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8425
+    },
+    {
+      "file": "animated/premium/food/food-23-good-food.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8868
+    },
+    {
+      "file": "animated/premium/food/food-24-food-review.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9362
+    },
+    {
+      "file": "animated/premium/food/food-25-delicious.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9202
+    },
+    {
+      "file": "animated/premium/pets/pets-01-pet-love.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9214
+    },
+    {
+      "file": "animated/premium/pets/pets-02-paw-prints.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9157
+    },
+    {
+      "file": "animated/premium/pets/pets-03-cat-life.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.841
+    },
+    {
+      "file": "animated/premium/pets/pets-04-dog-days.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8922
+    },
+    {
+      "file": "animated/premium/pets/pets-05-furry-friend.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9199
+    },
+    {
+      "file": "animated/premium/pets/pets-06-pet-vlog.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8966
+    },
+    {
+      "file": "animated/premium/pets/pets-07-cute-moments.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9019
+    },
+    {
+      "file": "animated/premium/pets/pets-08-good-boy.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8412
+    },
+    {
+      "file": "animated/premium/pets/pets-09-good-girl.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8911
+    },
+    {
+      "file": "animated/premium/pets/pets-10-purrfect.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9167
+    },
+    {
+      "file": "animated/premium/pets/pets-11-walk-time.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9153
+    },
+    {
+      "file": "animated/premium/pets/pets-12-play-time.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8993
+    },
+    {
+      "file": "animated/premium/pets/pets-13-pet-adventures.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8412
+    },
+    {
+      "file": "animated/premium/pets/pets-14-little-paws.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8882
+    },
+    {
+      "file": "animated/premium/pets/pets-15-best-friend.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9138
+    },
+    {
+      "file": "animated/premium/pets/pets-16-happy-tails.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8947
+    },
+    {
+      "file": "animated/premium/pets/pets-17-cozy-paws.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9169
+    },
+    {
+      "file": "animated/premium/pets/pets-18-treat-time.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8399
+    },
+    {
+      "file": "animated/premium/pets/pets-19-pet-family.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8919
+    },
+    {
+      "file": "animated/premium/pets/pets-20-adopt-love.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9158
+    },
+    {
+      "file": "animated/premium/pets/pets-21-animal-lover.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9107
+    },
+    {
+      "file": "animated/premium/pets/pets-22-paw-party.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9362
+    },
+    {
+      "file": "animated/premium/pets/pets-23-nap-time.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8396
+    },
+    {
+      "file": "animated/premium/pets/pets-24-pet-memories.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8819
+    },
+    {
+      "file": "animated/premium/pets/pets-25-fur-ever.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9257
+    },
+    {
+      "file": "animated/premium/business/business-01-new-launch.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9112
+    },
+    {
+      "file": "animated/premium/business/business-02-business-update.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8771
+    },
+    {
+      "file": "animated/premium/business/business-03-milestone.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9154
+    },
+    {
+      "file": "animated/premium/business/business-04-goal-achieved.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8413
+    },
+    {
+      "file": "animated/premium/business/business-05-coming-soon.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8876
+    },
+    {
+      "file": "animated/premium/business/business-06-grand-opening.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.89
+    },
+    {
+      "file": "animated/premium/business/business-07-new-product.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8949
+    },
+    {
+      "file": "animated/premium/business/business-08-work-mode.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8922
+    },
+    {
+      "file": "animated/premium/business/business-09-team-update.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8418
+    },
+    {
+      "file": "animated/premium/business/business-10-thank-you.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8944
+    },
+    {
+      "file": "animated/premium/business/business-11-big-announcement.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8885
+    },
+    {
+      "file": "animated/premium/business/business-12-new-project.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8871
+    },
+    {
+      "file": "animated/premium/business/business-13-meeting-time.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8858
+    },
+    {
+      "file": "animated/premium/business/business-14-success.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8418
+    },
+    {
+      "file": "animated/premium/business/business-15-growth.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8992
+    },
+    {
+      "file": "animated/premium/business/business-16-brand-story.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8575
+    },
+    {
+      "file": "animated/premium/business/business-17-customer-love.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9043
+    },
+    {
+      "file": "animated/premium/business/business-18-new-arrival.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8923
+    },
+    {
+      "file": "animated/premium/business/business-19-special-offer.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8418
+    },
+    {
+      "file": "animated/premium/business/business-20-limited-time.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8875
+    },
+    {
+      "file": "animated/premium/business/business-21-on-schedule.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8764
+    },
+    {
+      "file": "animated/premium/business/business-22-project-complete.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8878
+    },
+    {
+      "file": "animated/premium/business/business-23-made-for-you.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8818
+    },
+    {
+      "file": "animated/premium/business/business-24-business-goals.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.842
+    },
+    {
+      "file": "animated/premium/business/business-25-stay-connected.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8796
+    },
+    {
+      "file": "animated/premium/cinematic/cinematic-01-coming-soon.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9253
+    },
+    {
+      "file": "animated/premium/cinematic/cinematic-02-the-beginning.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9155
+    },
+    {
+      "file": "animated/premium/cinematic/cinematic-03-chapter-one.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8861
+    },
+    {
+      "file": "animated/premium/cinematic/cinematic-04-behind-the-scenes.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8722
+    },
+    {
+      "file": "animated/premium/cinematic/cinematic-05-the-end.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.835
+    },
+    {
+      "file": "animated/premium/cinematic/cinematic-06-film-look.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9381
+    },
+    {
+      "file": "animated/premium/cinematic/cinematic-07-premiere.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9328
+    },
+    {
+      "file": "animated/premium/cinematic/cinematic-08-a-new-story.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8877
+    },
+    {
+      "file": "animated/premium/cinematic/cinematic-09-scene-one.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8946
+    },
+    {
+      "file": "animated/premium/cinematic/cinematic-10-directed-by.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8322
+    },
+    {
+      "file": "animated/premium/cinematic/cinematic-11-movie-night.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9261
+    },
+    {
+      "file": "animated/premium/cinematic/cinematic-12-next-episode.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9276
+    },
+    {
+      "file": "animated/premium/cinematic/cinematic-13-cinematic-moment.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9158
+    },
+    {
+      "file": "animated/premium/cinematic/cinematic-14-on-location.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9074
+    },
+    {
+      "file": "animated/premium/cinematic/cinematic-15-roll-camera.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.832
+    },
+    {
+      "file": "animated/premium/cinematic/cinematic-16-take-one.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9395
+    },
+    {
+      "file": "animated/premium/cinematic/cinematic-17-final-cut.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9297
+    },
+    {
+      "file": "animated/premium/cinematic/cinematic-18-trailer.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9064
+    },
+    {
+      "file": "animated/premium/cinematic/cinematic-19-a-film-by.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8904
+    },
+    {
+      "file": "animated/premium/cinematic/cinematic-20-the-journey.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8324
+    },
+    {
+      "file": "animated/premium/cinematic/cinematic-21-opening-scene.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.916
+    },
+    {
+      "file": "animated/premium/cinematic/cinematic-22-end-credits.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.858
+    },
+    {
+      "file": "animated/premium/cinematic/cinematic-23-story-begins.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8851
+    },
+    {
+      "file": "animated/premium/cinematic/cinematic-24-in-focus.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9008
+    },
+    {
+      "file": "animated/premium/cinematic/cinematic-25-to-be-continued.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8313
+    },
+    {
+      "file": "animated/premium/halloween/halloween-01-happy-halloween.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8974
+    },
+    {
+      "file": "animated/premium/halloween/halloween-02-spooky-season.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9166
+    },
+    {
+      "file": "animated/premium/halloween/halloween-03-trick-or-treat.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.903
+    },
+    {
+      "file": "animated/premium/halloween/halloween-04-pumpkin-time.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8937
+    },
+    {
+      "file": "animated/premium/halloween/halloween-05-boo.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.916
+    },
+    {
+      "file": "animated/premium/halloween/halloween-06-spooky-night.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9196
+    },
+    {
+      "file": "animated/premium/halloween/halloween-07-halloween-party.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9365
+    },
+    {
+      "file": "animated/premium/halloween/halloween-08-ghostly-greetings.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8601
+    },
+    {
+      "file": "animated/premium/halloween/halloween-09-october-vibes.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8904
+    },
+    {
+      "file": "animated/premium/halloween/halloween-10-moonlit-night.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.907
+    },
+    {
+      "file": "animated/premium/halloween/halloween-11-costume-time.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9109
+    },
+    {
+      "file": "animated/premium/halloween/halloween-12-sweet-treats.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9303
+    },
+    {
+      "file": "animated/premium/halloween/halloween-13-pumpkin-patch.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8715
+    },
+    {
+      "file": "animated/premium/halloween/halloween-14-spooky-fun.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8991
+    },
+    {
+      "file": "animated/premium/halloween/halloween-15-haunted-vibes.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9053
+    },
+    {
+      "file": "animated/premium/halloween/halloween-16-halloween-countdown.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9018
+    },
+    {
+      "file": "animated/premium/halloween/halloween-17-little-ghost.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9294
+    },
+    {
+      "file": "animated/premium/halloween/halloween-18-magic-night.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9232
+    },
+    {
+      "file": "animated/premium/halloween/halloween-19-scary-cute.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9013
+    },
+    {
+      "file": "animated/premium/halloween/halloween-20-autumn-magic.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8847
+    },
+    {
+      "file": "animated/premium/halloween/halloween-21-halloween-memories.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8963
+    },
+    {
+      "file": "animated/premium/halloween/halloween-22-spooky-sparkle.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9315
+    },
+    {
+      "file": "animated/premium/halloween/halloween-23-midnight-moon.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.893
+    },
+    {
+      "file": "animated/premium/halloween/halloween-24-october-night.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9073
+    },
+    {
+      "file": "animated/premium/halloween/halloween-25-happy-haunting.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8819
+    },
+    {
+      "file": "animated/premium/everyday/everyday-01-good-morning.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9266
+    },
+    {
+      "file": "animated/premium/everyday/everyday-02-good-night.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9274
+    },
+    {
+      "file": "animated/premium/everyday/everyday-03-hello.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9516
+    },
+    {
+      "file": "animated/premium/everyday/everyday-04-thank-you.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9014
+    },
+    {
+      "file": "animated/premium/everyday/everyday-05-take-care.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.914
+    },
+    {
+      "file": "animated/premium/everyday/everyday-06-daily-vlog.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8953
+    },
+    {
+      "file": "animated/premium/everyday/everyday-07-weekend-mood.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9041
+    },
+    {
+      "file": "animated/premium/everyday/everyday-08-monday-motivation.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9361
+    },
+    {
+      "file": "animated/premium/everyday/everyday-09-friday-feeling.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9193
+    },
+    {
+      "file": "animated/premium/everyday/everyday-10-slow-morning.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8935
+    },
+    {
+      "file": "animated/premium/everyday/everyday-11-little-wins.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9226
+    },
+    {
+      "file": "animated/premium/everyday/everyday-12-happy-day.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9354
+    },
+    {
+      "file": "animated/premium/everyday/everyday-13-keep-going.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9422
+    },
+    {
+      "file": "animated/premium/everyday/everyday-14-stay-positive.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9238
+    },
+    {
+      "file": "animated/premium/everyday/everyday-15-good-vibes.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9101
+    },
+    {
+      "file": "animated/premium/everyday/everyday-16-today.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.908
+    },
+    {
+      "file": "animated/premium/everyday/everyday-17-new-day.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9439
+    },
+    {
+      "file": "animated/premium/everyday/everyday-18-one-step-at-a-time.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9461
+    },
+    {
+      "file": "animated/premium/everyday/everyday-19-life-lately.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8689
+    },
+    {
+      "file": "animated/premium/everyday/everyday-20-daily-moments.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.8831
+    },
+    {
+      "file": "animated/premium/everyday/everyday-21-enjoy-today.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9296
+    },
+    {
+      "file": "animated/premium/everyday/everyday-22-time-to-relax.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9238
+    },
+    {
+      "file": "animated/premium/everyday/everyday-23-make-today-count.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.9217
+    },
+    {
+      "file": "animated/premium/everyday/everyday-24-see-you-soon.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 5,
+      "minimumFullyTransparentFraction": 0.8726
+    },
+    {
+      "file": "animated/premium/everyday/everyday-25-have-a-great-day.json",
+      "frames": 8,
+      "visibleFrames": 7,
+      "distinctVisibleFrames": 6,
+      "minimumFullyTransparentFraction": 0.9125
+    }
+  ]
+}
