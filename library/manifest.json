@@ -10,7 +10,8 @@
       "license": "Original Catcut preset",
       "group": "Fades",
       "style": "Original",
-      "durationMs": 850
+      "durationMs": 850,
+      "sha256": "c3507e349d140d9ec2a7da89bc6fdfb37fdfc5898c176042a97d1e4067cc3a40"
     },
     {
       "id": "fade-from-black",
@@ -21,7 +22,8 @@
       "license": "Original Catcut preset",
       "group": "Fades",
       "style": "Original",
-      "durationMs": 450
+      "durationMs": 450,
+      "sha256": "f47113fb9ed87f62cade1911ff6122ea45b4099a4c4d47e595e5c7d06f184eb8"
     },
     {
       "id": "slide-left",
@@ -32,7 +34,8 @@
       "license": "Original Catcut preset",
       "group": "Slides",
       "style": "Original",
-      "durationMs": 450
+      "durationMs": 450,
+      "sha256": "fdab64e4e9fdbeb85de842dbd5d5d5eaf35ce16ba93f6fbdae8de4f09b147e3b"
     },
     {
       "id": "slide-right",
@@ -43,7 +46,8 @@
       "license": "Original Catcut preset",
       "group": "Slides",
       "style": "Original",
-      "durationMs": 450
+      "durationMs": 450,
+      "sha256": "fd249aa90bd9b216990a01dc26d86e2a5096fe358ecdc1f88e15290b62dde798"
     },
     {
       "id": "slide-up",
@@ -54,7 +58,8 @@
       "license": "Original Catcut preset",
       "group": "Slides",
       "style": "Original",
-      "durationMs": 450
+      "durationMs": 450,
+      "sha256": "e8ac89d597c30e0b4d8460d1d3e0970e428eef4aee3de02a469a666e8e96002a"
     },
     {
       "id": "slide-down",
@@ -65,7 +70,8 @@
       "license": "Original Catcut preset",
       "group": "Slides",
       "style": "Original",
-      "durationMs": 450
+      "durationMs": 450,
+      "sha256": "38400d8af110341d5355a9bba1e543d35d4d03706073ca41351493c45720bf3b"
     },
     {
       "id": "zoom-in",
@@ -76,7 +82,8 @@
       "license": "Original Catcut preset",
       "group": "Zoom",
       "style": "Original",
-      "durationMs": 500
+      "durationMs": 500,
+      "sha256": "90a85b7ec951a6891dc0fcdb35be30ef620a2c9674fb2358d9c676824861ff65"
     },
     {
       "id": "zoom-out",
@@ -87,7 +94,8 @@
       "license": "Original Catcut preset",
       "group": "Zoom",
       "style": "Original",
-      "durationMs": 500
+      "durationMs": 500,
+      "sha256": "7a32c52bd032735f2387124482f78866e600d636a6954b990d873870dd422f1c"
     },
     {
       "id": "diagonal-sweep",
@@ -98,7 +106,8 @@
       "license": "Original Catcut preset",
       "group": "Diagonal",
       "style": "Original",
-      "durationMs": 500
+      "durationMs": 500,
+      "sha256": "02e41560c7dc72f079e426cbf6f5c5dba0b2df6a0b8cfe37136bdf926cb9ea08"
     },
     {
       "id": "bounce-zoom",
@@ -109,7 +118,8 @@
       "license": "Original Catcut preset",
       "group": "Bounce and Pop",
       "style": "Original",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "8f34ac7bed7f626ccd6450c16a8692b09b8c1091daa48d1dc88120351a7155fe"
     },
     {
       "id": "soft-push",
@@ -120,7 +130,8 @@
       "license": "Original Catcut preset",
       "group": "Whip and Push",
       "style": "Original",
-      "durationMs": 500
+      "durationMs": 500,
+      "sha256": "13013a51075685d9d03a953a5eab9ca3febcd6a34aa8ccf0b84883c9d91d5dd5"
     },
     {
       "id": "quick-pop",
@@ -131,7 +142,8 @@
       "license": "Original Catcut preset",
       "group": "Bounce and Pop",
       "style": "Original",
-      "durationMs": 250
+      "durationMs": 250,
+      "sha256": "d893e1562fc6db02a1c0aea75cf96d4de182590e1637e1bd8d1579cdc86e4917"
     },
     {
       "id": "snap-zoom",
@@ -142,7 +154,8 @@
       "license": "Original Catcut preset",
       "group": "Zoom",
       "style": "Original",
-      "durationMs": 220
+      "durationMs": 220,
+      "sha256": "fc877d5c093c6f86c120aa552a42d1f4a0043bcc7c7d4dcef8594b374cb24fe4"
     },
     {
       "id": "diagonal-left",
@@ -153,7 +166,8 @@
       "license": "Original Catcut preset",
       "group": "Diagonal",
       "style": "Original",
-      "durationMs": 450
+      "durationMs": 450,
+      "sha256": "0dbb2a303e36f5c51402305ac9e8501a461a28cdfdf1a13db9018ab70b1af74c"
     },
     {
       "id": "diagonal-right",
@@ -164,7 +178,8 @@
       "license": "Original Catcut preset",
       "group": "Diagonal",
       "style": "Original",
-      "durationMs": 450
+      "durationMs": 450,
+      "sha256": "45808097fb7a3a076b84083a3803e156e10af76d5c01df832768bc95d7f8163a"
     },
     {
       "id": "gentle-reveal",
@@ -175,7 +190,8 @@
       "license": "Original Catcut preset",
       "group": "Cinematic",
       "style": "Original",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "1075e64ea1b8198710387c75f6d589642e52e38e15fec799c855a03f3c84b9e0"
     },
     {
       "id": "spring-slide",
@@ -186,7 +202,8 @@
       "license": "Original Catcut preset",
       "group": "Bounce and Pop",
       "style": "Original",
-      "durationMs": 600
+      "durationMs": 600,
+      "sha256": "18f664373559981b4a2cb5e6503e545fd312e3d8dd9ce68ac57728e5c0e04187"
     },
     {
       "id": "center-pop",
@@ -197,7 +214,8 @@
       "license": "Original Catcut preset",
       "group": "Bounce and Pop",
       "style": "Original",
-      "durationMs": 400
+      "durationMs": 400,
+      "sha256": "c0477da74f1b57b8ec01806279e94f4aef3c683829b39edc33a6bef40e762c4f"
     },
     {
       "id": "fade-in",
@@ -205,7 +223,8 @@
       "category": "animations",
       "file": "motion/animations/fade-in.json",
       "bytes": 185,
-      "license": "Original Catcut preset"
+      "license": "Original Catcut preset",
+      "sha256": "2d1187c8f36d7fb760fbb115302d97acfbebce05d01babec2a61221c45855404"
     },
     {
       "id": "rise-in",
@@ -213,7 +232,8 @@
       "category": "animations",
       "file": "motion/animations/rise-in.json",
       "bytes": 192,
-      "license": "Original Catcut preset"
+      "license": "Original Catcut preset",
+      "sha256": "9665bb25d24349471d3dd1e656b1df93c85122b232c5ffddac5295f819f37a0b"
     },
     {
       "id": "drop-in",
@@ -221,7 +241,8 @@
       "category": "animations",
       "file": "motion/animations/drop-in.json",
       "bytes": 194,
-      "license": "Original Catcut preset"
+      "license": "Original Catcut preset",
+      "sha256": "a35a7639634867fd9ccaa88b877b2d95d0f608ca32a3530ef2c3f96133332210"
     },
     {
       "id": "fly-left",
@@ -229,7 +250,8 @@
       "category": "animations",
       "file": "motion/animations/fly-left.json",
       "bytes": 191,
-      "license": "Original Catcut preset"
+      "license": "Original Catcut preset",
+      "sha256": "e13f94e4910197779c44a823901c8074aba04a5891a904ecf8aff8b270e106de"
     },
     {
       "id": "fly-right",
@@ -237,7 +259,8 @@
       "category": "animations",
       "file": "motion/animations/fly-right.json",
       "bytes": 194,
-      "license": "Original Catcut preset"
+      "license": "Original Catcut preset",
+      "sha256": "b60575f3c69a050c97711ec19b6439b0bec699d5f954a70679c73266d8ba787e"
     },
     {
       "id": "zoom-in",
@@ -245,7 +268,8 @@
       "category": "animations",
       "file": "motion/animations/zoom-in.json",
       "bytes": 190,
-      "license": "Original Catcut preset"
+      "license": "Original Catcut preset",
+      "sha256": "9fa44a012e5f9318d2a160b10ff72cd6d3169d376400dc670f90a7ee6d0ab306"
     },
     {
       "id": "bounce-in",
@@ -253,7 +277,8 @@
       "category": "animations",
       "file": "motion/animations/bounce-in.json",
       "bytes": 237,
-      "license": "Original Catcut preset"
+      "license": "Original Catcut preset",
+      "sha256": "9c430500592475df63128e7c4410f96d56a47af34dc1c87e87e9b86fa7d35ff6"
     },
     {
       "id": "pulse",
@@ -261,7 +286,8 @@
       "category": "animations",
       "file": "motion/animations/pulse.json",
       "bytes": 182,
-      "license": "Original Catcut preset"
+      "license": "Original Catcut preset",
+      "sha256": "bdd7422d8fc47e303986a3a81733d6b074a373ff3fc86f309daeffd94c34ffe6"
     },
     {
       "id": "shake",
@@ -269,7 +295,8 @@
       "category": "animations",
       "file": "motion/animations/shake.json",
       "bytes": 330,
-      "license": "Original Catcut preset"
+      "license": "Original Catcut preset",
+      "sha256": "b8c416424b12abbac5c8abe4d50c2da16aacb3312a4a1b16328b2ddae736b5d7"
     },
     {
       "id": "fade-out",
@@ -277,7 +304,8 @@
       "category": "animations",
       "file": "motion/animations/fade-out.json",
       "bytes": 184,
-      "license": "Original Catcut preset"
+      "license": "Original Catcut preset",
+      "sha256": "986384e2796e2fba73baea4f3deb4864ac5f6832bd3301b6c9a1b16b1f46560b"
     },
     {
       "id": "zoom-out",
@@ -285,7 +313,8 @@
       "category": "animations",
       "file": "motion/animations/zoom-out.json",
       "bytes": 188,
-      "license": "Original Catcut preset"
+      "license": "Original Catcut preset",
+      "sha256": "ca2ee858ad3c7026f393bc8e8d0347a35524c41cd76b00b6c379bc6bdbc858ec"
     },
     {
       "id": "slide-out",
@@ -293,7 +322,8 @@
       "category": "animations",
       "file": "motion/animations/slide-out.json",
       "bytes": 190,
-      "license": "Original Catcut preset"
+      "license": "Original Catcut preset",
+      "sha256": "c070de73c9da44c55fa09741e8837337ea2dba94fa53ae6425871ab33b1f7505"
     },
     {
       "id": "float-up",
@@ -301,7 +331,8 @@
       "category": "animations",
       "file": "motion/animations/float-up.json",
       "bytes": 187,
-      "license": "Original Catcut preset"
+      "license": "Original Catcut preset",
+      "sha256": "4130208a7f641d1b8e1d06dce6a9cd3811256b1916bfbca7d526ce71e6aa9467"
     },
     {
       "id": "float-down",
@@ -309,7 +340,8 @@
       "category": "animations",
       "file": "motion/animations/float-down.json",
       "bytes": 188,
-      "license": "Original Catcut preset"
+      "license": "Original Catcut preset",
+      "sha256": "0fafa774aa59d3367d026a7532a227a33ec398e240ce8aff12702d8a5356f533"
     },
     {
       "id": "wobble",
@@ -317,7 +349,8 @@
       "category": "animations",
       "file": "motion/animations/wobble.json",
       "bytes": 281,
-      "license": "Original Catcut preset"
+      "license": "Original Catcut preset",
+      "sha256": "36ccb9fff66cd791a04ff9673e3b892edb4f74f08d87e735024a2d0dff83da18"
     },
     {
       "id": "blink",
@@ -325,7 +358,8 @@
       "category": "animations",
       "file": "motion/animations/blink.json",
       "bytes": 272,
-      "license": "Original Catcut preset"
+      "license": "Original Catcut preset",
+      "sha256": "9e65bab3459d9cec33ace3d20c523f7b8eab9dff26ba29f8640643a2912745b0"
     },
     {
       "id": "shrink-out",
@@ -333,7 +367,8 @@
       "category": "animations",
       "file": "motion/animations/shrink-out.json",
       "bytes": 142,
-      "license": "Original Catcut preset"
+      "license": "Original Catcut preset",
+      "sha256": "35e3c9ad89622177d7d1939931b041225f149bf43fcd01520f50f250af3575dd"
     },
     {
       "id": "rise-out",
@@ -341,7 +376,8 @@
       "category": "animations",
       "file": "motion/animations/rise-out.json",
       "bytes": 141,
-      "license": "Original Catcut preset"
+      "license": "Original Catcut preset",
+      "sha256": "9b008fe68825de14e2390a5ddaa2b5330977b3ac62d5e2bbee42e3e63440af2e"
     },
     {
       "id": "click_001",
@@ -350,7 +386,8 @@
       "file": "audio/kenney/click_001.ogg",
       "bytes": 4876,
       "license": "CC0-1.0",
-      "creator": "Kenney"
+      "creator": "Kenney",
+      "sha256": "ccfb7fa0cccdd9faec0eb16033c732b1e308d139d80f799161495d58f7adcdb9"
     },
     {
       "id": "glass_001",
@@ -359,7 +396,8 @@
       "file": "audio/kenney/glass_001.ogg",
       "bytes": 6103,
       "license": "CC0-1.0",
-      "creator": "Kenney"
+      "creator": "Kenney",
+      "sha256": "183eebee20eb0a532b0b85104d139cbf2673eb66d95c3cc733ac9ea98362e7e8"
     },
     {
       "id": "glitch_001",
@@ -368,7 +406,8 @@
       "file": "audio/kenney/glitch_001.ogg",
       "bytes": 5121,
       "license": "CC0-1.0",
-      "creator": "Kenney"
+      "creator": "Kenney",
+      "sha256": "da78c642bbd95da2c364ed0e991ebbfc5a4c0d281165d932b5819e0dd31a39d2"
     },
     {
       "id": "drop_001",
@@ -377,7 +416,8 @@
       "file": "audio/kenney/drop_001.ogg",
       "bytes": 5859,
       "license": "CC0-1.0",
-      "creator": "Kenney"
+      "creator": "Kenney",
+      "sha256": "692ee3a6f1821402ca649ff735bee9591dc4846c8098fc7d6a90fd15fa57c1af"
     },
     {
       "id": "confirmation_001",
@@ -386,7 +426,8 @@
       "file": "audio/kenney/confirmation_001.ogg",
       "bytes": 8968,
       "license": "CC0-1.0",
-      "creator": "Kenney"
+      "creator": "Kenney",
+      "sha256": "063564703b6094d70718a3e787a55cc9141611e4ecd6b6637f8828f79b4a8c3a"
     },
     {
       "id": "scratch_001",
@@ -395,7 +436,8 @@
       "file": "audio/kenney/scratch_001.ogg",
       "bytes": 8989,
       "license": "CC0-1.0",
-      "creator": "Kenney"
+      "creator": "Kenney",
+      "sha256": "5c294d2e1a6b6d07ee2d75b17105a55ad3527e5482dd60652dc49c2ea4c70096"
     },
     {
       "id": "scroll_001",
@@ -404,7 +446,8 @@
       "file": "audio/kenney/scroll_001.ogg",
       "bytes": 21633,
       "license": "CC0-1.0",
-      "creator": "Kenney"
+      "creator": "Kenney",
+      "sha256": "320c6aafb2c7a503eae508dc443b72d7f7c0a317bfd16813157ed400cd04cf16"
     },
     {
       "id": "pluck_001",
@@ -413,7 +456,8 @@
       "file": "audio/kenney/pluck_001.ogg",
       "bytes": 6317,
       "license": "CC0-1.0",
-      "creator": "Kenney"
+      "creator": "Kenney",
+      "sha256": "be97ec4893a02d6eccfb678daa76c83e34cb2583b834ec2593d2641def739fa4"
     },
     {
       "id": "bong_001",
@@ -422,7 +466,8 @@
       "file": "audio/kenney/bong_001.ogg",
       "bytes": 4848,
       "license": "CC0-1.0",
-      "creator": "Kenney"
+      "creator": "Kenney",
+      "sha256": "d21d0f0b782445db579d11e2506b24cd1ac9d664ee33aeaf807761aa7b6fd710"
     },
     {
       "id": "open_001",
@@ -431,7 +476,8 @@
       "file": "audio/kenney/open_001.ogg",
       "bytes": 9834,
       "license": "CC0-1.0",
-      "creator": "Kenney"
+      "creator": "Kenney",
+      "sha256": "a27c6bb0df7da1e6af5dd5937593c98bc58b6e513f42fe6a3254cd6a6949c648"
     },
     {
       "id": "close_001",
@@ -440,7 +486,8 @@
       "file": "audio/kenney/close_001.ogg",
       "bytes": 9915,
       "license": "CC0-1.0",
-      "creator": "Kenney"
+      "creator": "Kenney",
+      "sha256": "44af8249b933e0fd35ec957a638bb1a0b01f85b53fbe9674bf77bd3ca3168ef4"
     },
     {
       "id": "tick_001",
@@ -449,7 +496,8 @@
       "file": "audio/kenney/tick_001.ogg",
       "bytes": 4497,
       "license": "CC0-1.0",
-      "creator": "Kenney"
+      "creator": "Kenney",
+      "sha256": "9d057b918024c787bbe6c00beed13a7ef72a3fa0c259add3cef36582792f4230"
     },
     {
       "id": "toggle_001",
@@ -458,7 +506,8 @@
       "file": "audio/kenney/toggle_001.ogg",
       "bytes": 7369,
       "license": "CC0-1.0",
-      "creator": "Kenney"
+      "creator": "Kenney",
+      "sha256": "ca1d2dde5f0b286abac4f070e23edab8f30927c8a533665cdf2ac6492a415e49"
     },
     {
       "id": "switch_001",
@@ -467,7 +516,8 @@
       "file": "audio/kenney/switch_001.ogg",
       "bytes": 6753,
       "license": "CC0-1.0",
-      "creator": "Kenney"
+      "creator": "Kenney",
+      "sha256": "3b74efad87f1e69dbd1d05c5ad952ab90859b5a3d11da6ec5bd79b4f03b42afa"
     },
     {
       "id": "confirmation_002",
@@ -476,7 +526,8 @@
       "file": "audio/kenney/confirmation_002.ogg",
       "bytes": 14169,
       "license": "CC0-1.0",
-      "creator": "Kenney"
+      "creator": "Kenney",
+      "sha256": "33b17a9a9a2397c62b285c52c33a907fdffb476909c99e42dde603f6a7a8b12c"
     },
     {
       "id": "glitch_002",
@@ -485,7 +536,8 @@
       "file": "audio/kenney/glitch_002.ogg",
       "bytes": 5473,
       "license": "CC0-1.0",
-      "creator": "Kenney"
+      "creator": "Kenney",
+      "sha256": "1da06a2e63ce131f5e0316ca27c75fc0d672db7a8f9b986c70693f2bd992eabc"
     },
     {
       "id": "jingle-07",
@@ -495,7 +547,8 @@
       "bytes": 22460,
       "license": "CC0-1.0",
       "creator": "Kenney",
-      "source": "https://kenney.nl/assets/music-jingles"
+      "source": "https://kenney.nl/assets/music-jingles",
+      "sha256": "206b5cb18870c1faa393047cb857eda28441b9682380c9eb5910119ea04c2ece"
     },
     {
       "id": "jingle-10",
@@ -505,7 +558,8 @@
       "bytes": 16151,
       "license": "CC0-1.0",
       "creator": "Kenney",
-      "source": "https://kenney.nl/assets/music-jingles"
+      "source": "https://kenney.nl/assets/music-jingles",
+      "sha256": "88a6645658b15dc327a2377ca7354e364625f081cd6ff9fda0b46dc54f664b71"
     },
     {
       "id": "jingle-14",
@@ -515,7 +569,8 @@
       "bytes": 20532,
       "license": "CC0-1.0",
       "creator": "Kenney",
-      "source": "https://kenney.nl/assets/music-jingles"
+      "source": "https://kenney.nl/assets/music-jingles",
+      "sha256": "a24f6f6f76063d8e0442b15e660896ec4dd11a7be45d19f71088408e002c99f8"
     },
     {
       "id": "jingle-15",
@@ -525,7 +580,8 @@
       "bytes": 16113,
       "license": "CC0-1.0",
       "creator": "Kenney",
-      "source": "https://kenney.nl/assets/music-jingles"
+      "source": "https://kenney.nl/assets/music-jingles",
+      "sha256": "764db253add93d5824a9329faceeb4247e10cf49a4e4e1653a46fa366d5b2138"
     },
     {
       "id": "footstep-00",
@@ -535,7 +591,8 @@
       "bytes": 9475,
       "license": "CC0-1.0",
       "creator": "Kenney",
-      "source": "https://kenney.nl/assets/rpg-audio"
+      "source": "https://kenney.nl/assets/rpg-audio",
+      "sha256": "6fe61ef1fc3bcf0e253bf2eb64759db6cb69e2fe452f4d88cc597ecf78a3d601"
     },
     {
       "id": "footstep-02",
@@ -545,7 +602,8 @@
       "bytes": 9528,
       "license": "CC0-1.0",
       "creator": "Kenney",
-      "source": "https://kenney.nl/assets/rpg-audio"
+      "source": "https://kenney.nl/assets/rpg-audio",
+      "sha256": "2d9575b7dead6e1217ca113991fc5229e9b6d998ea0726ebbb277e7398ab888f"
     },
     {
       "id": "footstep-06",
@@ -555,7 +613,8 @@
       "bytes": 9885,
       "license": "CC0-1.0",
       "creator": "Kenney",
-      "source": "https://kenney.nl/assets/rpg-audio"
+      "source": "https://kenney.nl/assets/rpg-audio",
+      "sha256": "6cabfe7ae95d227a84066c6e17014ac31cc7c89b14ef51d7877e98352d4a64fb"
     },
     {
       "id": "footstep-09",
@@ -565,7 +624,8 @@
       "bytes": 9356,
       "license": "CC0-1.0",
       "creator": "Kenney",
-      "source": "https://kenney.nl/assets/rpg-audio"
+      "source": "https://kenney.nl/assets/rpg-audio",
+      "sha256": "9324ebb9b2c5bcd078dcb523c6518d38a9f34081069d511602c2efb14ce06ce2"
     },
     {
       "id": "soft-dissolve-swift",
@@ -576,7 +636,8 @@
       "license": "Original Catcut preset",
       "group": "Fades",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "be8514772a8529eaad0a99afa7f5353ec81b1d2cd105619c89b47b3f6c72bb67"
     },
     {
       "id": "soft-dissolve-smooth",
@@ -587,7 +648,8 @@
       "license": "Original Catcut preset",
       "group": "Fades",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "c2e24004428df1a7706526234d3eb4795624dc29ef14a3b32a1f2f75a19315f5"
     },
     {
       "id": "soft-dissolve-flow",
@@ -598,7 +660,8 @@
       "license": "Original Catcut preset",
       "group": "Fades",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "da256420af606eebae34884fdd9bbc0e66ed2ec4b05af87e5ff3c49d896ea689"
     },
     {
       "id": "soft-dissolve-bold",
@@ -609,7 +672,8 @@
       "license": "Original Catcut preset",
       "group": "Fades",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "bec5c69736aa6581f53a3d0655b05deca23b151340776d0e8c06dfb52f44da46"
     },
     {
       "id": "soft-dissolve-extended",
@@ -620,7 +684,8 @@
       "license": "Original Catcut preset",
       "group": "Fades",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "158c9a2010284d633e3e5f17e1c9fca58d0f333525e8e782c767f74f6b115cc6"
     },
     {
       "id": "late-reveal-swift",
@@ -631,7 +696,8 @@
       "license": "Original Catcut preset",
       "group": "Fades",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "c5d680c7a2b16df75612c11e809aabd55a4063748a9f36b1aaac01d8dbfc4d57"
     },
     {
       "id": "late-reveal-smooth",
@@ -642,7 +708,8 @@
       "license": "Original Catcut preset",
       "group": "Fades",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "4857c0832526ccba9bbba4ff621d47fd5a34cc14c3ae33bd8799b744fc1bad8e"
     },
     {
       "id": "late-reveal-flow",
@@ -653,7 +720,8 @@
       "license": "Original Catcut preset",
       "group": "Fades",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "5af54e6f823022bd9b79a9f7ec83f958c85f823125ddff1308811a046246d364"
     },
     {
       "id": "late-reveal-bold",
@@ -664,7 +732,8 @@
       "license": "Original Catcut preset",
       "group": "Fades",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "48d7d015cf53dce099641eabc6428436ae45ff6f1d6db82c482ae8235aedd7b6"
     },
     {
       "id": "late-reveal-extended",
@@ -675,7 +744,8 @@
       "license": "Original Catcut preset",
       "group": "Fades",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "b0c66b8b5254dedcf6f77604009acbde9f3bec755b5a51f3e3e1e8fcdbac1536"
     },
     {
       "id": "dip-reveal-swift",
@@ -686,7 +756,8 @@
       "license": "Original Catcut preset",
       "group": "Fades",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "98f93f472af3a6ba06117005c56076057ed9cb38761d1c6bfb3788c97e118f88"
     },
     {
       "id": "dip-reveal-smooth",
@@ -697,7 +768,8 @@
       "license": "Original Catcut preset",
       "group": "Fades",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "91b1cee5554eadb365a41fbba43ebc68ff6c3265193fba87139120548e598e01"
     },
     {
       "id": "dip-reveal-flow",
@@ -708,7 +780,8 @@
       "license": "Original Catcut preset",
       "group": "Fades",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "3e22f7a9d1222d1744eb323f0fcb0d4358bce71bf6bff8c5970bbe20fce95e7f"
     },
     {
       "id": "dip-reveal-bold",
@@ -719,7 +792,8 @@
       "license": "Original Catcut preset",
       "group": "Fades",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "028c7e3eb077de95e07d6a60bef492e80970fade61fbfb1d029e9bfbf89a723c"
     },
     {
       "id": "dip-reveal-extended",
@@ -730,7 +804,8 @@
       "license": "Original Catcut preset",
       "group": "Fades",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "c0f08da345e927c1de686fc5036acd7fafa3aebdf4e0907ef1f4b3113445daf8"
     },
     {
       "id": "slow-bloom-swift",
@@ -741,7 +816,8 @@
       "license": "Original Catcut preset",
       "group": "Fades",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "d8b09aae4270222b6ebc7f077828204161cb9b451cc83a3b8e81dba64060a43c"
     },
     {
       "id": "slow-bloom-smooth",
@@ -752,7 +828,8 @@
       "license": "Original Catcut preset",
       "group": "Fades",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "b3c2fd9de83019e699f71746b75e1db540739b23fbde71ff325d8a6a7bb0d841"
     },
     {
       "id": "slow-bloom-flow",
@@ -763,7 +840,8 @@
       "license": "Original Catcut preset",
       "group": "Fades",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "f78ab29283db880b6d0bc393a9f4e8a434e5bcaae746319dcef015a4c7ce3518"
     },
     {
       "id": "slow-bloom-bold",
@@ -774,7 +852,8 @@
       "license": "Original Catcut preset",
       "group": "Fades",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "e1edd31a4932c24176957c4a05a8349d60ff7dfb84741243aefec5e064ddf00d"
     },
     {
       "id": "slow-bloom-extended",
@@ -785,7 +864,8 @@
       "license": "Original Catcut preset",
       "group": "Fades",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "8613feb04f4d1b9148f6d3e13636bdece40ff60d3e46b0398546b48b7aa889d4"
     },
     {
       "id": "glide-left-swift",
@@ -796,7 +876,8 @@
       "license": "Original Catcut preset",
       "group": "Slides",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "6b927a873b0bb60aa6b799f78a6a315b55f5922ba13b8f56b6501ee274b8f14f"
     },
     {
       "id": "glide-left-smooth",
@@ -807,7 +888,8 @@
       "license": "Original Catcut preset",
       "group": "Slides",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "97f8fbb8d3bf82f3937c9c610a3ed4d048adae5a6fce14b391daa8c51515a9f7"
     },
     {
       "id": "glide-left-flow",
@@ -818,7 +900,8 @@
       "license": "Original Catcut preset",
       "group": "Slides",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "0ae1c10eee90626559562dcc7b72f29c360fd04d1ffc3479c0e5f0444e276dc8"
     },
     {
       "id": "glide-left-bold",
@@ -829,7 +912,8 @@
       "license": "Original Catcut preset",
       "group": "Slides",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "3c67cf0273687f203c26d96debfdeda455449520c2109d9463a0162368bb11c8"
     },
     {
       "id": "glide-left-extended",
@@ -840,7 +924,8 @@
       "license": "Original Catcut preset",
       "group": "Slides",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "0a3b7f7d3ada0e2c53af51bd79c9d7a641cfc67d4557d32a0e8bb849a5c092fa"
     },
     {
       "id": "glide-right-swift",
@@ -851,7 +936,8 @@
       "license": "Original Catcut preset",
       "group": "Slides",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "5c28eaecc120163b1e5cd2a1e8fcd1eea14b7af130ba2a93f6eb3221c9200baf"
     },
     {
       "id": "glide-right-smooth",
@@ -862,7 +948,8 @@
       "license": "Original Catcut preset",
       "group": "Slides",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "ea4a64a295df656b2cca62afe93e7f5e7da8463c714072ff0b4dba41556ce9f4"
     },
     {
       "id": "glide-right-flow",
@@ -873,7 +960,8 @@
       "license": "Original Catcut preset",
       "group": "Slides",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "2a0626265ded426d5eb1d4a1db470624d68370b6aeee773c83f257c0ffd6c541"
     },
     {
       "id": "glide-right-bold",
@@ -884,7 +972,8 @@
       "license": "Original Catcut preset",
       "group": "Slides",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "82fc92c3fada834d6e2aa33d0ab9952195f1c3ddb60877e21f7ea4b57839455b"
     },
     {
       "id": "glide-right-extended",
@@ -895,7 +984,8 @@
       "license": "Original Catcut preset",
       "group": "Slides",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "eed850d7bacd542c1089479005693116562c809705163311e870fb6bcad5ff9a"
     },
     {
       "id": "glide-up-swift",
@@ -906,7 +996,8 @@
       "license": "Original Catcut preset",
       "group": "Slides",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "39c43bf7e0303507dbe924cfd2b4200c8f69386ca4f0a580d463db26615fc417"
     },
     {
       "id": "glide-up-smooth",
@@ -917,7 +1008,8 @@
       "license": "Original Catcut preset",
       "group": "Slides",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "e1fdb4965307e104103e5b1aac4029d0f047f0809370bfe02d21820e64e7892f"
     },
     {
       "id": "glide-up-flow",
@@ -928,7 +1020,8 @@
       "license": "Original Catcut preset",
       "group": "Slides",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "a81bb5de3d494ff42e0498f1474a1b41efaf095b7507152dcec5a2a1e850461d"
     },
     {
       "id": "glide-up-bold",
@@ -939,7 +1032,8 @@
       "license": "Original Catcut preset",
       "group": "Slides",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "1fb8fbf2365ebfafdb364d1a6aa6bad9c37b9426a5d1b5c2011f940c97859eff"
     },
     {
       "id": "glide-up-extended",
@@ -950,7 +1044,8 @@
       "license": "Original Catcut preset",
       "group": "Slides",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "b5e4028509049654d128ff9b634ff64bae35d5b814d28c0eddd0f8c004167117"
     },
     {
       "id": "glide-down-swift",
@@ -961,7 +1056,8 @@
       "license": "Original Catcut preset",
       "group": "Slides",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "87515d45cb5862b92993bac24424755fa68ae2bb2265a0f23de6d74173e8b3d6"
     },
     {
       "id": "glide-down-smooth",
@@ -972,7 +1068,8 @@
       "license": "Original Catcut preset",
       "group": "Slides",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "15ea3adbe4b6884934b2cff3a4ca3ddb28e8073d42c62aac909f99703d048cfb"
     },
     {
       "id": "glide-down-flow",
@@ -983,7 +1080,8 @@
       "license": "Original Catcut preset",
       "group": "Slides",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "29c835b443b628e024f567660a963310e640e9afac9ad4c365764cc5373c91e7"
     },
     {
       "id": "glide-down-bold",
@@ -994,7 +1092,8 @@
       "license": "Original Catcut preset",
       "group": "Slides",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "a40e2d4e08909c3e6c8bee262330134086ec640c7702a2d9d3f43421802df183"
     },
     {
       "id": "glide-down-extended",
@@ -1005,7 +1104,8 @@
       "license": "Original Catcut preset",
       "group": "Slides",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "6d8b70829c4607026a17763815d04e7f05899021d134b34ebd5916bcca554d09"
     },
     {
       "id": "lens-push-swift",
@@ -1016,7 +1116,8 @@
       "license": "Original Catcut preset",
       "group": "Zoom",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "8e86b9b4a32eea714329421adeeb1f0281e03290d9166f614fb46f04c851777d"
     },
     {
       "id": "lens-push-smooth",
@@ -1027,7 +1128,8 @@
       "license": "Original Catcut preset",
       "group": "Zoom",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "78a32aa617da278ec5825d6cb52636a1e97bfa579a54af68c50c3f7849c9c0ad"
     },
     {
       "id": "lens-push-flow",
@@ -1038,7 +1140,8 @@
       "license": "Original Catcut preset",
       "group": "Zoom",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "891b17e3ff5592f2d33f812930792c65d4aaa4050b5c2133d0adc13395102fca"
     },
     {
       "id": "lens-push-bold",
@@ -1049,7 +1152,8 @@
       "license": "Original Catcut preset",
       "group": "Zoom",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "b85298d822ca175427e8411f40d3d8b1830a592a4605017da216952925745bb4"
     },
     {
       "id": "lens-push-extended",
@@ -1060,7 +1164,8 @@
       "license": "Original Catcut preset",
       "group": "Zoom",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "30bb5da7fa5670c1ee6d636c5fc6bc8a8c33268a7dedc8d0122c56ebed95436b"
     },
     {
       "id": "lens-pull-swift",
@@ -1071,7 +1176,8 @@
       "license": "Original Catcut preset",
       "group": "Zoom",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "e3f6a94d6a306f9a6e51d5415b4393cb8e9b6131a61ea576a8ba2c90dfe619d5"
     },
     {
       "id": "lens-pull-smooth",
@@ -1082,7 +1188,8 @@
       "license": "Original Catcut preset",
       "group": "Zoom",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "ed580e5143f7b6a84148e027430412cbabfe184646a19a22a7e2ab031c8473de"
     },
     {
       "id": "lens-pull-flow",
@@ -1093,7 +1200,8 @@
       "license": "Original Catcut preset",
       "group": "Zoom",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "233e1e4b25324cc7fcd34edd2dd896b279332889d6201db4cf1e4dbe5cb5702a"
     },
     {
       "id": "lens-pull-bold",
@@ -1104,7 +1212,8 @@
       "license": "Original Catcut preset",
       "group": "Zoom",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "57c6ca697dbafb9f824922d6f12a96b944fa5bfc8846455245f4f7649d6bc46d"
     },
     {
       "id": "lens-pull-extended",
@@ -1115,7 +1224,8 @@
       "license": "Original Catcut preset",
       "group": "Zoom",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "c3170a4e10815ac300666e37056617224fdcad1304c4cbda53d55f1ec34ceb43"
     },
     {
       "id": "center-bloom-swift",
@@ -1126,7 +1236,8 @@
       "license": "Original Catcut preset",
       "group": "Zoom",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "0780dfcc741f615daf69f132cbff23debe0fabd3fe4ab2df908d78535b334aac"
     },
     {
       "id": "center-bloom-smooth",
@@ -1137,7 +1248,8 @@
       "license": "Original Catcut preset",
       "group": "Zoom",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "a1db7120c90b9899dc0008c6adc0f5bd37f44f85baf176e303ea7745b549a217"
     },
     {
       "id": "center-bloom-flow",
@@ -1148,7 +1260,8 @@
       "license": "Original Catcut preset",
       "group": "Zoom",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "b913b58976669252c91eba6e5c6ed645f84533a44ad85f644a84226dfa3aee7a"
     },
     {
       "id": "center-bloom-bold",
@@ -1159,7 +1272,8 @@
       "license": "Original Catcut preset",
       "group": "Zoom",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "0b23808b541ced0f202c7a9f4348c76366497e6c4b079c545978a5934fda27bc"
     },
     {
       "id": "center-bloom-extended",
@@ -1170,7 +1284,8 @@
       "license": "Original Catcut preset",
       "group": "Zoom",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "2cf840eb3dc80e05ea32b1a091e7a126a1016e1d6b3ff08c4588afba2761453b"
     },
     {
       "id": "snap-focus-swift",
@@ -1181,7 +1296,8 @@
       "license": "Original Catcut preset",
       "group": "Zoom",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "61d2011f69b191079a84e58d4e78fb7538d9eb5826b5f24ff67345d5ef7c313b"
     },
     {
       "id": "snap-focus-smooth",
@@ -1192,7 +1308,8 @@
       "license": "Original Catcut preset",
       "group": "Zoom",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "5eeaf033516bcc845e4fd6e84ace3d8786cfb3caeb3f20768a3ea25b52471909"
     },
     {
       "id": "snap-focus-flow",
@@ -1203,7 +1320,8 @@
       "license": "Original Catcut preset",
       "group": "Zoom",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "5649cfd75e646c8ea7ac782aef49f3d8bb330704bb9645e1503d9005d8c196c1"
     },
     {
       "id": "snap-focus-bold",
@@ -1214,7 +1332,8 @@
       "license": "Original Catcut preset",
       "group": "Zoom",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "32fda26fe57e38d5a9945b3079b2dd8aeda7c6d40bc25a71934ae5524b3989a8"
     },
     {
       "id": "snap-focus-extended",
@@ -1225,7 +1344,8 @@
       "license": "Original Catcut preset",
       "group": "Zoom",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "6a4a050bc52ce57191827e23f40fed1fe331ddfef2822ca0a7dfe96f39108941"
     },
     {
       "id": "northwest-sweep-swift",
@@ -1236,7 +1356,8 @@
       "license": "Original Catcut preset",
       "group": "Diagonal",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "c1b7ca1b8a8b00c4828de9de6a3beeb3976c21f67c03eb325f80f277fdfc02f9"
     },
     {
       "id": "northwest-sweep-smooth",
@@ -1247,7 +1368,8 @@
       "license": "Original Catcut preset",
       "group": "Diagonal",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "45e1b1abc216aa4576d3b4b12d291300c37ecd8950dd767ad54913868d537ae9"
     },
     {
       "id": "northwest-sweep-flow",
@@ -1258,7 +1380,8 @@
       "license": "Original Catcut preset",
       "group": "Diagonal",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "6cc6e04162ee2516c566db034373bd8e0cae2020154e96061f4dd1b1059dadcb"
     },
     {
       "id": "northwest-sweep-bold",
@@ -1269,7 +1392,8 @@
       "license": "Original Catcut preset",
       "group": "Diagonal",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "0e6753e69979abb0f5950a5ce3c68e70531aceeb787bac76d453fde79dca940e"
     },
     {
       "id": "northwest-sweep-extended",
@@ -1280,7 +1404,8 @@
       "license": "Original Catcut preset",
       "group": "Diagonal",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "b01de2fb9c38922ef8b69e095f410f54129f7862bb55c064f0f5f672425275bb"
     },
     {
       "id": "northeast-sweep-swift",
@@ -1291,7 +1416,8 @@
       "license": "Original Catcut preset",
       "group": "Diagonal",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "fd26a0b4d3ab1e8f33f6d90c4e86d5f2af0734a51a3463b9d3e1a252c6046ad0"
     },
     {
       "id": "northeast-sweep-smooth",
@@ -1302,7 +1428,8 @@
       "license": "Original Catcut preset",
       "group": "Diagonal",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "7f868902d242a3493214f31f42b02119590177d14e516f7346392b68a71c85cd"
     },
     {
       "id": "northeast-sweep-flow",
@@ -1313,7 +1440,8 @@
       "license": "Original Catcut preset",
       "group": "Diagonal",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "2262b1139376df75a87cc77d2016438a3ad88373a1ace48cc186d1d57a4f68db"
     },
     {
       "id": "northeast-sweep-bold",
@@ -1324,7 +1452,8 @@
       "license": "Original Catcut preset",
       "group": "Diagonal",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "92359b7abe605013ae7f98da7e513054cf603bd00aa04551d92b2d688f97e34c"
     },
     {
       "id": "northeast-sweep-extended",
@@ -1335,7 +1464,8 @@
       "license": "Original Catcut preset",
       "group": "Diagonal",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "193dc88f11c902e35a1933ff84e008dbd1b0f1d8829e1f7199b45c670368b748"
     },
     {
       "id": "southwest-sweep-swift",
@@ -1346,7 +1476,8 @@
       "license": "Original Catcut preset",
       "group": "Diagonal",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "777c915de0f31aeb0244a856758ee693d3eb82aaad6e4c19daaf3ef27390344f"
     },
     {
       "id": "southwest-sweep-smooth",
@@ -1357,7 +1488,8 @@
       "license": "Original Catcut preset",
       "group": "Diagonal",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "6669ac2012a92d8040f99136c5b7917b044492aca8e77f9da16ba487b6fcf2ca"
     },
     {
       "id": "southwest-sweep-flow",
@@ -1368,7 +1500,8 @@
       "license": "Original Catcut preset",
       "group": "Diagonal",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "50f44a65c12ec061d6e6768eb33cb41bc5c399ecf01b627b5c86cae941df3cfa"
     },
     {
       "id": "southwest-sweep-bold",
@@ -1379,7 +1512,8 @@
       "license": "Original Catcut preset",
       "group": "Diagonal",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "005a77aa3e22fc2b59bf53b256c66924dd205a3717e153070325ce05175ef211"
     },
     {
       "id": "southwest-sweep-extended",
@@ -1390,7 +1524,8 @@
       "license": "Original Catcut preset",
       "group": "Diagonal",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "6e3f61527aa43d80bea5e54145e05b875c818941db1d86c847c68fe43b6bb8ee"
     },
     {
       "id": "southeast-sweep-swift",
@@ -1401,7 +1536,8 @@
       "license": "Original Catcut preset",
       "group": "Diagonal",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "80146705a4cd449e0b9f45c16ec22648839174e52fd75a1f9ee804a46d527694"
     },
     {
       "id": "southeast-sweep-smooth",
@@ -1412,7 +1548,8 @@
       "license": "Original Catcut preset",
       "group": "Diagonal",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "4d9c69558dc212d60c1c4e1c518a9a71a4e844ae3e63893abef5b61fe2dd6db9"
     },
     {
       "id": "southeast-sweep-flow",
@@ -1423,7 +1560,8 @@
       "license": "Original Catcut preset",
       "group": "Diagonal",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "d5429d62474e145cb07010706b8c60c239ea4cbaecf5bb086a728172eabcd4e1"
     },
     {
       "id": "southeast-sweep-bold",
@@ -1434,7 +1572,8 @@
       "license": "Original Catcut preset",
       "group": "Diagonal",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "73b72df0644deeac4620c310783396a2669ca404859e08ac813f765526dc502f"
     },
     {
       "id": "southeast-sweep-extended",
@@ -1445,7 +1584,8 @@
       "license": "Original Catcut preset",
       "group": "Diagonal",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "a99f437c07d1b8eda1d73dfa858440c24ba7e17c0cba67836d8330a192148e04"
     },
     {
       "id": "spring-left-swift",
@@ -1456,7 +1596,8 @@
       "license": "Original Catcut preset",
       "group": "Bounce and Pop",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "45fa77bfda959bec231174f7fba4448aa19b2944e037abcfdbc484bc3184347a"
     },
     {
       "id": "spring-left-smooth",
@@ -1467,7 +1608,8 @@
       "license": "Original Catcut preset",
       "group": "Bounce and Pop",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "00ab6d5cc34746b6c99025b3bcc6dcb6acb1f9542cc423feff6a4f9cf9ada2ed"
     },
     {
       "id": "spring-left-flow",
@@ -1478,7 +1620,8 @@
       "license": "Original Catcut preset",
       "group": "Bounce and Pop",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "3736e466fba83d3ea0d1c84f28ab386ed0f48d217eae653cc6273056c9e5d506"
     },
     {
       "id": "spring-left-bold",
@@ -1489,7 +1632,8 @@
       "license": "Original Catcut preset",
       "group": "Bounce and Pop",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "9b6db0e362f13b6d1a949534cb1f566e401ebccfc56763841913038646814f63"
     },
     {
       "id": "spring-left-extended",
@@ -1500,7 +1644,8 @@
       "license": "Original Catcut preset",
       "group": "Bounce and Pop",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "d2bf52e37b6a7798d28e3236b81f1e8ee7600fd2f23c4b980e25880334a904f2"
     },
     {
       "id": "spring-right-swift",
@@ -1511,7 +1656,8 @@
       "license": "Original Catcut preset",
       "group": "Bounce and Pop",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "739830b285846ae81efd15ee4666d47350bbe662cca9100a62fe1bf56bbd543b"
     },
     {
       "id": "spring-right-smooth",
@@ -1522,7 +1668,8 @@
       "license": "Original Catcut preset",
       "group": "Bounce and Pop",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "2892dc5021318aa4047c7f577db85785998dcdbe259239c3064178ed60d0174a"
     },
     {
       "id": "spring-right-flow",
@@ -1533,7 +1680,8 @@
       "license": "Original Catcut preset",
       "group": "Bounce and Pop",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "bb16dc9cec164291260d8dee42842d425baf53235d2563b9c944f794d0c74c2c"
     },
     {
       "id": "spring-right-bold",
@@ -1544,7 +1692,8 @@
       "license": "Original Catcut preset",
       "group": "Bounce and Pop",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "d0641512b51d881f036a6295f237f4c1afd0d93c3afdf3d28bab63d142aa1537"
     },
     {
       "id": "spring-right-extended",
@@ -1555,7 +1704,8 @@
       "license": "Original Catcut preset",
       "group": "Bounce and Pop",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "f792dcc4910e9ee84dd433c64951b8a138e357718ab09b58bdc4c41d9148f138"
     },
     {
       "id": "elastic-rise-swift",
@@ -1566,7 +1716,8 @@
       "license": "Original Catcut preset",
       "group": "Bounce and Pop",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "5a14fd3c35abc29426bd985262fdc44a0d72e50ce2fe06ffc58f65592ff6fdf1"
     },
     {
       "id": "elastic-rise-smooth",
@@ -1577,7 +1728,8 @@
       "license": "Original Catcut preset",
       "group": "Bounce and Pop",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "61196a8ed8436facd78a45b69f17e25e2729f8894acb90e16608f1d8f7c167ad"
     },
     {
       "id": "elastic-rise-flow",
@@ -1588,7 +1740,8 @@
       "license": "Original Catcut preset",
       "group": "Bounce and Pop",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "734457909b9c317ae04bd2b1ec1f0a42ab1c3de90da12dffd8d649e1fc307ade"
     },
     {
       "id": "elastic-rise-bold",
@@ -1599,7 +1752,8 @@
       "license": "Original Catcut preset",
       "group": "Bounce and Pop",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "5b8dd0fba68cea6a85129e9b7f9bcfbdab3e753011b32145ec709e089945dde6"
     },
     {
       "id": "elastic-rise-extended",
@@ -1610,7 +1764,8 @@
       "license": "Original Catcut preset",
       "group": "Bounce and Pop",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "66857b4f5c43bef4c22c4c44bd32cb429b404628faf2a5ddb622b554756c91cd"
     },
     {
       "id": "elastic-zoom-swift",
@@ -1621,7 +1776,8 @@
       "license": "Original Catcut preset",
       "group": "Bounce and Pop",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "3b3cb2360ca316feb2f1044429ac82e0304ca48a4a98aad4cdc39f55b1bc0e13"
     },
     {
       "id": "elastic-zoom-smooth",
@@ -1632,7 +1788,8 @@
       "license": "Original Catcut preset",
       "group": "Bounce and Pop",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "3007a37bb34e1e637d4e27aa39f016ea2327cca3435166c3e4661d90b742a883"
     },
     {
       "id": "elastic-zoom-flow",
@@ -1643,7 +1800,8 @@
       "license": "Original Catcut preset",
       "group": "Bounce and Pop",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "a6446a63cb8a0365496389190ca9e2a943f5f7a02accc51652d6757060ce8778"
     },
     {
       "id": "elastic-zoom-bold",
@@ -1654,7 +1812,8 @@
       "license": "Original Catcut preset",
       "group": "Bounce and Pop",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "271de482827a1955fd94aae58717ceba6a240f309173a62522474647cc3b29f0"
     },
     {
       "id": "elastic-zoom-extended",
@@ -1665,7 +1824,8 @@
       "license": "Original Catcut preset",
       "group": "Bounce and Pop",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "8032977260128724c3e8c5a87dbc1d55da21d2b6b31fa26eb08a0db42e601cd6"
     },
     {
       "id": "handheld-reveal-swift",
@@ -1676,7 +1836,8 @@
       "license": "Original Catcut preset",
       "group": "Camera Motion",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "7de88c5fb93cfe57f0e6386f4f20202fc98e8248d1909d14ecd89d0aa08e7351"
     },
     {
       "id": "handheld-reveal-smooth",
@@ -1687,7 +1848,8 @@
       "license": "Original Catcut preset",
       "group": "Camera Motion",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "b77e7e9307bed819ad2f3980d893679e7cfc0b558603aec7ce00586ad7b65fb8"
     },
     {
       "id": "handheld-reveal-flow",
@@ -1698,7 +1860,8 @@
       "license": "Original Catcut preset",
       "group": "Camera Motion",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "333902e44580aad929f16ce32e88bf775336aede29495033552ea13251690d8f"
     },
     {
       "id": "handheld-reveal-bold",
@@ -1709,7 +1872,8 @@
       "license": "Original Catcut preset",
       "group": "Camera Motion",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "e1032933fb29041f978cc9b2fedb75477cac327ee9c11ccc32e0c880d607752c"
     },
     {
       "id": "handheld-reveal-extended",
@@ -1720,7 +1884,8 @@
       "license": "Original Catcut preset",
       "group": "Camera Motion",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "59a4b76105292a0e8949f6c328f1fd7018ee8a85d21dbf63525a6012d7857ae5"
     },
     {
       "id": "impact-shake-swift",
@@ -1731,7 +1896,8 @@
       "license": "Original Catcut preset",
       "group": "Camera Motion",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "6b1a694404e6fdd0c947daed0d47f437794981ca5ecf7b8924e0b07dd6b06cdb"
     },
     {
       "id": "impact-shake-smooth",
@@ -1742,7 +1908,8 @@
       "license": "Original Catcut preset",
       "group": "Camera Motion",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "b47eeb53ffdbe1ef2172fc78d1e6c6c239f9e9bb4fc33cb9cbdddcfd46e63c90"
     },
     {
       "id": "impact-shake-flow",
@@ -1753,7 +1920,8 @@
       "license": "Original Catcut preset",
       "group": "Camera Motion",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "6e0713f82f63ee2ba5e02ab7dd0f6d908b6b543307b57412b7e2b2fcb447192f"
     },
     {
       "id": "impact-shake-bold",
@@ -1764,7 +1932,8 @@
       "license": "Original Catcut preset",
       "group": "Camera Motion",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "1a21d20a000a69531f3f59ffac874d1f563f7ead666a33141c7eaeecfd901255"
     },
     {
       "id": "impact-shake-extended",
@@ -1775,7 +1944,8 @@
       "license": "Original Catcut preset",
       "group": "Camera Motion",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "d8f7f5c37b8aef3de24f054664a1f35eca73252ee9148788517dde2d4b0b2c0f"
     },
     {
       "id": "vertical-jolt-swift",
@@ -1786,7 +1956,8 @@
       "license": "Original Catcut preset",
       "group": "Camera Motion",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "3882f00a52803035011bfdb05e999b9192b1828c7141eab60e15447cdfdbd91b"
     },
     {
       "id": "vertical-jolt-smooth",
@@ -1797,7 +1968,8 @@
       "license": "Original Catcut preset",
       "group": "Camera Motion",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "5e15f9ac23b09d7dcd23b91a3238cbb8b0739b8badbfbc41e89072a1aa1a9eed"
     },
     {
       "id": "vertical-jolt-flow",
@@ -1808,7 +1980,8 @@
       "license": "Original Catcut preset",
       "group": "Camera Motion",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "9294fce27250a1a8eb00e53d103b704d118621b37d1630855e493234351db96f"
     },
     {
       "id": "vertical-jolt-bold",
@@ -1819,7 +1992,8 @@
       "license": "Original Catcut preset",
       "group": "Camera Motion",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "f53428efedeafca74a533b1081e840fb23219e0151fafad2839414428691f159"
     },
     {
       "id": "vertical-jolt-extended",
@@ -1830,7 +2004,8 @@
       "license": "Original Catcut preset",
       "group": "Camera Motion",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "3586307eea45925e1c0500500fd618c666326ccdacbe3b4c8c273bbac118c8f3"
     },
     {
       "id": "drift-focus-swift",
@@ -1841,7 +2016,8 @@
       "license": "Original Catcut preset",
       "group": "Camera Motion",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "d0186a2bcb49a9872509fc8d1d38270259fd9eb406cd0f7b40d906991e6a2394"
     },
     {
       "id": "drift-focus-smooth",
@@ -1852,7 +2028,8 @@
       "license": "Original Catcut preset",
       "group": "Camera Motion",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "780922029577095714381afda529752634cb4bb794637d8e611377eb7859ef0f"
     },
     {
       "id": "drift-focus-flow",
@@ -1863,7 +2040,8 @@
       "license": "Original Catcut preset",
       "group": "Camera Motion",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "8d2a466fb7603ab2df6e07dbec55942dd134826f37426f8e53fc9683467e1dd5"
     },
     {
       "id": "drift-focus-bold",
@@ -1874,7 +2052,8 @@
       "license": "Original Catcut preset",
       "group": "Camera Motion",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "a100f0a23b2af98ab493eacff50d6f956d99cd8470538c764569772df4e735b6"
     },
     {
       "id": "drift-focus-extended",
@@ -1885,7 +2064,8 @@
       "license": "Original Catcut preset",
       "group": "Camera Motion",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "003d9950d90a77306668a3e588aa618bad9e49736a594af7c4cef5f85e277a3c"
     },
     {
       "id": "film-float-swift",
@@ -1896,7 +2076,8 @@
       "license": "Original Catcut preset",
       "group": "Cinematic",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "241adb305da994df41c94a956f1b9a891214cd63bcb6d678d9f10cc78ab65357"
     },
     {
       "id": "film-float-smooth",
@@ -1907,7 +2088,8 @@
       "license": "Original Catcut preset",
       "group": "Cinematic",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "1ba19126db0d6ea1b16a2ae014666927a5de9858583dd2254aa9426dafc15a09"
     },
     {
       "id": "film-float-flow",
@@ -1918,7 +2100,8 @@
       "license": "Original Catcut preset",
       "group": "Cinematic",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "bb0baf0962be8d18d3b8f51ecae01acee27e3a540cd60d81db4ee3cfccf15d48"
     },
     {
       "id": "film-float-bold",
@@ -1929,7 +2112,8 @@
       "license": "Original Catcut preset",
       "group": "Cinematic",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "b5f59d9e2c79f60abc7a9508604c7240da1906c1150af0357dc83fbd807346c9"
     },
     {
       "id": "film-float-extended",
@@ -1940,7 +2124,8 @@
       "license": "Original Catcut preset",
       "group": "Cinematic",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "927a508815500276d3b6c0566218ed9c15e58ebc9fb29a8cbbdc7469b9af6d07"
     },
     {
       "id": "slow-dolly-swift",
@@ -1951,7 +2136,8 @@
       "license": "Original Catcut preset",
       "group": "Cinematic",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "069e71816b1fa25d761aef6c8f511e5320ec75bad62b064408317753d28cf582"
     },
     {
       "id": "slow-dolly-smooth",
@@ -1962,7 +2148,8 @@
       "license": "Original Catcut preset",
       "group": "Cinematic",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "28af6158e8f0269e050d1899d6b5b6de93baa7972f733852351eede45d36a5c0"
     },
     {
       "id": "slow-dolly-flow",
@@ -1973,7 +2160,8 @@
       "license": "Original Catcut preset",
       "group": "Cinematic",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "e493d4c03a52cbe0598baffea9d9528e6bd26fd35b240b6277a28839f28c1dad"
     },
     {
       "id": "slow-dolly-bold",
@@ -1984,7 +2172,8 @@
       "license": "Original Catcut preset",
       "group": "Cinematic",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "833374540b3ab860003ccef91d72108cdd74b21bc5df220fa96bc8e6956ed586"
     },
     {
       "id": "slow-dolly-extended",
@@ -1995,7 +2184,8 @@
       "license": "Original Catcut preset",
       "group": "Cinematic",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "52027752c46c5e550738dea98c45a2ddd1108efe7ac4c9987ea46e86d15baf1c"
     },
     {
       "id": "wide-entrance-swift",
@@ -2006,7 +2196,8 @@
       "license": "Original Catcut preset",
       "group": "Cinematic",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "f9d174aa3468d3b6603fd5d38ad17a6ed0227869367977869c9dc5a447173970"
     },
     {
       "id": "wide-entrance-smooth",
@@ -2017,7 +2208,8 @@
       "license": "Original Catcut preset",
       "group": "Cinematic",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "0eafb0394653ba0777076362da106dbc136eb19299991d91c51e6dd2d83d8d3c"
     },
     {
       "id": "wide-entrance-flow",
@@ -2028,7 +2220,8 @@
       "license": "Original Catcut preset",
       "group": "Cinematic",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "2dd3ca18ae5d388881ce0430f4ad03afb9277bce3a959a72c0eeab65fb209eac"
     },
     {
       "id": "wide-entrance-bold",
@@ -2039,7 +2232,8 @@
       "license": "Original Catcut preset",
       "group": "Cinematic",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "7e961c51087c262a226f01614395d0975e95363e8f7ea9a7233e112d3c5e9ca9"
     },
     {
       "id": "wide-entrance-extended",
@@ -2050,7 +2244,8 @@
       "license": "Original Catcut preset",
       "group": "Cinematic",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "1d004e6609afd8dd0e46262df6d8edd965f8727ca180a995e4f4ee8a2f79454f"
     },
     {
       "id": "drama-reveal-swift",
@@ -2061,7 +2256,8 @@
       "license": "Original Catcut preset",
       "group": "Cinematic",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "72d275cd439d7fd316057bbe80870c2d0c0f909878adb8f3adce0462d0da2c7c"
     },
     {
       "id": "drama-reveal-smooth",
@@ -2072,7 +2268,8 @@
       "license": "Original Catcut preset",
       "group": "Cinematic",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "15a5881a749daa3b796905f2ef661216c47c93e3d4c568d31e5b755683b6674b"
     },
     {
       "id": "drama-reveal-flow",
@@ -2083,7 +2280,8 @@
       "license": "Original Catcut preset",
       "group": "Cinematic",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "1f5998b43ed7ac0aa3c788fd2db99aa95c3d7e06e5b4ccc67961f581b6d5b935"
     },
     {
       "id": "drama-reveal-bold",
@@ -2094,7 +2292,8 @@
       "license": "Original Catcut preset",
       "group": "Cinematic",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "d39571777d3a55490274c802d673afdeef592ec5bee6aacffd661e1ab74009f5"
     },
     {
       "id": "drama-reveal-extended",
@@ -2105,7 +2304,8 @@
       "license": "Original Catcut preset",
       "group": "Cinematic",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "5b6c4cd178db5e5f4459b27eed9cba6d99abc9d1394c729f8b5bb279b45e028b"
     },
     {
       "id": "whip-left-swift",
@@ -2116,7 +2316,8 @@
       "license": "Original Catcut preset",
       "group": "Whip and Push",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "f1c169b7da18b7625c0b392ff8a8a4a454cc1aca73ad8c9a10925a9663b7352e"
     },
     {
       "id": "whip-left-smooth",
@@ -2127,7 +2328,8 @@
       "license": "Original Catcut preset",
       "group": "Whip and Push",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "d1d300f90e6129fbb6ef54c7e4dbbc32ebb0c4f33f494a464ce3c5901b35496d"
     },
     {
       "id": "whip-left-flow",
@@ -2138,7 +2340,8 @@
       "license": "Original Catcut preset",
       "group": "Whip and Push",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "ed57ab37ec2d013b4b112f4374a01bb11cf0fe2bfa25f7fdc50e875239b41638"
     },
     {
       "id": "whip-left-bold",
@@ -2149,7 +2352,8 @@
       "license": "Original Catcut preset",
       "group": "Whip and Push",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "f7588285e8ea327fadbee5493f9ac2c57fbce1e15c1be94808db7b8a899e2236"
     },
     {
       "id": "whip-left-extended",
@@ -2160,7 +2364,8 @@
       "license": "Original Catcut preset",
       "group": "Whip and Push",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "015c2141d5877f987be664244c6010ef403e74cea3c67e076b622072348e0af5"
     },
     {
       "id": "whip-right-swift",
@@ -2171,7 +2376,8 @@
       "license": "Original Catcut preset",
       "group": "Whip and Push",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "a1ace6ee11ba30eb4be7a8c36b523b6567e7f6ebb80481ea14ce4ef3363c7e9e"
     },
     {
       "id": "whip-right-smooth",
@@ -2182,7 +2388,8 @@
       "license": "Original Catcut preset",
       "group": "Whip and Push",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "a4fa91934a2fb0b6b4815de8e68ea10689b8c1a5e5fe7ec3f28a18ea27e77dcb"
     },
     {
       "id": "whip-right-flow",
@@ -2193,7 +2400,8 @@
       "license": "Original Catcut preset",
       "group": "Whip and Push",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "605de3b107c897db0aed238ef3fab3fc96bb65c17b963e8e64f8544d97cbd8fc"
     },
     {
       "id": "whip-right-bold",
@@ -2204,7 +2412,8 @@
       "license": "Original Catcut preset",
       "group": "Whip and Push",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "d1941eb50a2be86f7e4f80d4eba96de64513feffaaebbe68872e2c6b038c40c5"
     },
     {
       "id": "whip-right-extended",
@@ -2215,7 +2424,8 @@
       "license": "Original Catcut preset",
       "group": "Whip and Push",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "b1895fb6b9a1965acac16a222ed9638155ad703ec318637cef7e25ff11538b5c"
     },
     {
       "id": "whip-up-swift",
@@ -2226,7 +2436,8 @@
       "license": "Original Catcut preset",
       "group": "Whip and Push",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "67bd75e05ab630a1b3a692c3b5dad76360edcc11a9a6ff6056777537b39a784f"
     },
     {
       "id": "whip-up-smooth",
@@ -2237,7 +2448,8 @@
       "license": "Original Catcut preset",
       "group": "Whip and Push",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "0e146da6be421f546ce6177b91f25f6f51df7858a0a5acc6c681b9d8fcb6a814"
     },
     {
       "id": "whip-up-flow",
@@ -2248,7 +2460,8 @@
       "license": "Original Catcut preset",
       "group": "Whip and Push",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "0f733f7080e8534b1d458e78595b3f84857901d1cf66e72e7c5fac84d44d7d5b"
     },
     {
       "id": "whip-up-bold",
@@ -2259,7 +2472,8 @@
       "license": "Original Catcut preset",
       "group": "Whip and Push",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "b127d8b5284b65fdd0694a54cb8df77431ee22d229d4f898a17ad09de623bed9"
     },
     {
       "id": "whip-up-extended",
@@ -2270,7 +2484,8 @@
       "license": "Original Catcut preset",
       "group": "Whip and Push",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "a520de6d697b78495010dfaffb6274bff31330435ef28123a5fdc4ff8dee367b"
     },
     {
       "id": "whip-down-swift",
@@ -2281,7 +2496,8 @@
       "license": "Original Catcut preset",
       "group": "Whip and Push",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "cbaefc8443763be02d6a58c7da39a70843f50352b54235c6ba356119b023e22c"
     },
     {
       "id": "whip-down-smooth",
@@ -2292,7 +2508,8 @@
       "license": "Original Catcut preset",
       "group": "Whip and Push",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "f43561a9351bc4d0f82316181a3284f35e051e5fd4684fbf670d0142869427bc"
     },
     {
       "id": "whip-down-flow",
@@ -2303,7 +2520,8 @@
       "license": "Original Catcut preset",
       "group": "Whip and Push",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "390587a6bdda25a1fdafcbe59dcf78ff340919e1e7bf910c0c90aece3f23c7cd"
     },
     {
       "id": "whip-down-bold",
@@ -2314,7 +2532,8 @@
       "license": "Original Catcut preset",
       "group": "Whip and Push",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "c8bedd29de66d36fb34152a6c86ecb2f784e23e9cf0a42864a67d96c363012bb"
     },
     {
       "id": "whip-down-extended",
@@ -2325,7 +2544,8 @@
       "license": "Original Catcut preset",
       "group": "Whip and Push",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "72eef97129fe424f426f64d6e2b423f05de122228268e7f76af960f0b7dea573"
     },
     {
       "id": "pixel-jitter-swift",
@@ -2336,7 +2556,8 @@
       "license": "Original Catcut preset",
       "group": "Digital Motion",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "3b1a9cd42862e93393481fd5c45330ccfba9b2577e8e1e3c5d964847d4fbf197"
     },
     {
       "id": "pixel-jitter-smooth",
@@ -2347,7 +2568,8 @@
       "license": "Original Catcut preset",
       "group": "Digital Motion",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "1aaefb39fe7fdefb8d9cf8f25f55182176926a66e7d16479db1a00df2bbb5816"
     },
     {
       "id": "pixel-jitter-flow",
@@ -2358,7 +2580,8 @@
       "license": "Original Catcut preset",
       "group": "Digital Motion",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "8ccdd573a8ef33ca20913210103e7efc26f6e35b53ec9b7985919bc913e4e640"
     },
     {
       "id": "pixel-jitter-bold",
@@ -2369,7 +2592,8 @@
       "license": "Original Catcut preset",
       "group": "Digital Motion",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "2baf44888445c24bf4d121eb14706b49b9808b35b15d2fd09ceeb619e0ebe677"
     },
     {
       "id": "pixel-jitter-extended",
@@ -2380,7 +2604,8 @@
       "license": "Original Catcut preset",
       "group": "Digital Motion",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "aabb9abb4d1e8fe5f397bd221dc5bbf3b908f65e642de919b45ad39b510c3f5c"
     },
     {
       "id": "signal-jump-swift",
@@ -2391,7 +2616,8 @@
       "license": "Original Catcut preset",
       "group": "Digital Motion",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "06f98775790fb857c6ac63a442a0f944f12e93fee22dd96fa3cabc21717d57ac"
     },
     {
       "id": "signal-jump-smooth",
@@ -2402,7 +2628,8 @@
       "license": "Original Catcut preset",
       "group": "Digital Motion",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "73d2ce8155faa296c00fafb3839a0ef9f13a22fc1a9c531bb44db6988aa3445e"
     },
     {
       "id": "signal-jump-flow",
@@ -2413,7 +2640,8 @@
       "license": "Original Catcut preset",
       "group": "Digital Motion",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "d0f831f05e168f86fb06b125c0bba4af21b47db98de96ad5e310667262260ec1"
     },
     {
       "id": "signal-jump-bold",
@@ -2424,7 +2652,8 @@
       "license": "Original Catcut preset",
       "group": "Digital Motion",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "8f9b4674c3fd6df53919fed866cd38a8e59047122e2598c8465cdad842d4bc31"
     },
     {
       "id": "signal-jump-extended",
@@ -2435,7 +2664,8 @@
       "license": "Original Catcut preset",
       "group": "Digital Motion",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "9b97ee825900421b23873f1b678b4263aad96a6d59a90c7ebcfcd7646a110a11"
     },
     {
       "id": "offset-pulse-swift",
@@ -2446,7 +2676,8 @@
       "license": "Original Catcut preset",
       "group": "Digital Motion",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "0f3b4e773f9d594f5327c87a859bb56581264854d30461ccee1da7deb04c07b3"
     },
     {
       "id": "offset-pulse-smooth",
@@ -2457,7 +2688,8 @@
       "license": "Original Catcut preset",
       "group": "Digital Motion",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "5fccd6f3a4ff008552199ba3ff399e7e3e5ff944db15990a33e793a5b0420d47"
     },
     {
       "id": "offset-pulse-flow",
@@ -2468,7 +2700,8 @@
       "license": "Original Catcut preset",
       "group": "Digital Motion",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "8bae237f13429191577a07c6021949fa3503620d1d1936c599d7f12aef944903"
     },
     {
       "id": "offset-pulse-bold",
@@ -2479,7 +2712,8 @@
       "license": "Original Catcut preset",
       "group": "Digital Motion",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "72537e958e261ab1f1fbdde9f3897bd1f3a282cf5496c9fc150629b7194bff0c"
     },
     {
       "id": "offset-pulse-extended",
@@ -2490,7 +2724,8 @@
       "license": "Original Catcut preset",
       "group": "Digital Motion",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "96c385f779b6dd94580102824fd040e69f580e129480d4e4a1336eb117b987d8"
     },
     {
       "id": "data-snap-swift",
@@ -2501,7 +2736,8 @@
       "license": "Original Catcut preset",
       "group": "Digital Motion",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "ed76f615b4c5baafd62a1b8fe71768d17a801f269392ee90ec5faeb98ab660f7"
     },
     {
       "id": "data-snap-smooth",
@@ -2512,7 +2748,8 @@
       "license": "Original Catcut preset",
       "group": "Digital Motion",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "29c6cc39dec87233aefe356d463a3f7da66a4822672fcd8251ab4f3c6af0667f"
     },
     {
       "id": "data-snap-flow",
@@ -2523,7 +2760,8 @@
       "license": "Original Catcut preset",
       "group": "Digital Motion",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "31038aa35e6196b70458dc8c8e6224af147ac8ddf7e6c7c1a21c7f15e12ca0cf"
     },
     {
       "id": "data-snap-bold",
@@ -2534,7 +2772,8 @@
       "license": "Original Catcut preset",
       "group": "Digital Motion",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "6d279880a549f92898339d59a2357a38ebc4316cfecdcddc7d91f15ffe91c16a"
     },
     {
       "id": "data-snap-extended",
@@ -2545,7 +2784,8 @@
       "license": "Original Catcut preset",
       "group": "Digital Motion",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "28e76a1daa4ea85a26261d18d57c10d791df47b7a96e39245cd340d38dbc45fe"
     },
     {
       "id": "arc-left-swift",
@@ -2556,7 +2796,8 @@
       "license": "Original Catcut preset",
       "group": "Creative Motion",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "52bba556302a03050ead8500001484292bcd93fc292c763920250ae04f02325b"
     },
     {
       "id": "arc-left-smooth",
@@ -2567,7 +2808,8 @@
       "license": "Original Catcut preset",
       "group": "Creative Motion",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "1c9cc03a1515e5ba8ba16460e029e9ec1b2ca328ee0d2e51f16dd12c5f275d03"
     },
     {
       "id": "arc-left-flow",
@@ -2578,7 +2820,8 @@
       "license": "Original Catcut preset",
       "group": "Creative Motion",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "88a1ab76e53ef5e7b4c1cd4739f6cd85d3863071ec19a367dbd054b83104ed71"
     },
     {
       "id": "arc-left-bold",
@@ -2589,7 +2832,8 @@
       "license": "Original Catcut preset",
       "group": "Creative Motion",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "27cd12b390eedfbb7ebf64c13e161ef96be93371c9715acab15bcf2dadfe6df1"
     },
     {
       "id": "arc-left-extended",
@@ -2600,7 +2844,8 @@
       "license": "Original Catcut preset",
       "group": "Creative Motion",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "1aec04a9ec2255f88de2e1d714b6bb3ccf83daa38168310a8b72ce9994133a9e"
     },
     {
       "id": "arc-right-swift",
@@ -2611,7 +2856,8 @@
       "license": "Original Catcut preset",
       "group": "Creative Motion",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "40799e4a3b37010f33ac12446d0f9c48fcacd996316d6365add114a00db8195b"
     },
     {
       "id": "arc-right-smooth",
@@ -2622,7 +2868,8 @@
       "license": "Original Catcut preset",
       "group": "Creative Motion",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "70ed25b298f4cb228fa1ede68cc90fcaaa5c6f749e293aa2babba3d53fa7dac8"
     },
     {
       "id": "arc-right-flow",
@@ -2633,7 +2880,8 @@
       "license": "Original Catcut preset",
       "group": "Creative Motion",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "abe49fcd82f5619a76f92cc7f51668cb827690327f80d025b26f7514ce941efe"
     },
     {
       "id": "arc-right-bold",
@@ -2644,7 +2892,8 @@
       "license": "Original Catcut preset",
       "group": "Creative Motion",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "fea256bce3545b2e712eec9b6a48ce62fe99204c879ffe6264eb6dd2098cd03e"
     },
     {
       "id": "arc-right-extended",
@@ -2655,7 +2904,8 @@
       "license": "Original Catcut preset",
       "group": "Creative Motion",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "22aa1419ce2d7a7b47cb644a0faf9ab30118955241b858a5459caa3a220d939b"
     },
     {
       "id": "pendulum-drop-swift",
@@ -2666,7 +2916,8 @@
       "license": "Original Catcut preset",
       "group": "Creative Motion",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "da6c40c78dce521d85ca878b28a3c7e24dbb19c709a252367a7dfb2f2a84193a"
     },
     {
       "id": "pendulum-drop-smooth",
@@ -2677,7 +2928,8 @@
       "license": "Original Catcut preset",
       "group": "Creative Motion",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "b5e21a267a464a49e622dea2cb232115a4d5f6e9d0bd538c159405f79703ddf6"
     },
     {
       "id": "pendulum-drop-flow",
@@ -2688,7 +2940,8 @@
       "license": "Original Catcut preset",
       "group": "Creative Motion",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "e31d8807e4dd1c2231b9ca526f9d36d95a9a5faacb3befe90413d1fa8089e6c0"
     },
     {
       "id": "pendulum-drop-bold",
@@ -2699,7 +2952,8 @@
       "license": "Original Catcut preset",
       "group": "Creative Motion",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "62554bcc50db11c4f38c71761c62da8d08c7eddcd1b08c5d2b4f9542d3c17ce5"
     },
     {
       "id": "pendulum-drop-extended",
@@ -2710,7 +2964,8 @@
       "license": "Original Catcut preset",
       "group": "Creative Motion",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "36e842d7100b655cab1d241b085ff975bb559f1d98bc82d02827818ade45800a"
     },
     {
       "id": "spiral-drift-swift",
@@ -2721,7 +2976,8 @@
       "license": "Original Catcut preset",
       "group": "Creative Motion",
       "style": "Swift",
-      "durationMs": 240
+      "durationMs": 240,
+      "sha256": "20fe4f2eaa866beabd68e7c62bbce2cd998228074c3da9f0b7dda29cbcc4f195"
     },
     {
       "id": "spiral-drift-smooth",
@@ -2732,7 +2988,8 @@
       "license": "Original Catcut preset",
       "group": "Creative Motion",
       "style": "Smooth",
-      "durationMs": 460
+      "durationMs": 460,
+      "sha256": "05f8ff8e6714dfa430e761f32c769795b4597d0426a2ce2cb438cf27257e247f"
     },
     {
       "id": "spiral-drift-flow",
@@ -2743,7 +3000,8 @@
       "license": "Original Catcut preset",
       "group": "Creative Motion",
       "style": "Flow",
-      "durationMs": 650
+      "durationMs": 650,
+      "sha256": "2b91d082a97c7c8113d3a02a01472ebf985d7e4b30cc0b3ccd6e6cbfb76bc662"
     },
     {
       "id": "spiral-drift-bold",
@@ -2754,7 +3012,8 @@
       "license": "Original Catcut preset",
       "group": "Creative Motion",
       "style": "Bold",
-      "durationMs": 800
+      "durationMs": 800,
+      "sha256": "d8b77f86d6092dea088f8cdd2a4afb2de4da1d6e9564c06a0bcd9ed667f6a751"
     },
     {
       "id": "spiral-drift-extended",
@@ -2765,7 +3024,8 @@
       "license": "Original Catcut preset",
       "group": "Creative Motion",
       "style": "Extended",
-      "durationMs": 1100
+      "durationMs": 1100,
+      "sha256": "41c193282c56dc162d957ac7bff09e87483d38e3c974b23e277eb1f3671070be"
     }
   ]
 }
