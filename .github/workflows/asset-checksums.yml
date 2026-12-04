@@ -1,0 +1,32 @@
+name: Asset SHA-256 manifests
+
+on:
+  push:
+    branches:
+      - ccr-4d94eaae-mlnl01
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  checksums:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Calculate SHA-256 checksums
+        run: python scripts/update_asset_hashes.py
+      - name: Commit updated manifests
+        run: |
+          if git diff --quiet -- library/manifest.json library/premium-animated-manifest.json library/sfx-manifest.json; then
+            echo "All asset hashes are current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add library/manifest.json library/premium-animated-manifest.json library/sfx-manifest.json
+          git commit -m "chore: add SHA-256 checksums to asset manifests"
+          git push
