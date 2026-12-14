@@ -6,21 +6,207 @@
       "id": "icons",
       "label": "Icons",
       "stickers": [
-        { "id": "waveform_white",   "file": "icons/waveform_white.png",   "label": "Waveform" },
-        { "id": "waveform_gray",    "file": "icons/waveform_gray.png",    "label": "Waveform 2" },
-        { "id": "social_cta",       "file": "icons/social_cta.png",       "label": "Like · Comment · Share" },
-        { "id": "loading_spinner",  "file": "icons/loading_spinner.png",  "label": "Loading" },
-        { "id": "music_player",     "file": "icons/music_player.png",     "label": "Music Player" },
-        { "id": "subscribe_red",    "file": "icons/subscribe_red.png",    "label": "Subscribe (YT)" },
-        { "id": "like_circle",      "file": "icons/like_circle.png",      "label": "Like" },
-        { "id": "subscribe_simple", "file": "icons/subscribe_simple.png", "label": "Subscribe" },
-        { "id": "subscribed_pill",  "file": "icons/subscribed_pill.png",  "label": "Subscribed" },
-        { "id": "subscribe_yt",     "file": "icons/subscribe_yt.png",     "label": "Subscribe (logo)" },
-        { "id": "like_pink",        "file": "icons/like_pink.png",        "label": "Like (pink)" },
-        { "id": "bar_chart",        "file": "icons/bar_chart.png",        "label": "Equalizer" },
-        { "id": "share_comment",    "file": "icons/share_comment.png",    "label": "Share · Comment" },
-        { "id": "countdown_3",      "file": "icons/countdown_3.png",      "label": "Countdown" },
-        { "id": "music_card",       "file": "icons/music_card.png",       "label": "Now Playing" }
+        {
+          "id": "waveform_white",
+          "file": "icons/waveform_white.png",
+          "label": "Waveform"
+        },
+        {
+          "id": "waveform_gray",
+          "file": "icons/waveform_gray.png",
+          "label": "Waveform 2"
+        },
+        {
+          "id": "social_cta_v2",
+          "file": "icons/social_cta_v2.png",
+          "label": "Like · Comment · Share"
+        },
+        {
+          "id": "loading_spinner",
+          "file": "icons/loading_spinner.png",
+          "label": "Loading"
+        },
+        {
+          "id": "music_player_v2",
+          "file": "icons/music_player_v2.png",
+          "label": "Music player"
+        },
+        {
+          "id": "subscribe_red_v2",
+          "file": "icons/subscribe_red_v2.png",
+          "label": "Subscribe"
+        },
+        {
+          "id": "like_circle_v2",
+          "file": "icons/like_circle_v2.png",
+          "label": "Like"
+        },
+        {
+          "id": "subscribe_simple",
+          "file": "icons/subscribe_simple.png",
+          "label": "Subscribe"
+        },
+        {
+          "id": "subscribed_pill",
+          "file": "icons/subscribed_pill.png",
+          "label": "Subscribed"
+        },
+        {
+          "id": "subscribe_yt",
+          "file": "icons/subscribe_yt.png",
+          "label": "Subscribe (logo)"
+        },
+        {
+          "id": "like_pink_v2",
+          "file": "icons/like_pink_v2.png",
+          "label": "Like 2"
+        },
+        {
+          "id": "bar_chart",
+          "file": "icons/bar_chart.png",
+          "label": "Equalizer"
+        },
+        {
+          "id": "share_comment_v2",
+          "file": "icons/share_comment_v2.png",
+          "label": "Share + Comment"
+        },
+        {
+          "id": "countdown_3",
+          "file": "icons/countdown_3.png",
+          "label": "Countdown"
+        },
+        {
+          "id": "music_card_v2",
+          "file": "icons/music_card_v2.png",
+          "label": "Now playing"
+        },
+        {
+          "id": "bell_notify",
+          "file": "icons/bell_notify.png",
+          "label": "Notification bell"
+        },
+        {
+          "id": "follow_pink",
+          "file": "icons/follow_pink.png",
+          "label": "Follow"
+        },
+        {
+          "id": "heart_count",
+          "file": "icons/heart_count.png",
+          "label": "Heart"
+        },
+        {
+          "id": "comment_bubble",
+          "file": "icons/comment_bubble.png",
+          "label": "Comment"
+        },
+        {
+          "id": "verified_badge",
+          "file": "icons/verified_badge.png",
+          "label": "Verified"
+        },
+        {
+          "id": "location_pin",
+          "file": "icons/location_pin.png",
+          "label": "Location"
+        },
+        {
+          "id": "link_in_bio",
+          "file": "icons/link_in_bio.png",
+          "label": "Link in bio"
+        },
+        {
+          "id": "swipe_up",
+          "file": "icons/swipe_up.png",
+          "label": "Swipe up"
+        },
+        {
+          "id": "play_button",
+          "file": "icons/play_button.png",
+          "label": "Play"
+        },
+        {
+          "id": "rec_dot",
+          "file": "icons/rec_dot.png",
+          "label": "REC"
+        },
+        {
+          "id": "live_badge",
+          "file": "icons/live_badge.png",
+          "label": "LIVE"
+        },
+        {
+          "id": "save_bookmark",
+          "file": "icons/save_bookmark.png",
+          "label": "Save"
+        }
+      ]
+    },
+    {
+      "id": "labels",
+      "label": "Labels",
+      "stickers": [
+        {
+          "id": "new",
+          "file": "labels/new.png",
+          "label": "NEW"
+        },
+        {
+          "id": "sale",
+          "file": "labels/sale.png",
+          "label": "SALE"
+        },
+        {
+          "id": "wow",
+          "file": "labels/wow.png",
+          "label": "WOW!"
+        },
+        {
+          "id": "omg",
+          "file": "labels/omg.png",
+          "label": "OMG"
+        },
+        {
+          "id": "part_2",
+          "file": "labels/part_2.png",
+          "label": "PART 2"
+        },
+        {
+          "id": "wait_for_it",
+          "file": "labels/wait_for_it.png",
+          "label": "Wait for it"
+        },
+        {
+          "id": "top_5",
+          "file": "labels/top_5.png",
+          "label": "TOP 5"
+        },
+        {
+          "id": "before",
+          "file": "labels/before.png",
+          "label": "BEFORE"
+        },
+        {
+          "id": "after",
+          "file": "labels/after.png",
+          "label": "AFTER"
+        },
+        {
+          "id": "like_share",
+          "file": "labels/like_share.png",
+          "label": "Like & Share"
+        },
+        {
+          "id": "free",
+          "file": "labels/free.png",
+          "label": "FREE"
+        },
+        {
+          "id": "tips",
+          "file": "labels/tips.png",
+          "label": "TIPS"
+        }
       ]
     }
   ]
