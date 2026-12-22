@@ -1,6 +1,6 @@
 // The drawing kit shared by build_planner_pages.mjs and build_planner_book.mjs.
 import { createHash } from 'node:crypto';
-import { readFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -9,7 +9,9 @@ export const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const require = createRequire(join(process.cwd(), 'x.js'));
 const { chromium } = require('playwright');
 
-export const W = 1000, H = 1414, SCALE = 1.5; // drawn in these units, saved at 1500 x 2121
+export let W = 1000, H = 1414; // pages are drawn in these units and saved SCALE times larger
+export const SCALE = 1.5;
+export const setPage = (w, h) => { W = w; H = h; };
 export const DAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
 export const range = (n) => Array.from({ length: n }, (_, i) => i + 1);
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
@@ -116,10 +118,11 @@ const css = Object.entries(FONTS).flatMap(([name, [pkg, ...weights]]) => weights
 
 // What a filled-in page looks like, drawn only from its fields.
 export const filled = (f, s) => {
+  const said = s.values?.[f.id] ?? (f.type === 'date' ? '22 Dec' : 'abc');
   const x = f.x * W, y = f.y * H, w = f.w * W, h = f.h * H;
   const turn = f.rot ? ` transform="rotate(${f.rot} ${x + w / 2} ${y + h / 2})"` : '';
   const box = `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${s.mark}" fill-opacity=".13"/>`;
-  if (f.type === 'text' || f.type === 'date') return `${box}<text x="${x + 4}" y="${y + h - 9}" font-family="Patrick Hand" font-size="22" fill="${s.mark}">${f.type === 'date' ? '22 Dec' : 'abc'}</text>`;
+  if (f.type === 'text' || f.type === 'date') return `${box}<text x="${x + 4}" y="${y + h - 9}" font-family="Patrick Hand" font-size="22" fill="${s.mark}">${said}</text>`;
   if (f.type === 'area') return box;
   return f.type === 'tick' || f.value <= 2 ? `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="6"${turn} fill="${s.mark}" fill-opacity=".45"/>` : '';
 };
@@ -140,6 +143,7 @@ export async function openStudio(tabs = 4) {
   const shot = async (body) => {
     const tab = free.pop() ?? await new Promise((give) => waiting.push(give));
     await tab.evaluate((svg) => { document.querySelector('svg').innerHTML = svg; }, body);
+    await tab.evaluate(() => Promise.all([...document.querySelectorAll('image')].map((i) => i.decode())));
     const png = (await tab.screenshot()).toString('base64');
     const url = await tab.evaluate(async (data) => {
       const img = new Image();
@@ -154,4 +158,59 @@ export async function openStudio(tabs = 4) {
     return Buffer.from(url.split(',')[1], 'base64');
   };
   return { shot, close: () => browser.close() };
+}
+
+export const box = (to, label, x, y, w, h) => ({ to, label, x: x / W, y: y / H, w: w / W, h: h / H });
+
+// Draws a linked planner into planner/books/<folder> and lists it in planner/books.json.
+// plan: [id, title, draw, art]; pages with the same art share one picture.
+export async function writeBook({ folder: name, info, ink, mark, nav, plan, preview }) {
+  const folder = `planner/books/${name}`;
+  mkdirSync(join(ROOT, folder), { recursive: true });
+  if (preview) mkdirSync(preview, { recursive: true });
+  const ids = new Set(plan.map(([id]) => id));
+  if (ids.size !== plan.length) throw new Error('two pages have the same id');
+  const { shot, close } = await openStudio();
+  const drawn = new Map(), layouts = new Map(), previews = [];
+  const outline = (l) => `<rect x="${l.x * W}" y="${l.y * H}" width="${l.w * W}" height="${l.h * H}" fill="none" stroke="#1565FF" stroke-width="3"/>`;
+  const sheets = plan.map(([id, title, draw, art = id]) => {
+    const s = draw(), hasNav = id !== 'cover', svg = s.svg.join('');
+    const taps = [...(hasNav ? nav : []), ...s.links];
+    check(id, [...s.fields, ...taps.map((l, i) => ({ ...l, id: `link ${i} to ${l.to}` }))]);
+    for (const l of taps) if (!ids.has(l.to)) throw new Error(`${id} links to ${l.to}, which is not a page`);
+    for (const key of Object.keys(s.values ?? {})) if (!s.fields.some((f) => f.id === key)) throw new Error(`${id} fills in ${key}, which is not a field`);
+    if (!drawn.has(art)) {
+      drawn.set(art, { svg, picture: shot(svg).then((image) => {
+        writeFileSync(join(ROOT, folder, `${art}.webp`), image);
+        return { file: `${folder}/${art}.webp`, bytes: image.length, sha256: sha256(image) };
+      }) });
+      if (preview) previews.push(shot(svg + s.fields.map((f) => filled(f, s)).join('') + taps.map(outline).join('')).then((image) => writeFileSync(join(preview, `${art}.webp`), image)));
+    } else if (drawn.get(art).svg !== svg) throw new Error(`${id} does not look like the other ${art} pages`);
+    const fields = JSON.stringify(s.fields.map(rounded));
+    if (!layouts.has(fields)) layouts.set(fields, art);
+    return { id, title, art, nav: hasNav, layout: layouts.get(fields), links: s.links.map(rounded), ...(s.values && { values: s.values }) };
+  });
+  if (new Set(layouts.values()).size !== layouts.size) throw new Error('two layouts have the same name');
+  const pages = await Promise.all(sheets.map(async ({ id, title, art, ...rest }) => ({ id, title, ...await drawn.get(art).picture, ...rest })));
+  await Promise.all(previews);
+  await close();
+
+  const row = (x) => JSON.stringify(x), file = `${folder}/book.json`;
+  const text = `{"version":1,${row(info).slice(1, -1)},"width":${W * SCALE},"height":${H * SCALE},"ink":"${ink}","mark":"${mark}","start":"cover",
+"nav":${row(nav.map(rounded))},
+"layouts":{
+${[...layouts].map(([fields, key]) => `${row(key)}:${fields}`).join(',\n')}
+},
+"pages":[
+${pages.map(row).join(',\n')}
+]}
+`;
+  JSON.parse(text);
+  writeFileSync(join(ROOT, file), text);
+  const listFile = join(ROOT, 'planner/books.json');
+  const books = JSON.parse(readFileSync(listFile, 'utf8')).books.filter((b) => b.id !== info.id);
+  books.push({ ...info, cover: `${folder}/cover.webp`, file, bytes: Buffer.byteLength(text), sha256: sha256(text) });
+  books.sort((a, b) => a.year - b.year || (a.id < b.id ? -1 : 1));
+  writeFileSync(listFile, `{"version":1,"books":[\n${books.map(row).join(',\n')}\n]}\n`);
+  console.log(`${pages.length} pages, ${drawn.size} pictures, ${layouts.size} layouts`);
 }

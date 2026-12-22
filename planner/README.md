@@ -45,6 +45,13 @@ opens another page.
 - The fields of a page are `layouts[page.layout]`, in the format above. A field with `rot` is
   turned that many degrees clockwise around its own centre.
 - Several pages can share a picture or a layout, so save writing by page `id` and field `id`.
+- `values`, when a page has it, is writing to show in its fields from the start, by field `id`: the
+  date on a day page, for example. Pages that differ only by date share a picture this way.
 - `ink` and `mark` are set once for the whole planner.
 
-Make another year with `node tools/build_planner_book.mjs 2028`.
+`books/2027-wellness/` is an open book, two pages side by side (2121 x 1500, so use each planner's own
+`width` and `height`). Its 535 pages are a cover, index, goals, self-care, wellness, a 75-day
+challenge, 12 months, 53 weeks each with a skin routine, a page for every day, and 40 note pages.
+
+Make another year with `node tools/build_planner_book.mjs 2028` or
+`node tools/build_wellness_book.mjs 2028`.

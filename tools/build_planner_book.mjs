@@ -3,9 +3,7 @@
 // Usage: node tools/build_planner_book.mjs [year] [preview folder]
 // Needs the same packages as build_planner_pages.mjs. The preview folder gets every
 // page with its fields filled in and its links outlined, to check them by eye.
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { join } from 'node:path';
-import { check, DAYS, filled, H, openStudio, range, ROOT, rounded, SCALE, sha256, Sheet, W } from './planner_sheet.mjs';
+import { box, DAYS, H, range, Sheet, W, writeBook } from './planner_sheet.mjs';
 
 const YEAR = Number(process.argv[2] ?? 2027);
 if (!Number.isInteger(YEAR) || YEAR < 2000 || YEAR > 2100) throw new Error('The year must be a whole number, like 2027');
@@ -21,7 +19,6 @@ const FINANCE = [['income', 'Income'], ['expense', 'Expense'], ['debt', 'Debt'],
 const WELLNESS = [['habit', 'Habit'], ['mood', 'Mood'], ['reading', 'Reading'], ['sleep', 'Sleep'], ['water', 'Water']];
 const SECTIONS = [['finance', 'Finance'], ['wellness', 'Wellness'], ['recipes', 'Recipes'], ['watchlist', 'Watchlist'], ['contacts', 'Contacts'], ['notes', 'Notes']];
 
-const box = (to, label, x, y, w, h) => ({ to, label, x: x / W, y: y / H, w: w / W, h: h / H });
 const SIDE = 944, TAB = 930 / 6, MONTH_Y = 390, MONTH_H = (H - MONTH_Y) / 12;
 const NAV = [
   ...SECTIONS.map(([id, t], i) => box(id, t, i * TAB, 0, TAB, 56)),
@@ -410,51 +407,7 @@ const plan = [
   ['notes', 'Notes', notes], ...Object.entries(PAPERS).map(([id, [t]]) => [`note-${id}`, `${t} note`, () => note(id)]),
 ];
 
-const folder = `planner/books/${YEAR}`;
-mkdirSync(join(ROOT, folder), { recursive: true });
-if (preview) mkdirSync(preview, { recursive: true });
-const ids = new Set(plan.map(([id]) => id));
-const { shot, close } = await openStudio();
-const drawn = new Map(), layouts = new Map(); // pages with the same picture or the same fields share them
-const outline = (l) => `<rect x="${l.x * W}" y="${l.y * H}" width="${l.w * W}" height="${l.h * H}" fill="none" stroke="#1565FF" stroke-width="3"/>`;
-
-const pages = await Promise.all(plan.map(async ([id, title, draw, art = id]) => {
-  const s = draw(), nav = id !== 'cover';
-  const taps = [...(nav ? NAV : []), ...s.links];
-  check(id, s.fields);
-  check(id, [...s.fields, ...taps.map((l, i) => ({ ...l, id: `link ${i} to ${l.to}` }))]);
-  for (const l of taps) if (!ids.has(l.to)) throw new Error(`${id} links to ${l.to}, which is not a page`);
-  if (!drawn.has(art)) {
-    drawn.set(art, shot(s.svg.join('')).then((image) => {
-      writeFileSync(join(ROOT, folder, `${art}.webp`), image);
-      return { file: `${folder}/${art}.webp`, bytes: image.length, sha256: sha256(image) };
-    }));
-    if (preview) writeFileSync(join(preview, `${art}.webp`), await shot(s.svg.join('') + s.fields.map((f) => filled(f, s)).join('') + taps.map(outline).join('')));
-  }
-  const fields = JSON.stringify(s.fields.map(rounded));
-  if (!layouts.has(fields)) layouts.set(fields, art);
-  return { id, title, ...await drawn.get(art), nav, layout: layouts.get(fields), links: s.links.map(rounded) };
-}));
-await close();
-
-const row = (x) => JSON.stringify(x);
-const info = { id: `planner-${YEAR}`, name: `My Planner ${YEAR}`, year: YEAR, apps: ['discipline360', 'mydiary', 'planning360'] };
-const bookFile = `${folder}/book.json`;
-const text = `{"version":1,${row(info).slice(1, -1)},"width":${W * SCALE},"height":${H * SCALE},"ink":"${INK}","mark":"${GREEN}","start":"cover",
-"nav":${row(NAV.map(rounded))},
-"layouts":{
-${[...layouts].map(([fields, name]) => `${row(name)}:${fields}`).join(',\n')}
-},
-"pages":[
-${pages.map(row).join(',\n')}
-]}
-`;
-JSON.parse(text);
-writeFileSync(join(ROOT, bookFile), text);
-
-const listFile = join(ROOT, 'planner/books.json');
-let others = [];
-try { others = JSON.parse(readFileSync(listFile, 'utf8')).books.filter((b) => b.id !== info.id); } catch (e) { if (e.code !== 'ENOENT') throw e; }
-const books = [...others, { ...info, cover: `${folder}/cover.webp`, file: bookFile, bytes: Buffer.byteLength(text), sha256: sha256(text) }].sort((a, b) => a.year - b.year);
-writeFileSync(listFile, `{"version":1,"books":[\n${books.map(row).join(',\n')}\n]}\n`);
-console.log(`${pages.length} pages, ${drawn.size} pictures, ${layouts.size} layouts`);
+await writeBook({
+  folder: String(YEAR), nav: NAV, plan, preview, ink: INK, mark: GREEN,
+  info: { id: `planner-${YEAR}`, name: `My Planner ${YEAR}`, year: YEAR, apps: ['discipline360', 'mydiary', 'planning360'] },
+});
