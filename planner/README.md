@@ -1,6 +1,6 @@
 # Planning 360 template pack
 
-`templates.json` holds 60 original planner templates. The Planning 360 app downloads it
+`templates.json` holds 66 original planner templates. The Planning 360 app downloads it
 from this repo's default branch, so an edit here reaches the app without a new release.
 
 - Keep each `id` unique and never change it. The app skips repeated or broken entries.
@@ -12,7 +12,7 @@ The last 14 entries come from `tools/build_planner_pages.mjs`, so change them th
 
 # Designed pages
 
-`pages.json` lists 25 designed pages for Discipline360, My Diary and Planning 360. Each is a
+`pages.json` lists 31 designed pages for Discipline360, My Diary and Planning 360. Each is a
 picture in `pages/` (1500 x 2121, WebP) plus the places on it that can be filled in.
 
 ```
@@ -64,6 +64,10 @@ a to-do list for each day, and 12 note pages.
 
 `books/reflection/` is an undated open-book journal (2121 x 1500) with 25 pages: a cover, 12 spreads of
 four questions each, and 12 free spreads. Rebuild it with `node tools/build_reflection_book.mjs`.
+
+`books/daily-reflection/` is an undated portrait journal (1500 x 2121) with 146 pages: a cover, a list of days,
+and four weeks of five pages a day (morning, today, gratitude, mood, tomorrow) and one page to look back on
+the week. Rebuild it with `node tools/build_daily_reflection_book.mjs`.
 
 Make another year with `node tools/build_planner_book.mjs 2028`,
 `node tools/build_wellness_book.mjs 2028`, `node tools/build_life_book.mjs 2028` or

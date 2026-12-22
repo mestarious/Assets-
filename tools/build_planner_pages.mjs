@@ -14,6 +14,11 @@ const sprig = (s, x, y, turn, k, color) => s.raw(`<g transform="translate(${x} $
 const flower = (s, x, y, k, color, petals = 12, petal = 'M0 0C-17 -26 -14 -52 0 -60C14 -52 17 -26 0 0Z') => s.raw(`<g transform="translate(${x} ${y}) scale(${k})">${range(petals).map((i) => `<path d="${petal}" fill="${color}" stroke="#fff" stroke-width="1.5" transform="rotate(${i * 360 / petals})"/>`).join('')}<circle r="15" fill="#3D3A44"/>${range(8).map((i) => `<circle cx="${(9 * Math.cos(i * Math.PI / 4)).toFixed(1)}" cy="${(9 * Math.sin(i * Math.PI / 4)).toFixed(1)}" r="1.8" fill="#F4C79B"/>`).join('')}</g>`);
 // A water drop in a 42-unit box.
 const drop = (s, x, y, k = 1) => s.raw(`<path transform="translate(${x} ${y}) scale(${k})" d="M21 3C27 14 34 19 34 27a13 13 0 0 1 -26 0C8 19 15 14 21 3Z" fill="#fff" stroke="#6F94B8" stroke-width="2"/>`);
+// Pick the day of the week from seven circles.
+const weekdays = (s, x, y, step, size) => DAYS.forEach((d, i) => {
+  s.tick(`weekday-${i + 1}`, d, x + i * step, y, size, { round: true, type: 'pick', group: 'weekday', value: i + 1, fill: '#fff' });
+  s.text(x + i * step + size / 2, y + size * 0.67, d[0], size * 0.47, { at: 'middle' });
+});
 
 const PAGES = [
   {
@@ -961,6 +966,206 @@ const PAGES = [
       ['h', 'To do'], ['c'], ['c'], ['c'], ['c'], ['c'], ['h', "Today's goals"], ['c'], ['c'], ['c'], ['h', 'Contact'], ['c'], ['c'],
       ['text', 'Meals', '', ['Breakfast', 'Lunch', 'Dinner', 'Snacks'], ['What I ate']], ['tick', 'Water', '', ['Today'], range(7).map(String)],
       ['h', 'Schedule'], ['c'], ['c'], ['c'], ['c'], ['h', 'Clean'], ['c'], ['c'], ['h', 'Buy'], ['c'], ['c'], ['c'], ['h', 'Notes'], ['t'],
+    ],
+  },
+  {
+    id: 'self-care-day', name: 'Self-Care Day', category: 'Health & Wellness', apps: ALL,
+    blurb: 'A self-care checklist with workout, sleep, water and mood',
+    draw() {
+      const s = new Sheet({ font: 'Nunito', bg: '#FFFDFB', ink: '#3B3A46', line: '#A6A2A8', mark: '#2F9C95' });
+      s.rect(0, 0, 1000, 190, '#C9BFE6');
+      s.raw(`<circle cx="905" cy="40" r="120" fill="#F2B65A"/><path d="M0 0H520C590 40 560 130 650 140C730 148 770 160 800 190H0Z" fill="#EE8157"/><path d="M520 -4C590 40 560 130 650 140C730 148 770 160 804 194" fill="none" stroke="#fff" stroke-width="6"/>`);
+      for (const [x, y, turn, k, c] of [[830, 204, -16, 1.5, '#2F9C95'], [905, 204, 24, 1.7, '#1F7F7A'], [975, 200, 4, 1.2, '#2F9C95']]) sprig(s, x, y, turn, k, c);
+      s.text(60, 100, 'SELF-CARE', 72, { font: 'Poppins', weight: 700, fill: '#fff' }); s.text(60, 156, 'DAY PLANNER', 44, { font: 'Poppins', weight: 600, fill: '#fff' });
+      s.labelled('date', 'Date', 60, 126, 246, 540, { type: 'date' }); weekdays(s, 590, 210, 51, 40);
+      s.rule(60, 270, 940); s.text(500, 311, 'CHECKLIST', 32, { weight: 700, at: 'middle', gap: 6 }); s.rule(60, 326, 940);
+      s.values = {};
+      const item = (id, label, x, y, w, t) => { s.todo(id, label, x, y, w, 32, { round: true }); if (t) s.values[id] = t; };
+      ['Make my bed', 'Skincare', 'Eat a healthy meal', 'Go for a walk', 'Listen to music', 'Social media break', '', '', '',
+        'Long shower or bath', 'Face mask', 'Quiet time', 'Watch something fun', 'Read a few pages', 'No phone before bed', '', '', '']
+        .forEach((t, i) => item(`care-${i + 1}`, `Checklist ${i + 1}`, i < 9 ? 60 : 515, 376 + (i % 9) * 48, 425, t));
+      s.rule(60, 784, 940); s.rule(500, 784, 500, 1376);
+      const head = (x, y, t) => s.text(x, y, t, 25, { weight: 700 });
+      head(60, 822, 'Workout');
+      ['Cardio', 'Stretch', 'Yoga', 'Weights', 'Rest day', 'Other'].forEach((t, i) => item(`workout-${i + 1}`, `Workout ${i + 1}`, i < 3 ? 60 : 280, 874 + (i % 3) * 48, 200, t));
+      s.rule(60, 994, 500); head(60, 1030, 'What made me happy today'); s.ruled('happy', 'What made me happy today', 60, 1040, 420, 8, 42);
+      const row = (id, t, y, d) => {
+        head(520, y, t);
+        for (const n of range(8)) {
+          const x = 520 + (n - 1) * 53;
+          s.raw(`<path transform="translate(${x} ${y + 14})" d="${d}" fill="#fff" stroke="${s.line}" stroke-width="2.4" stroke-linejoin="round"/>`);
+          s.field('rate', `${id}-${n}`, `${t} ${n}`, x, y + 14, 46, 46, { group: id, value: n });
+          s.text(x + 23, y + 82, n, 19, { at: 'middle' });
+        }
+      };
+      row('sleep', 'Hours of sleep', 822, 'M27 5A18 18 0 1 0 41 31A15 15 0 0 1 27 5Z'); s.rule(500, 920, 940);
+      row('water', 'Glasses of water', 956, 'M8 5H38L34 42H12ZM10 17H36'); s.rule(500, 1054, 940);
+      head(520, 1090, 'Mood'); s.faces('mood', 520, 1104, 88, 66);
+      ['Great', 'Good', 'Okay', 'Low', 'Awful'].forEach((t, i) => s.text(553 + i * 88, 1194, t, 19, { at: 'middle' })); s.rule(500, 1212, 940);
+      head(520, 1248, 'A kind note to myself'); s.ruled('note', 'A kind note to myself', 520, 1250, 420, 3, 42);
+      return s;
+    },
+    blocks: [
+      ['tick', 'Self-care checklist', '', ['Make my bed', 'Skincare', 'Eat a healthy meal', 'Go for a walk', 'Listen to music', 'Social media break', 'Quiet time', 'Read a few pages', 'No phone before bed'], ['Done']],
+      ['tick', 'Workout', '', ['Cardio', 'Stretch', 'Yoga', 'Weights', 'Rest day', 'Other'], ['Done']],
+      ['tick', 'Sleep and water', '', ['Hours of sleep', 'Glasses of water'], range(8).map(String)], ['tick', 'Mood', '', ['Today'], ['😄', '🙂', '😐', '😔', '😣']],
+      ['h', 'What made me happy today'], ['t'], ['h', 'A kind note to myself'], ['t'],
+    ],
+  },
+  {
+    id: 'reflect-affirm', name: 'Reflection & Affirmation', category: 'Diary & Journaling', apps: ALL,
+    blurb: 'How today felt, what I achieved and words to hold on to',
+    draw() {
+      const s = new Sheet({ font: 'Poppins', bg: '#FBF9F4', ink: '#35332F', line: '#A9A396', mark: '#A5835A' });
+      const spark = (x, y, k) => s.raw(`<path transform="translate(${x} ${y}) scale(${k})" d="M0 -30Q3 -3 24 0Q3 3 0 30Q-3 3 -24 0Q-3 -3 0 -30Z" fill="#DDD3BF"/>`);
+      spark(105, 88, 1.2); spark(895, 88, 1.2); spark(150, 50, 0.5); spark(850, 126, 0.5);
+      s.text(500, 112, 'Reflect & Affirm', 82, { font: 'Playfair Display', weight: 700, at: 'middle' });
+      s.labelled('date', 'Date', 60, 130, 196, 530, { type: 'date' }); weekdays(s, 575, 158, 54, 42);
+      const head = (x, y, t, at) => s.text(x, y, t, 25, { weight: 600, at });
+      head(60, 250, 'How did I feel today?'); s.ruled('feel', 'How did I feel today?', 60, 260, 880, 6, 48);
+      head(60, 602, 'Today I achieved'); for (const i of range(7)) s.todo(`achieved-${i}`, `Achieved ${i}`, 60, 656 + (i - 1) * 50, 420, 34, { round: true });
+      s.rect(60, 996, 420, 370, '#fff', s.line, 20); head(270, 1040, 'Things that made me happy', 'middle'); s.area('happy', 'Things that made me happy', 78, 1056, 384, 296);
+      s.raw(`<path d="M520 1066V800A210 210 0 0 1 940 800V1066Z" fill="#fff" stroke="${s.line}" stroke-width="2.4"/>`);
+      head(730, 672, "Today's affirmation", 'middle'); s.area('affirmation', "Today's affirmation", 556, 704, 348, 346);
+      head(520, 1126, 'Notes to myself'); for (const i of range(4)) s.todo(`note-${i}`, `Note to myself ${i}`, 520, 1180 + (i - 1) * 56, 420, 34, { round: true });
+      s.rect(0, 1390, 1000, 24, '#E4DBC9');
+      return s;
+    },
+    blocks: [['h', 'How did I feel today?'], ['t'], ['h', 'Today I achieved'], ['c'], ['c'], ['c'], ['c'], ['h', "Today's affirmation"], ['t'], ['h', 'Things that made me happy'], ['t'], ['h', 'Notes to myself'], ['c'], ['c'], ['c']],
+  },
+  {
+    id: 'adhd-day', name: 'ADHD Focus Day', category: 'Planner Essentials', apps: ALL,
+    blurb: 'One focus, small routines, self-care reminders and a timed list',
+    draw() {
+      const s = new Sheet({ font: 'Patrick Hand', bg: '#FFFEFC', ink: '#2F2B3A', line: '#7E7889', mark: '#7A4FB5' });
+      const [lilac, green, lemon, peach, pink, sand, blue] = ['#DCC8F0', '#C9EBC4', '#FAEDA6', '#F9CDB8', '#FADDDD', '#FBE3B0', '#BFE0EA'];
+      const card = (x, y, w, h, c, r = 0) => s.rect(x, y, w, h, c, s.ink, r, 2.4);
+      s.text(500, 92, 'ADHD FOCUS DAY', 70, { font: 'Poppins', weight: 700, at: 'middle' });
+      s.raw(`<path d="M50 120H950V192${range(30).map((i) => `l-15 ${i % 2 ? 14 : -14}l-15 ${i % 2 ? -14 : 14}`).join('')}Z" fill="${lilac}" stroke="${s.ink}" stroke-width="2.4" stroke-linejoin="round"/>`);
+      s.labelled('date', 'Date', 72, 134, 172, 560, { type: 'date', size: 30 }); weekdays(s, 596, 134, 50, 40);
+      s.raw(`<path d="M96 232H480V424H50V278Z" fill="${green}" stroke="${s.ink}" stroke-width="2.4" stroke-linejoin="round"/><path d="M96 232L92 274L50 278" fill="#fff" stroke="${s.ink}" stroke-width="2.4" stroke-linejoin="round"/>`);
+      const head = (x, y, t) => s.text(x, y, t, 31, { at: 'middle' });
+      head(275, 270, "Today's focus"); s.ruled('focus', "Today's focus", 74, 282, 384, 3, 44);
+      s.raw(`<path d="M532 232H928L950 328L928 424H532L510 328Z" fill="${lemon}" stroke="${s.ink}" stroke-width="2.4" stroke-linejoin="round"/>`);
+      head(730, 266, 'Self-care reminders');
+      [['Call', 'M14 11l6 -2l4 8l-4 4q3 6 8 8l4 -4l8 4l-2 7q-3 3 -8 1Q16 32 12 18Q11 13 14 11Z'], ['Drink', 'M15 11H33L30 38H18ZM16 20H32'], ['Wash', 'M9 25H39V28Q38 37 30 37H18Q10 37 9 28ZM14 25V13Q15 9 19 11'], ['Teeth', 'M14 12Q19 9 24 13Q29 9 34 12Q38 19 33 27L31 38Q27 38 26 29Q24 26 22 29Q21 38 17 38L15 27Q10 19 14 12Z'], ['Sun', 'M24 17a7 7 0 1 0 .1 0M24 8V12M24 36V40M8 24H12M36 24H40M13 13L16 16M32 32L35 35M35 13L32 16M16 32L13 35'],
+        ['Breathe', 'M9 19H29Q35 18 33 13Q30 9 27 13M9 25H36Q42 27 38 32Q34 34 33 30M9 31H24Q29 33 26 37'], ['Pills', 'M16 10H32V15H16ZM18 15V38H30V15M24 21V31M19 26H29'], ['Move', 'M9 25H16L20 14L27 35L31 25H39'], ['Pet', 'M24 25q-10 7 -8 11q3 3 8 0q5 3 8 0q2 -4 -8 -11M13 20v3M20 13v4M28 13v4M35 20v3'], ['Tidy', 'M32 9L23 25M17 24L29 30L26 39L10 34Z']]
+        .forEach(([t, d], i) => {
+          const x = 550 + (i % 5) * 78, y = 276 + Math.floor(i / 5) * 71;
+          s.tick(`care-${i + 1}`, `Self-care: ${t}`, x, y, 48, { round: true, fill: '#fff' });
+          s.raw(`<path transform="translate(${x} ${y})" d="${d}" fill="none" stroke="${s.ink}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>`);
+          s.text(x + 24, y + 65, t, 19, { at: 'middle' });
+        });
+      card(50, 446, 900, 160, '#fff'); s.rect(50, 446, 900, 42, peach, s.ink, 0, 2.4);
+      ['Do now', 'Do later', 'Ask for help'].forEach((t, i) => { head(200 + i * 300, 477, t); if (i) s.rule(50 + i * 300, 446, 50 + i * 300, 606, 2.4, s.ink); s.area(['now', 'later', 'help'][i], t, 60 + i * 300, 494, 280, 106); });
+      const routine = (id, t, y, c) => { card(50, y, 420, 252, c, 14); head(260, y + 38, t); for (const i of range(4)) s.todo(`${id}-${i}`, `${t} ${i}`, 66, y + 92 + (i - 1) * 47, 386, 32, { round: true, fill: '#fff' }); };
+      routine('morning', 'Morning routine', 630, pink); routine('evening', 'Evening routine', 904, sand);
+      s.rect(58, 1186, 420, 196, '#fff', s.ink, 0, 2); card(50, 1178, 420, 196, blue); head(260, 1212, 'Empty my head'); s.area('thoughts', 'Empty my head', 62, 1222, 396, 144);
+      card(496, 630, 454, 744, lemon); head(568, 668, 'Time'); head(800, 668, 'To do');
+      s.values = {};
+      ['6:00 AM', '7:30 AM', '9:00 AM', '10:30 AM', '11:30 AM', '12:30 PM', '2:00 PM', '3:00 PM', '3:30 PM', '5:00 PM', '6:30 PM', '7:00 PM', '9:00 PM', '10:30 PM'].forEach((t, i) => {
+        const y = 716 + i * 49, id = `task-${i + 1}`;
+        s.write(`${id}-time`, `Task ${i + 1}: time`, 512, y, 116); s.values[`${id}-time`] = t;
+        s.todo(id, `Task ${i + 1}`, 640, y, 296, 32, { round: true, fill: '#fff' });
+      });
+      return s;
+    },
+    blocks: [
+      ['h', "Today's focus"], ['t'], ['tick', 'Self-care reminders', '', ['Call someone', 'Drink water', 'Wash', 'Brush teeth', 'Get some sun', 'Breathe', 'Take pills', 'Move', 'Feed the pet', 'Tidy up'], ['Done']],
+      ['text', 'Sort it', '', ['Do now', 'Do later', 'Ask for help'], ['What']], ['h', 'Morning routine'], ['c'], ['c'], ['c'], ['c'],
+      ['text', 'Timed list', 'Time', ['6:00 AM', '7:30 AM', '9:00 AM', '10:30 AM', '11:30 AM', '12:30 PM', '2:00 PM', '3:00 PM', '5:00 PM', '6:30 PM', '9:00 PM'], ['To do']],
+      ['h', 'Evening routine'], ['c'], ['c'], ['c'], ['c'], ['h', 'Empty my head'], ['t'],
+    ],
+  },
+  {
+    id: 'morning-night', name: 'Morning & Night Routine', category: 'Health & Wellness', apps: ALL,
+    blurb: 'A timed routine to start the day and one to end it',
+    draw() {
+      const s = new Sheet({ font: 'Nunito', bg: '#1C9A98', ink: '#23424A', line: '#B4C4C6', mark: '#E08B3E' });
+      s.raw('<g fill="none" stroke="#8FD6CF" stroke-width="4"><circle cx="1000" cy="0" r="90"/><circle cx="1000" cy="0" r="115"/><circle cx="1000" cy="0" r="140"/><circle cx="0" cy="700" r="52"/><circle cx="0" cy="700" r="74"/></g><path d="M20 24L88 14L34 82L104 66L52 134" fill="none" stroke="#F6E07A" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>');
+      s.raw('<path d="M130 52Q500 26 868 48Q884 92 860 142Q500 160 142 140Q112 96 130 52Z" fill="#127674"/>');
+      s.text(500, 120, 'Morning & Night Routine', 55, { font: 'Poppins', weight: 700, at: 'middle', fill: '#fff' });
+      s.values = {};
+      const part = (id, t, y, rows) => {
+        s.rect(56, y, 888, 570, '#fff', 'none', 28); s.text(530, y + 78, t, 68, { font: 'Great Vibes', at: 'middle' });
+        rows.forEach(([time, what], i) => {
+          const n = i + 1, at = y + 146 + i * 62;
+          s.write(`${id}-${n}-time`, `${t} ${n}: time`, 104, at, 150); s.values[`${id}-${n}-time`] = time;
+          s.write(`${id}-${n}`, `${t} ${n}`, 284, at, 612); s.values[`${id}-${n}`] = what;
+        });
+      };
+      part('morning', 'Morning Routine', 196, [['6:00 AM', 'Wake up'], ['6:15 AM', 'Water and skincare'], ['6:30 AM', 'Short workout'], ['7:00 AM', 'Shower and get ready'], ['7:30 AM', 'Healthy breakfast'], ['8:00 AM', 'Plan the day'], ['8:30 AM', 'Start work']]);
+      part('night', 'Night Routine', 800, [['8:00 PM', 'Slow down'], ['8:15 PM', 'Light stretching'], ['8:30 PM', 'Skincare'], ['9:00 PM', 'Write in my diary'], ['9:30 PM', 'Get ready for tomorrow'], ['9:45 PM', 'Read or listen to something calm'], ['10:00 PM', 'Go to sleep']]);
+      s.raw(`<g fill="none" stroke="${s.ink}" stroke-width="3.4" stroke-linecap="round"><circle cx="262" cy="252" r="16"/>${range(8).map((i) => { const a = i * Math.PI / 4; return `<path d="M${(262 + 24 * Math.cos(a)).toFixed(1)} ${(252 + 24 * Math.sin(a)).toFixed(1)}L${(262 + 34 * Math.cos(a)).toFixed(1)} ${(252 + 34 * Math.sin(a)).toFixed(1)}"/>`; }).join('')}<path d="M286 830A28 28 0 1 0 310 872A24 24 0 0 1 286 830Z" stroke-linejoin="round"/></g>`);
+      const smile = (x, y) => s.raw(`<g fill="${s.ink}"><circle cx="${x - 14}" cy="${y}" r="3.6"/><circle cx="${x + 14}" cy="${y}" r="3.6"/><path d="M${x - 7} ${y + 6}Q${x} ${y + 14} ${x + 7} ${y + 6}" fill="none" stroke="${s.ink}" stroke-width="3" stroke-linecap="round"/></g>`);
+      s.raw(`<polygon points="${range(28).map((i) => { const a = i * Math.PI / 14, r = i % 2 ? 62 : 48; return `${(84 + r * Math.cos(a)).toFixed(1)},${(212 + r * Math.sin(a)).toFixed(1)}`; }).join(' ')}" fill="#F7CF4B"/><circle cx="84" cy="212" r="42" fill="#FBE08A"/>`); smile(84, 208);
+      const cloud = (x, y, k) => s.raw(`<g transform="translate(${x} ${y}) scale(${k})" fill="#F3F8FA" stroke="#C6DDE2" stroke-width="3"><path d="M-62 34a28 28 0 0 1 4 -56a38 38 0 0 1 70 -14a30 30 0 0 1 48 28a22 22 0 0 1 -4 42Z"/></g>`);
+      cloud(900, 210, 1); smile(898, 214);
+      for (const [x, y, k] of [[62, 812, 0.42], [100, 796, 0.3], [44, 856, 0.28]]) flower(s, x, y, k, '#F4DFB4', 6, 'M0 0C-34 -22 -32 -58 -10 -62Q0 -56 10 -62C32 -58 34 -22 0 0Z');
+      ['#F2A7A0', '#F8CF7E', '#A6D8A8', '#A9C9EE'].forEach((c, i) => s.raw(`<path d="M${824 + i * 11} 1392A${66 - i * 11} ${66 - i * 11} 0 0 1 ${956 - i * 11} 1392" fill="none" stroke="${c}" stroke-width="11"/>`));
+      cloud(836, 1394, 0.42); cloud(952, 1394, 0.42);
+      return s;
+    },
+    blocks: [
+      ['text', 'Morning routine', 'Time', ['6:00 AM', '6:15 AM', '6:30 AM', '7:00 AM', '7:30 AM', '8:00 AM', '8:30 AM'], ['What I do']],
+      ['text', 'Night routine', 'Time', ['8:00 PM', '8:15 PM', '8:30 PM', '9:00 PM', '9:30 PM', '9:45 PM', '10:00 PM'], ['What I do']],
+    ],
+  },
+  {
+    id: 'mindful-day', name: 'Mindful Day Journal', category: 'Diary & Journaling', apps: ALL,
+    blurb: 'Morning intentions, evening wins and a score for the day',
+    draw() {
+      const s = new Sheet({ font: 'Poppins', bg: '#DDA06A', ink: '#5B2F1E', line: '#B79A88', mark: '#B4562F' });
+      s.raw('<path d="M0 0H190Q150 80 80 100Q50 170 0 190Z" fill="#F4E0C4"/><path d="M0 1414V1250Q70 1260 100 1330Q170 1350 190 1414Z" fill="#F4E0C4"/><g fill="none" stroke="#B9763F" stroke-width="3"><circle cx="1000" cy="0" r="70"/><circle cx="1000" cy="0" r="95"/><circle cx="1000" cy="0" r="120"/></g>');
+      s.rect(44, 44, 912, 1326, '#FFFDFA', 'none', 30);
+      s.text(78, 136, 'mindful', 92, { font: 'Great Vibes' }); s.text(338, 130, 'DAY JOURNAL', 60, { weight: 700 });
+      for (const [x, y, k] of [[862, 84, 1], [900, 112, 0.7], [896, 66, 0.5]]) s.raw(`<path transform="translate(${x} ${y}) scale(${k})" d="M0 -22Q3 -3 18 0Q3 3 0 22Q-3 3 -18 0Q-3 -3 0 -22Z" fill="#8A4327"/>`);
+      s.labelled('date', 'Date', 80, 150, 204, 520, { type: 'date' }); weekdays(s, 560, 168, 53, 40);
+      const head = (x, y, t) => s.text(x, y, t, 23, { weight: 600, at: 'middle' });
+      const list = (id, t, x, y) => { head(x + 202, y, t); for (const i of range(4)) s.todo(`${id}-${i}`, `${t} ${i}`, x, y + 48 + (i - 1) * 45, 405, 28, { round: true }); };
+      s.text(80, 264, 'in the morning', 50, { font: 'Great Vibes' }); s.text(360, 260, 'Start with a kind thought', 25);
+      head(500, 304, 'Today I am grateful for'); s.rect(80, 316, 840, 124, 'none', s.line); s.area('grateful', 'Today I am grateful for', 88, 322, 824, 112);
+      list('feel', 'How I want to feel', 80, 480); list('do', 'What I want to get done', 515, 480);
+      s.text(80, 728, 'before bed', 50, { font: 'Great Vibes' }); s.text(300, 724, 'Look back on the day', 25);
+      s.raw('<path transform="translate(584 692)" d="M22 4A17 17 0 1 0 36 28A14 14 0 0 1 22 4Z" fill="none" stroke="#8A4327" stroke-width="2.6" stroke-linejoin="round"/>');
+      head(282, 772, 'Wins, big or small'); head(718, 772, 'What made me smile');
+      for (const i of range(3)) { const y = 820 + (i - 1) * 45; s.text(84, y - 6, i, 23, { weight: 600 }); s.write(`win-${i}`, `Win ${i}`, 112, y, 373); }
+      s.ruled('smile', 'What made me smile', 515, 775, 405, 3, 45);
+      list('tomorrow', 'Tomorrow I look forward to', 80, 954); head(718, 954, 'How I feel going to bed'); s.rect(515, 968, 405, 170, 'none', s.line); s.area('bed', 'How I feel going to bed', 523, 974, 389, 158);
+      head(282, 1192, 'My score for the day'); s.numbers('score', 'Score for the day', 80, 1210, 10, 41, 38);
+      s.text(718, 1196, 'notes & thoughts', 48, { font: 'Great Vibes', at: 'middle' }); s.ruled('notes', 'Notes and thoughts', 515, 1208, 405, 3, 46);
+      for (const [x, y, turn, k, c] of [[110, 1366, -18, 0.9, '#C98A55'], [150, 1368, 6, 1, '#8A4327'], [190, 1368, 30, 0.8, '#C98A55']]) sprig(s, x, y, turn, k, c);
+      return s;
+    },
+    blocks: [
+      ['h', 'Today I am grateful for'], ['t'], ['h', 'How I want to feel'], ['c'], ['c'], ['h', 'What I want to get done'], ['c'], ['c'], ['c'],
+      ['h', 'Wins, big or small'], ['c'], ['c'], ['c'], ['h', 'What made me smile'], ['t'], ['h', 'Tomorrow I look forward to'], ['c'], ['c'], ['h', 'How I feel going to bed'], ['t'],
+      ['tick', 'My score for the day', '', ['Today'], range(10).map(String)], ['h', 'Notes & thoughts'], ['t'],
+    ],
+  },
+  {
+    id: 'goal-planning', name: 'Goal Planning', category: 'Planning & Organization', apps: ALL,
+    blurb: 'Five goals, what gets in the way and how I will celebrate',
+    draw() {
+      const s = new Sheet({ font: 'Patrick Hand', bg: '#FFFEFB', ink: '#2B2A2E', line: '#9C9AA0', mark: '#D09A12' });
+      s.raw('<g fill="none" stroke-linecap="round"><g stroke="#2B2A2E" stroke-width="8"><path d="M4 86A62 62 0 0 0 92 4"/><path d="M936 60A56 56 0 1 1 966 156"/><path d="M4 700A44 44 0 0 1 4 790"/><path d="M996 980A50 50 0 0 0 996 1080"/></g><g stroke="#F7E48C" stroke-width="12"><path d="M4 330A60 60 0 0 1 4 450"/><path d="M996 560A50 50 0 0 0 996 660"/><path d="M4 1350A60 60 0 0 1 70 1410"/></g></g>');
+      s.raw('<path d="M212 48Q500 26 790 44Q808 90 786 136Q500 152 218 138Q196 92 212 48Z" fill="#FBEA8E"/>');
+      s.text(500, 122, 'GOAL PLANNING', 84, { font: 'Oswald', weight: 700, at: 'middle' });
+      s.rect(56, 166, 888, 1210, '#FFFEFB', s.ink, 0, 3);
+      [['goal', 'My top 5 goals', 'why', 'Why it matters'], ['distraction', 'What distracts me', 'fix', 'How I will deal with it'], ['fear', 'What scares me', 'truth', 'What I tell myself instead'], ['done', 'Goals reached', 'reward', 'How I celebrate']].forEach(([a, A, b, B], k) => {
+        const y = 210 + k * 298;
+        s.text(84, y, A, 31); s.text(520, y, B, 31); s.rule(84, y + 12, 490, y + 12, 3); s.rule(520, y + 12, 916, y + 12, 3);
+        for (const i of range(5)) {
+          const at = y + 12 + i * 47;
+          if (k) { s.text(86, at - 8, `${i}.`, 27); s.write(`${a}-${i}`, `${A} ${i}`, 118, at, 372); } else s.todo(`${a}-${i}`, `${A} ${i}`, 84, at, 406, 34);
+          s.write(`${b}-${i}`, `${B} ${i}`, 520, at, 396);
+        }
+      });
+      return s;
+    },
+    blocks: [
+      ['text', 'My top 5 goals', '', ['1', '2', '3', '4', '5'], ['Goal', 'Why it matters']], ['text', 'What distracts me', '', ['1', '2', '3', '4', '5'], ['Distraction', 'How I will deal with it']],
+      ['text', 'What scares me', '', ['1', '2', '3', '4', '5'], ['Fear', 'What I tell myself instead']], ['text', 'Goals reached', '', ['1', '2', '3', '4', '5'], ['Goal', 'How I celebrate']],
     ],
   },
 ];
