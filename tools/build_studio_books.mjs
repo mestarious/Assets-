@@ -54,6 +54,7 @@ function book(d) {
       s.bg(`<g transform="rotate(${t.back === 'pixel' || t.body === 'Poppins' ? 0 : -1.5} 500 640)"><rect x="112" y="${640 - h / 2 + 12}" width="800" height="${h}" rx="34" fill="${t.dark ? t.line : t.mark}" opacity=".85"/><rect x="100" y="${640 - h / 2}" width="800" height="${h}" rx="34" fill="${card}"/><rect x="118" y="${640 - h / 2 + 18}" width="764" height="${h - 36}" rx="24" fill="none" stroke="${t.dark ? t.line : t.mark}" stroke-width="4" stroke-dasharray="14 10"/></g>`);
       const top = 640 - h / 2; emblem(top + 40, 190); title(top + 250 + big, 700); end = below(top + 250 + big, big) + 70;
     }
+    if (['Pacifico', 'Satisfy'].includes(t.title)) end += 26; // their tails hang low
     s.say(500, end, d.sub, 34 * (t.body === 'Orbitron' ? 0.74 : 1), { at: 'middle', max: 600, italic: t.body === 'Cormorant Garamond', fill: s.ink });
     const by = 1150;
     s.bg(`<rect x="250" y="${by - 46}" width="500" height="64" rx="32" fill="${card}" stroke="${foil ?? t.mark}" stroke-width="3"/>`); s.field('text', 'name', 'My name', 280, by - 40, 440, 52); s.values = { name: 'My name' };
