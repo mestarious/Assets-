@@ -1,6 +1,6 @@
 # Picture stickers
 
-Downloadable PNG stickers for CatCut's sticker picker (Downloads tab).
+Downloadable stickers for CatCut's sticker picker (Downloads tab).
 `manifest.json` lists the categories; the app builds each address from its
 own fixed base, so `baseUrl` is informational.
 
@@ -13,6 +13,20 @@ images). No third-party artwork is copied. Re-run with:
 A redrawn sticker gets a new file name (for example `_v2`), because the app
 keeps each downloaded file on the device and never re-downloads the same name.
 The older files stay so older app versions keep working.
+
+## Moving stickers
+
+The `.webp` files are looping, transparent, 2 second animations: 480 px for
+the video, plus a small `_s.webp` for the picker grid. All artwork is original
+and drawn by the code in `tools/motion_stickers/`, one file per category.
+To redraw them (needs Node with Playwright, and Python with Pillow):
+
+    node tools/motion_stickers/build.mjs /tmp/frames
+    python3 tools/motion_stickers/encode.py /tmp/frames
+
+The second command also updates `manifest.json`: it lists the moving stickers
+first and leaves the still ones in place. App versions that only know PNG skip
+the `.webp` entries.
 
 ## Photo-real stickers
 

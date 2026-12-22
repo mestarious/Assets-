@@ -1,653 +1,3461 @@
 {
-  "version": 1,
-  "baseUrl": "https://raw.githubusercontent.com/mestarious/Assets-/ccr-4d94eaae-mlnl01/stickers",
-  "categories": [
+ "version": 1,
+ "baseUrl": "https://raw.githubusercontent.com/mestarious/Assets-/ccr-4d94eaae-mlnl01/stickers",
+ "categories": [
+  {
+   "id": "trending",
+   "label": "Trending",
+   "stickers": [
     {
-      "id": "icons",
-      "label": "Icons",
-      "stickers": [
-        {
-          "id": "waveform_white",
-          "file": "icons/waveform_white.png",
-          "label": "Waveform"
-        },
-        {
-          "id": "waveform_gray",
-          "file": "icons/waveform_gray.png",
-          "label": "Waveform 2"
-        },
-        {
-          "id": "social_cta_v2",
-          "file": "icons/social_cta_v2.png",
-          "label": "Like \u00b7 Comment \u00b7 Share"
-        },
-        {
-          "id": "loading_spinner",
-          "file": "icons/loading_spinner.png",
-          "label": "Loading"
-        },
-        {
-          "id": "music_player_v2",
-          "file": "icons/music_player_v2.png",
-          "label": "Music player"
-        },
-        {
-          "id": "subscribe_red_v2",
-          "file": "icons/subscribe_red_v2.png",
-          "label": "Subscribe"
-        },
-        {
-          "id": "like_circle_v2",
-          "file": "icons/like_circle_v2.png",
-          "label": "Like"
-        },
-        {
-          "id": "subscribe_simple",
-          "file": "icons/subscribe_simple.png",
-          "label": "Subscribe"
-        },
-        {
-          "id": "subscribed_pill",
-          "file": "icons/subscribed_pill.png",
-          "label": "Subscribed"
-        },
-        {
-          "id": "subscribe_yt",
-          "file": "icons/subscribe_yt.png",
-          "label": "Subscribe (logo)"
-        },
-        {
-          "id": "like_pink_v2",
-          "file": "icons/like_pink_v2.png",
-          "label": "Like 2"
-        },
-        {
-          "id": "bar_chart",
-          "file": "icons/bar_chart.png",
-          "label": "Equalizer"
-        },
-        {
-          "id": "share_comment_v2",
-          "file": "icons/share_comment_v2.png",
-          "label": "Share + Comment"
-        },
-        {
-          "id": "countdown_3",
-          "file": "icons/countdown_3.png",
-          "label": "Countdown"
-        },
-        {
-          "id": "music_card_v2",
-          "file": "icons/music_card_v2.png",
-          "label": "Now playing"
-        },
-        {
-          "id": "bell_notify",
-          "file": "icons/bell_notify.png",
-          "label": "Notification bell"
-        },
-        {
-          "id": "follow_pink",
-          "file": "icons/follow_pink.png",
-          "label": "Follow"
-        },
-        {
-          "id": "heart_count",
-          "file": "icons/heart_count.png",
-          "label": "Heart"
-        },
-        {
-          "id": "comment_bubble",
-          "file": "icons/comment_bubble.png",
-          "label": "Comment"
-        },
-        {
-          "id": "verified_badge",
-          "file": "icons/verified_badge.png",
-          "label": "Verified"
-        },
-        {
-          "id": "location_pin",
-          "file": "icons/location_pin.png",
-          "label": "Location"
-        },
-        {
-          "id": "link_in_bio",
-          "file": "icons/link_in_bio.png",
-          "label": "Link in bio"
-        },
-        {
-          "id": "swipe_up",
-          "file": "icons/swipe_up.png",
-          "label": "Swipe up"
-        },
-        {
-          "id": "play_button",
-          "file": "icons/play_button.png",
-          "label": "Play"
-        },
-        {
-          "id": "rec_dot",
-          "file": "icons/rec_dot.png",
-          "label": "REC"
-        },
-        {
-          "id": "live_badge",
-          "file": "icons/live_badge.png",
-          "label": "LIVE"
-        },
-        {
-          "id": "save_bookmark",
-          "file": "icons/save_bookmark.png",
-          "label": "Save"
-        }
-      ]
+     "id": "glow_soft_round",
+     "file": "glow/glow_soft_round.webp",
+     "preview": "glow/glow_soft_round_s.webp",
+     "label": "Soft white spot"
     },
     {
-      "id": "labels",
-      "label": "Labels",
-      "stickers": [
-        {
-          "id": "new",
-          "file": "labels/new.png",
-          "label": "NEW"
-        },
-        {
-          "id": "sale",
-          "file": "labels/sale.png",
-          "label": "SALE"
-        },
-        {
-          "id": "wow",
-          "file": "labels/wow.png",
-          "label": "WOW!"
-        },
-        {
-          "id": "omg",
-          "file": "labels/omg.png",
-          "label": "OMG"
-        },
-        {
-          "id": "part_2",
-          "file": "labels/part_2.png",
-          "label": "PART 2"
-        },
-        {
-          "id": "wait_for_it",
-          "file": "labels/wait_for_it.png",
-          "label": "Wait for it"
-        },
-        {
-          "id": "top_5",
-          "file": "labels/top_5.png",
-          "label": "TOP 5"
-        },
-        {
-          "id": "before",
-          "file": "labels/before.png",
-          "label": "BEFORE"
-        },
-        {
-          "id": "after",
-          "file": "labels/after.png",
-          "label": "AFTER"
-        },
-        {
-          "id": "like_share",
-          "file": "labels/like_share.png",
-          "label": "Like & Share"
-        },
-        {
-          "id": "free",
-          "file": "labels/free.png",
-          "label": "FREE"
-        },
-        {
-          "id": "tips",
-          "file": "labels/tips.png",
-          "label": "TIPS"
-        }
-      ]
+     "id": "flower_white_hibiscus",
+     "file": "flowers/flower_white_hibiscus.webp",
+     "preview": "flowers/flower_white_hibiscus_s.webp",
+     "label": "White hibiscus"
     },
     {
-      "id": "real_food",
-      "label": "Real food",
-      "stickers": [
-        {
-          "id": "croissant",
-          "file": "real_food/croissant.png",
-          "label": "Croissant"
-        },
-        {
-          "id": "carrot_cake",
-          "file": "real_food/carrot_cake.png",
-          "label": "Carrot cake"
-        },
-        {
-          "id": "strawberry_cake",
-          "file": "real_food/strawberry_cake.png",
-          "label": "Strawberry cake"
-        },
-        {
-          "id": "apple",
-          "file": "real_food/apple.png",
-          "label": "Apple"
-        },
-        {
-          "id": "bananas",
-          "file": "real_food/bananas.png",
-          "label": "Bananas"
-        },
-        {
-          "id": "lemon",
-          "file": "real_food/lemon.png",
-          "label": "Lemon"
-        },
-        {
-          "id": "lime",
-          "file": "real_food/lime.png",
-          "label": "Lime"
-        },
-        {
-          "id": "pomegranate",
-          "file": "real_food/pomegranate.png",
-          "label": "Pomegranate"
-        },
-        {
-          "id": "lychee",
-          "file": "real_food/lychee.png",
-          "label": "Lychee"
-        },
-        {
-          "id": "kiwi",
-          "file": "real_food/kiwi.png",
-          "label": "Kiwi"
-        },
-        {
-          "id": "avocado",
-          "file": "real_food/avocado.png",
-          "label": "Avocado"
-        },
-        {
-          "id": "pears",
-          "file": "real_food/pears.png",
-          "label": "Pears"
-        },
-        {
-          "id": "onion",
-          "file": "real_food/onion.png",
-          "label": "Onion"
-        },
-        {
-          "id": "bread_bun",
-          "file": "real_food/bread_bun.png",
-          "label": "Bread bun"
-        },
-        {
-          "id": "teapot",
-          "file": "real_food/teapot.png",
-          "label": "Teapot"
-        },
-        {
-          "id": "tea_bowl",
-          "file": "real_food/tea_bowl.png",
-          "label": "Tea bowl"
-        }
-      ]
+     "id": "heart_glossy_red",
+     "file": "hearts/heart_glossy_red.webp",
+     "preview": "hearts/heart_glossy_red_s.webp",
+     "label": "Glossy heart"
     },
     {
-      "id": "real_nature",
-      "label": "Real nature",
-      "stickers": [
-        {
-          "id": "ivy_pot",
-          "file": "real_nature/ivy_pot.png",
-          "label": "Ivy pot"
-        },
-        {
-          "id": "leafy_pot_plant",
-          "file": "real_nature/leafy_pot_plant.png",
-          "label": "Leafy pot plant"
-        },
-        {
-          "id": "succulent",
-          "file": "real_nature/succulent.png",
-          "label": "Succulent"
-        },
-        {
-          "id": "periwinkle",
-          "file": "real_nature/periwinkle.png",
-          "label": "Periwinkle"
-        },
-        {
-          "id": "green_leaves",
-          "file": "real_nature/green_leaves.png",
-          "label": "Green leaves"
-        },
-        {
-          "id": "striped_leaves",
-          "file": "real_nature/striped_leaves.png",
-          "label": "Striped leaves"
-        },
-        {
-          "id": "fern",
-          "file": "real_nature/fern.png",
-          "label": "Fern"
-        },
-        {
-          "id": "tree_stump",
-          "file": "real_nature/tree_stump.png",
-          "label": "Tree stump"
-        },
-        {
-          "id": "sea_shell",
-          "file": "real_nature/sea_shell.png",
-          "label": "Sea shell"
-        },
-        {
-          "id": "rock",
-          "file": "real_nature/rock.png",
-          "label": "Rock"
-        },
-        {
-          "id": "fire_pit",
-          "file": "real_nature/fire_pit.png",
-          "label": "Fire pit"
-        }
-      ]
+     "id": "music_wave_white",
+     "file": "music/music_wave_white.webp",
+     "preview": "music/music_wave_white_s.webp",
+     "label": "White waveform"
     },
     {
-      "id": "real_fun",
-      "label": "Real fun",
-      "stickers": [
-        {
-          "id": "rubber_duck",
-          "file": "real_fun/rubber_duck.png",
-          "label": "Rubber duck"
-        },
-        {
-          "id": "garden_gnome",
-          "file": "real_fun/garden_gnome.png",
-          "label": "Garden gnome"
-        },
-        {
-          "id": "treasure_chest",
-          "file": "real_fun/treasure_chest.png",
-          "label": "Treasure chest"
-        },
-        {
-          "id": "old_football",
-          "file": "real_fun/old_football.png",
-          "label": "Old football"
-        },
-        {
-          "id": "football",
-          "file": "real_fun/football.png",
-          "label": "Football"
-        },
-        {
-          "id": "baseball",
-          "file": "real_fun/baseball.png",
-          "label": "Baseball"
-        },
-        {
-          "id": "american_football",
-          "file": "real_fun/american_football.png",
-          "label": "American football"
-        },
-        {
-          "id": "baseball_bat",
-          "file": "real_fun/baseball_bat.png",
-          "label": "Baseball bat"
-        },
-        {
-          "id": "dartboard",
-          "file": "real_fun/dartboard.png",
-          "label": "Dartboard"
-        },
-        {
-          "id": "chess_set",
-          "file": "real_fun/chess_set.png",
-          "label": "Chess set"
-        },
-        {
-          "id": "ukulele",
-          "file": "real_fun/ukulele.png",
-          "label": "Ukulele"
-        },
-        {
-          "id": "megaphone",
-          "file": "real_fun/megaphone.png",
-          "label": "Megaphone"
-        },
-        {
-          "id": "binoculars",
-          "file": "real_fun/binoculars.png",
-          "label": "Binoculars"
-        },
-        {
-          "id": "sun_hat",
-          "file": "real_fun/sun_hat.png",
-          "label": "Sun hat"
-        },
-        {
-          "id": "glasses",
-          "file": "real_fun/glasses.png",
-          "label": "Glasses"
-        },
-        {
-          "id": "life_jacket",
-          "file": "real_fun/life_jacket.png",
-          "label": "Life jacket"
-        },
-        {
-          "id": "lifebuoy",
-          "file": "real_fun/lifebuoy.png",
-          "label": "Lifebuoy"
-        },
-        {
-          "id": "sailing_ship",
-          "file": "real_fun/sailing_ship.png",
-          "label": "Sailing ship"
-        }
-      ]
+     "id": "brush_bar",
+     "file": "brush/brush_bar.webp",
+     "preview": "brush/brush_bar_s.webp",
+     "label": "White brush bar"
     },
     {
-      "id": "real_objects",
-      "label": "Real objects",
-      "stickers": [
-        {
-          "id": "alarm_clock",
-          "file": "real_objects/alarm_clock.png",
-          "label": "Alarm clock"
-        },
-        {
-          "id": "pocket_watch",
-          "file": "real_objects/pocket_watch.png",
-          "label": "Pocket watch"
-        },
-        {
-          "id": "mantel_clock",
-          "file": "real_objects/mantel_clock.png",
-          "label": "Mantel clock"
-        },
-        {
-          "id": "grandfather_clock",
-          "file": "real_objects/grandfather_clock.png",
-          "label": "Grandfather clock"
-        },
-        {
-          "id": "compass",
-          "file": "real_objects/compass.png",
-          "label": "Compass"
-        },
-        {
-          "id": "magnifying_glass",
-          "file": "real_objects/magnifying_glass.png",
-          "label": "Magnifying glass"
-        },
-        {
-          "id": "light_bulb",
-          "file": "real_objects/light_bulb.png",
-          "label": "Light bulb"
-        },
-        {
-          "id": "oil_lantern",
-          "file": "real_objects/oil_lantern.png",
-          "label": "Oil lantern"
-        },
-        {
-          "id": "wooden_lantern",
-          "file": "real_objects/wooden_lantern.png",
-          "label": "Wooden lantern"
-        },
-        {
-          "id": "oil_lamp",
-          "file": "real_objects/oil_lamp.png",
-          "label": "Oil lamp"
-        },
-        {
-          "id": "flashlight",
-          "file": "real_objects/flashlight.png",
-          "label": "Flashlight"
-        },
-        {
-          "id": "street_lamp",
-          "file": "real_objects/street_lamp.png",
-          "label": "Street lamp"
-        },
-        {
-          "id": "suitcase",
-          "file": "real_objects/suitcase.png",
-          "label": "Suitcase"
-        },
-        {
-          "id": "old_laptop",
-          "file": "real_objects/old_laptop.png",
-          "label": "Old laptop"
-        },
-        {
-          "id": "old_tv",
-          "file": "real_objects/old_tv.png",
-          "label": "Old TV"
-        },
-        {
-          "id": "cash_register",
-          "file": "real_objects/cash_register.png",
-          "label": "Cash register"
-        },
-        {
-          "id": "microscope",
-          "file": "real_objects/microscope.png",
-          "label": "Microscope"
-        },
-        {
-          "id": "cardboard_box",
-          "file": "real_objects/cardboard_box.png",
-          "label": "Cardboard box"
-        },
-        {
-          "id": "watering_can",
-          "file": "real_objects/watering_can.png",
-          "label": "Watering can"
-        },
-        {
-          "id": "metal_bins",
-          "file": "real_objects/metal_bins.png",
-          "label": "Metal bins"
-        },
-        {
-          "id": "fire_hydrant",
-          "file": "real_objects/fire_hydrant.png",
-          "label": "Fire hydrant"
-        }
-      ]
+     "id": "bow_black_satin",
+     "file": "ribbons/bow_black_satin.webp",
+     "preview": "ribbons/bow_black_satin_s.webp",
+     "label": "Black satin bow"
     },
     {
-      "id": "real_decor",
-      "label": "Real decor",
-      "stickers": [
-        {
-          "id": "armchair",
-          "file": "real_decor/armchair.png",
-          "label": "Armchair"
-        },
-        {
-          "id": "white_sofa",
-          "file": "real_decor/white_sofa.png",
-          "label": "White sofa"
-        },
-        {
-          "id": "leather_sofa",
-          "file": "real_decor/leather_sofa.png",
-          "label": "Leather sofa"
-        },
-        {
-          "id": "pillow",
-          "file": "real_decor/pillow.png",
-          "label": "Pillow"
-        },
-        {
-          "id": "mirror",
-          "file": "real_decor/mirror.png",
-          "label": "Mirror"
-        },
-        {
-          "id": "blue_vase",
-          "file": "real_decor/blue_vase.png",
-          "label": "Blue vase"
-        },
-        {
-          "id": "basket",
-          "file": "real_decor/basket.png",
-          "label": "Basket"
-        },
-        {
-          "id": "barrel",
-          "file": "real_decor/barrel.png",
-          "label": "Barrel"
-        },
-        {
-          "id": "goblet",
-          "file": "real_decor/goblet.png",
-          "label": "Goblet"
-        },
-        {
-          "id": "kettle",
-          "file": "real_decor/kettle.png",
-          "label": "Kettle"
-        },
-        {
-          "id": "marble_bust",
-          "file": "real_decor/marble_bust.png",
-          "label": "Marble bust"
-        },
-        {
-          "id": "horse_statue",
-          "file": "real_decor/horse_statue.png",
-          "label": "Horse statue"
-        },
-        {
-          "id": "cat_statue",
-          "file": "real_decor/cat_statue.png",
-          "label": "Cat statue"
-        },
-        {
-          "id": "whale_statue",
-          "file": "real_decor/whale_statue.png",
-          "label": "Whale statue"
-        },
-        {
-          "id": "wooden_elephant",
-          "file": "real_decor/wooden_elephant.png",
-          "label": "Wooden elephant"
-        },
-        {
-          "id": "lion_head",
-          "file": "real_decor/lion_head.png",
-          "label": "Lion head"
-        }
-      ]
+     "id": "butterfly_blue",
+     "file": "ribbons/butterfly_blue.webp",
+     "preview": "ribbons/butterfly_blue_s.webp",
+     "label": "Blue morpho"
+    },
+    {
+     "id": "spark_flare_cross",
+     "file": "sparkles/spark_flare_cross.webp",
+     "preview": "sparkles/spark_flare_cross_s.webp",
+     "label": "Star flare"
+    },
+    {
+     "id": "spark_crescent",
+     "file": "sparkles/spark_crescent.webp",
+     "preview": "sparkles/spark_crescent_s.webp",
+     "label": "Crescent moon"
+    },
+    {
+     "id": "object_film_countdown",
+     "file": "objects/object_film_countdown.webp",
+     "preview": "objects/object_film_countdown_s.webp",
+     "label": "Film countdown"
+    },
+    {
+     "id": "cover_mosaic_square",
+     "file": "covers/cover_mosaic_square.webp",
+     "preview": "covers/cover_mosaic_square_s.webp",
+     "label": "Grey mosaic"
+    },
+    {
+     "id": "cat_orange_shy",
+     "file": "animals/cat_orange_shy.webp",
+     "preview": "animals/cat_orange_shy_s.webp",
+     "label": "Shy ginger cat"
+    },
+    {
+     "id": "emoji_blue_king_shush",
+     "file": "emojis/emoji_blue_king_shush.webp",
+     "preview": "emojis/emoji_blue_king_shush_s.webp",
+     "label": "Blue king, quiet"
+    },
+    {
+     "id": "arrow_red_hand",
+     "file": "arrows/arrow_red_hand.webp",
+     "preview": "arrows/arrow_red_hand_s.webp",
+     "label": "Red hand arrow"
+    },
+    {
+     "id": "frame_heart_string",
+     "file": "frames/frame_heart_string.webp",
+     "preview": "frames/frame_heart_string_s.webp",
+     "label": "Heart string frame"
+    },
+    {
+     "id": "social_like_sub_bell",
+     "file": "social/social_like_sub_bell.webp",
+     "preview": "social/social_like_sub_bell_s.webp",
+     "label": "Like, subscribe, bell"
+    },
+    {
+     "id": "button_phone",
+     "file": "buttons/button_phone.webp",
+     "preview": "buttons/button_phone_s.webp",
+     "label": "Phone"
+    },
+    {
+     "id": "social_comment_dots",
+     "file": "social/social_comment_dots.webp",
+     "preview": "social/social_comment_dots_s.webp",
+     "label": "Typing bubble"
+    },
+    {
+     "id": "social_live",
+     "file": "social/social_live.webp",
+     "preview": "social/social_live_s.webp",
+     "label": "Live badge"
+    },
+    {
+     "id": "social_love_mail",
+     "file": "social/social_love_mail.webp",
+     "preview": "social/social_love_mail_s.webp",
+     "label": "Sending love"
+    },
+    {
+     "id": "heart_neon_duo",
+     "file": "hearts/heart_neon_duo.webp",
+     "preview": "hearts/heart_neon_duo_s.webp",
+     "label": "Two neon hearts"
+    },
+    {
+     "id": "glow_smoke_white",
+     "file": "glow/glow_smoke_white.webp",
+     "preview": "glow/glow_smoke_white_s.webp",
+     "label": "White smoke"
+    },
+    {
+     "id": "music_player_glass",
+     "file": "music/music_player_glass.webp",
+     "preview": "music/music_player_glass_s.webp",
+     "label": "Glass player"
+    },
+    {
+     "id": "summer_palm_island",
+     "file": "summer/summer_palm_island.webp",
+     "preview": "summer/summer_palm_island_s.webp",
+     "label": "Palm island"
+    },
+    {
+     "id": "xmas_tree",
+     "file": "christmas/xmas_tree.webp",
+     "preview": "christmas/xmas_tree_s.webp",
+     "label": "Christmas tree"
+    },
+    {
+     "id": "object_fire",
+     "file": "objects/object_fire.webp",
+     "preview": "objects/object_fire_s.webp",
+     "label": "Fire"
+    },
+    {
+     "id": "bubble_wow",
+     "file": "bubbles/bubble_wow.webp",
+     "preview": "bubbles/bubble_wow_s.webp",
+     "label": "WOW burst"
+    },
+    {
+     "id": "emoji_heart_eyes",
+     "file": "emojis/emoji_heart_eyes.webp",
+     "preview": "emojis/emoji_heart_eyes_s.webp",
+     "label": "Heart eyes"
     }
-  ]
+   ]
+  },
+  {
+   "id": "hearts",
+   "label": "Hearts",
+   "stickers": [
+    {
+     "id": "heart_glossy_red",
+     "file": "hearts/heart_glossy_red.webp",
+     "preview": "hearts/heart_glossy_red_s.webp",
+     "label": "Glossy heart"
+    },
+    {
+     "id": "heart_pink_puffy",
+     "file": "hearts/heart_pink_puffy.webp",
+     "preview": "hearts/heart_pink_puffy_s.webp",
+     "label": "Puffy pink heart"
+    },
+    {
+     "id": "heart_soft_white",
+     "file": "hearts/heart_soft_white.webp",
+     "preview": "hearts/heart_soft_white_s.webp",
+     "label": "Soft white heart"
+    },
+    {
+     "id": "heart_soft_pink",
+     "file": "hearts/heart_soft_pink.webp",
+     "preview": "hearts/heart_soft_pink_s.webp",
+     "label": "Soft pink heart"
+    },
+    {
+     "id": "heart_glow_ring",
+     "file": "hearts/heart_glow_ring.webp",
+     "preview": "hearts/heart_glow_ring_s.webp",
+     "label": "Glowing heart ring"
+    },
+    {
+     "id": "heart_neon_red",
+     "file": "hearts/heart_neon_red.webp",
+     "preview": "hearts/heart_neon_red_s.webp",
+     "label": "Neon heart"
+    },
+    {
+     "id": "heart_neon_duo",
+     "file": "hearts/heart_neon_duo.webp",
+     "preview": "hearts/heart_neon_duo_s.webp",
+     "label": "Two neon hearts"
+    },
+    {
+     "id": "heart_sketch",
+     "file": "hearts/heart_sketch.webp",
+     "preview": "hearts/heart_sketch_s.webp",
+     "label": "Sketched heart"
+    },
+    {
+     "id": "heart_sketch_trio",
+     "file": "hearts/heart_sketch_trio.webp",
+     "preview": "hearts/heart_sketch_trio_s.webp",
+     "label": "Sketched hearts"
+    },
+    {
+     "id": "heart_line_draw",
+     "file": "hearts/heart_line_draw.webp",
+     "preview": "hearts/heart_line_draw_s.webp",
+     "label": "Drawn heart line"
+    },
+    {
+     "id": "heart_dark_glow",
+     "file": "hearts/heart_dark_glow.webp",
+     "preview": "hearts/heart_dark_glow_s.webp",
+     "label": "Dark heart with sparkles"
+    },
+    {
+     "id": "heart_burning",
+     "file": "hearts/heart_burning.webp",
+     "preview": "hearts/heart_burning_s.webp",
+     "label": "Burning heart"
+    },
+    {
+     "id": "heart_broken",
+     "file": "hearts/heart_broken.webp",
+     "preview": "hearts/heart_broken_s.webp",
+     "label": "Breaking heart"
+    },
+    {
+     "id": "heart_arrow",
+     "file": "hearts/heart_arrow.webp",
+     "preview": "hearts/heart_arrow_s.webp",
+     "label": "Heart with arrow"
+    },
+    {
+     "id": "heart_wings",
+     "file": "hearts/heart_wings.webp",
+     "preview": "hearts/heart_wings_s.webp",
+     "label": "Winged heart"
+    },
+    {
+     "id": "heart_pixel",
+     "file": "hearts/heart_pixel.webp",
+     "preview": "hearts/heart_pixel_s.webp",
+     "label": "Pixel heart"
+    },
+    {
+     "id": "heart_rising",
+     "file": "hearts/heart_rising.webp",
+     "preview": "hearts/heart_rising_s.webp",
+     "label": "Rising hearts"
+    },
+    {
+     "id": "heart_rising_pink",
+     "file": "hearts/heart_rising_pink.webp",
+     "preview": "hearts/heart_rising_pink_s.webp",
+     "label": "Floating pink hearts"
+    },
+    {
+     "id": "heart_beat_line",
+     "file": "hearts/heart_beat_line.webp",
+     "preview": "hearts/heart_beat_line_s.webp",
+     "label": "Heartbeat line"
+    },
+    {
+     "id": "heart_gold",
+     "file": "hearts/heart_gold.webp",
+     "preview": "hearts/heart_gold_s.webp",
+     "label": "Gold heart"
+    },
+    {
+     "id": "heart_glitter",
+     "file": "hearts/heart_glitter.webp",
+     "preview": "hearts/heart_glitter_s.webp",
+     "label": "Glitter heart"
+    },
+    {
+     "id": "heart_stitched",
+     "file": "hearts/heart_stitched.webp",
+     "preview": "hearts/heart_stitched_s.webp",
+     "label": "Patchwork heart"
+    }
+   ]
+  },
+  {
+   "id": "flowers",
+   "label": "Flowers",
+   "stickers": [
+    {
+     "id": "flower_white_hibiscus",
+     "file": "flowers/flower_white_hibiscus.webp",
+     "preview": "flowers/flower_white_hibiscus_s.webp",
+     "label": "White hibiscus"
+    },
+    {
+     "id": "flower_sakura",
+     "file": "flowers/flower_sakura.webp",
+     "preview": "flowers/flower_sakura_s.webp",
+     "label": "Cherry blossom"
+    },
+    {
+     "id": "flower_sakura_cut",
+     "file": "flowers/flower_sakura_cut.webp",
+     "preview": "flowers/flower_sakura_cut_s.webp",
+     "label": "Cherry blossom sticker"
+    },
+    {
+     "id": "flower_magnolia",
+     "file": "flowers/flower_magnolia.webp",
+     "preview": "flowers/flower_magnolia_s.webp",
+     "label": "Cream magnolia"
+    },
+    {
+     "id": "flower_white_daisy",
+     "file": "flowers/flower_white_daisy.webp",
+     "preview": "flowers/flower_white_daisy_s.webp",
+     "label": "White daisy"
+    },
+    {
+     "id": "flower_daisy_classic",
+     "file": "flowers/flower_daisy_classic.webp",
+     "preview": "flowers/flower_daisy_classic_s.webp",
+     "label": "Classic daisy"
+    },
+    {
+     "id": "flower_black_hibiscus",
+     "file": "flowers/flower_black_hibiscus.webp",
+     "preview": "flowers/flower_black_hibiscus_s.webp",
+     "label": "Black hibiscus"
+    },
+    {
+     "id": "flower_blue_hydrangea",
+     "file": "flowers/flower_blue_hydrangea.webp",
+     "preview": "flowers/flower_blue_hydrangea_s.webp",
+     "label": "Blue petals"
+    },
+    {
+     "id": "flower_red_dahlia",
+     "file": "flowers/flower_red_dahlia.webp",
+     "preview": "flowers/flower_red_dahlia_s.webp",
+     "label": "Red dahlia"
+    },
+    {
+     "id": "flower_red_rose",
+     "file": "flowers/flower_red_rose.webp",
+     "preview": "flowers/flower_red_rose_s.webp",
+     "label": "Red rose"
+    },
+    {
+     "id": "flower_pink_rose",
+     "file": "flowers/flower_pink_rose.webp",
+     "preview": "flowers/flower_pink_rose_s.webp",
+     "label": "Pink rose"
+    },
+    {
+     "id": "flower_sunflower",
+     "file": "flowers/flower_sunflower.webp",
+     "preview": "flowers/flower_sunflower_s.webp",
+     "label": "Sunflower"
+    },
+    {
+     "id": "flower_lotus",
+     "file": "flowers/flower_lotus.webp",
+     "preview": "flowers/flower_lotus_s.webp",
+     "label": "Lotus"
+    },
+    {
+     "id": "flower_tulips",
+     "file": "flowers/flower_tulips.webp",
+     "preview": "flowers/flower_tulips_s.webp",
+     "label": "Tulips"
+    },
+    {
+     "id": "flower_lavender",
+     "file": "flowers/flower_lavender.webp",
+     "preview": "flowers/flower_lavender_s.webp",
+     "label": "Lavender"
+    },
+    {
+     "id": "flower_poppy",
+     "file": "flowers/flower_poppy.webp",
+     "preview": "flowers/flower_poppy_s.webp",
+     "label": "Poppy"
+    },
+    {
+     "id": "flower_plumeria",
+     "file": "flowers/flower_plumeria.webp",
+     "preview": "flowers/flower_plumeria_s.webp",
+     "label": "Plumeria"
+    },
+    {
+     "id": "flower_violet",
+     "file": "flowers/flower_violet.webp",
+     "preview": "flowers/flower_violet_s.webp",
+     "label": "Purple anemone"
+    },
+    {
+     "id": "flower_petals_fall",
+     "file": "flowers/flower_petals_fall.webp",
+     "preview": "flowers/flower_petals_fall_s.webp",
+     "label": "Falling petals"
+    },
+    {
+     "id": "flower_leaves_fall",
+     "file": "flowers/flower_leaves_fall.webp",
+     "preview": "flowers/flower_leaves_fall_s.webp",
+     "label": "Falling leaves"
+    },
+    {
+     "id": "flower_blue_sway",
+     "file": "flowers/flower_blue_sway.webp",
+     "preview": "flowers/flower_blue_sway_s.webp",
+     "label": "Forget-me-nots"
+    },
+    {
+     "id": "flower_wreath",
+     "file": "flowers/flower_wreath.webp",
+     "preview": "flowers/flower_wreath_s.webp",
+     "label": "Flower wreath"
+    }
+   ]
+  },
+  {
+   "id": "ribbons",
+   "label": "Bows & butterflies",
+   "stickers": [
+    {
+     "id": "bow_pink_satin",
+     "file": "ribbons/bow_pink_satin.webp",
+     "preview": "ribbons/bow_pink_satin_s.webp",
+     "label": "Pink satin bow"
+    },
+    {
+     "id": "bow_red_satin",
+     "file": "ribbons/bow_red_satin.webp",
+     "preview": "ribbons/bow_red_satin_s.webp",
+     "label": "Red satin bow"
+    },
+    {
+     "id": "bow_black_satin",
+     "file": "ribbons/bow_black_satin.webp",
+     "preview": "ribbons/bow_black_satin_s.webp",
+     "label": "Black satin bow"
+    },
+    {
+     "id": "bow_white_satin",
+     "file": "ribbons/bow_white_satin.webp",
+     "preview": "ribbons/bow_white_satin_s.webp",
+     "label": "White satin bow"
+    },
+    {
+     "id": "bow_blue_satin",
+     "file": "ribbons/bow_blue_satin.webp",
+     "preview": "ribbons/bow_blue_satin_s.webp",
+     "label": "Blue satin bow"
+    },
+    {
+     "id": "bow_pink_cut",
+     "file": "ribbons/bow_pink_cut.webp",
+     "preview": "ribbons/bow_pink_cut_s.webp",
+     "label": "Pink bow sticker"
+    },
+    {
+     "id": "bow_glitter",
+     "file": "ribbons/bow_glitter.webp",
+     "preview": "ribbons/bow_glitter_s.webp",
+     "label": "Glitter bow"
+    },
+    {
+     "id": "bow_gold",
+     "file": "ribbons/bow_gold.webp",
+     "preview": "ribbons/bow_gold_s.webp",
+     "label": "Gold bow"
+    },
+    {
+     "id": "bow_gingham",
+     "file": "ribbons/bow_gingham.webp",
+     "preview": "ribbons/bow_gingham_s.webp",
+     "label": "Gingham bow"
+    },
+    {
+     "id": "bow_polka",
+     "file": "ribbons/bow_polka.webp",
+     "preview": "ribbons/bow_polka_s.webp",
+     "label": "Polka-dot bow"
+    },
+    {
+     "id": "bow_neon",
+     "file": "ribbons/bow_neon.webp",
+     "preview": "ribbons/bow_neon_s.webp",
+     "label": "Neon bow"
+    },
+    {
+     "id": "bow_line",
+     "file": "ribbons/bow_line.webp",
+     "preview": "ribbons/bow_line_s.webp",
+     "label": "Drawn bow"
+    },
+    {
+     "id": "butterfly_monarch",
+     "file": "ribbons/butterfly_monarch.webp",
+     "preview": "ribbons/butterfly_monarch_s.webp",
+     "label": "Monarch butterfly"
+    },
+    {
+     "id": "butterfly_blue",
+     "file": "ribbons/butterfly_blue.webp",
+     "preview": "ribbons/butterfly_blue_s.webp",
+     "label": "Blue morpho"
+    },
+    {
+     "id": "butterfly_neon_pink",
+     "file": "ribbons/butterfly_neon_pink.webp",
+     "preview": "ribbons/butterfly_neon_pink_s.webp",
+     "label": "Neon pink butterfly"
+    },
+    {
+     "id": "butterfly_neon_blue",
+     "file": "ribbons/butterfly_neon_blue.webp",
+     "preview": "ribbons/butterfly_neon_blue_s.webp",
+     "label": "Neon blue butterfly"
+    },
+    {
+     "id": "butterfly_vintage",
+     "file": "ribbons/butterfly_vintage.webp",
+     "preview": "ribbons/butterfly_vintage_s.webp",
+     "label": "Vintage butterflies"
+    },
+    {
+     "id": "butterfly_gold",
+     "file": "ribbons/butterfly_gold.webp",
+     "preview": "ribbons/butterfly_gold_s.webp",
+     "label": "Gold butterfly"
+    },
+    {
+     "id": "butterfly_purple",
+     "file": "ribbons/butterfly_purple.webp",
+     "preview": "ribbons/butterfly_purple_s.webp",
+     "label": "Purple butterfly"
+    },
+    {
+     "id": "butterfly_white",
+     "file": "ribbons/butterfly_white.webp",
+     "preview": "ribbons/butterfly_white_s.webp",
+     "label": "White butterfly"
+    },
+    {
+     "id": "butterfly_flock",
+     "file": "ribbons/butterfly_flock.webp",
+     "preview": "ribbons/butterfly_flock_s.webp",
+     "label": "Butterfly flock"
+    }
+   ]
+  },
+  {
+   "id": "sparkles",
+   "label": "Sparkles & sky",
+   "stickers": [
+    {
+     "id": "spark_flare_cross",
+     "file": "sparkles/spark_flare_cross.webp",
+     "preview": "sparkles/spark_flare_cross_s.webp",
+     "label": "Star flare"
+    },
+    {
+     "id": "spark_flare_x",
+     "file": "sparkles/spark_flare_x.webp",
+     "preview": "sparkles/spark_flare_x_s.webp",
+     "label": "Cross flare"
+    },
+    {
+     "id": "spark_flare_gold",
+     "file": "sparkles/spark_flare_gold.webp",
+     "preview": "sparkles/spark_flare_gold_s.webp",
+     "label": "Golden flare"
+    },
+    {
+     "id": "spark_streak",
+     "file": "sparkles/spark_streak.webp",
+     "preview": "sparkles/spark_streak_s.webp",
+     "label": "Lens streak"
+    },
+    {
+     "id": "spark_trio",
+     "file": "sparkles/spark_trio.webp",
+     "preview": "sparkles/spark_trio_s.webp",
+     "label": "Sparkle trio"
+    },
+    {
+     "id": "spark_gold_trio",
+     "file": "sparkles/spark_gold_trio.webp",
+     "preview": "sparkles/spark_gold_trio_s.webp",
+     "label": "Gold sparkles"
+    },
+    {
+     "id": "spark_starfield",
+     "file": "sparkles/spark_starfield.webp",
+     "preview": "sparkles/spark_starfield_s.webp",
+     "label": "Twinkling stars"
+    },
+    {
+     "id": "spark_dust",
+     "file": "sparkles/spark_dust.webp",
+     "preview": "sparkles/spark_dust_s.webp",
+     "label": "Floating dust"
+    },
+    {
+     "id": "spark_gold_dust",
+     "file": "sparkles/spark_gold_dust.webp",
+     "preview": "sparkles/spark_gold_dust_s.webp",
+     "label": "Gold dust"
+    },
+    {
+     "id": "spark_shooting_star",
+     "file": "sparkles/spark_shooting_star.webp",
+     "preview": "sparkles/spark_shooting_star_s.webp",
+     "label": "Shooting star"
+    },
+    {
+     "id": "spark_sun",
+     "file": "sparkles/spark_sun.webp",
+     "preview": "sparkles/spark_sun_s.webp",
+     "label": "Glowing sun"
+    },
+    {
+     "id": "spark_sun_happy",
+     "file": "sparkles/spark_sun_happy.webp",
+     "preview": "sparkles/spark_sun_happy_s.webp",
+     "label": "Smiling sun"
+    },
+    {
+     "id": "spark_full_moon",
+     "file": "sparkles/spark_full_moon.webp",
+     "preview": "sparkles/spark_full_moon_s.webp",
+     "label": "Full moon"
+    },
+    {
+     "id": "spark_crescent",
+     "file": "sparkles/spark_crescent.webp",
+     "preview": "sparkles/spark_crescent_s.webp",
+     "label": "Crescent moon"
+    },
+    {
+     "id": "spark_hanging_stars",
+     "file": "sparkles/spark_hanging_stars.webp",
+     "preview": "sparkles/spark_hanging_stars_s.webp",
+     "label": "Hanging stars"
+    },
+    {
+     "id": "spark_star_3d",
+     "file": "sparkles/spark_star_3d.webp",
+     "preview": "sparkles/spark_star_3d_s.webp",
+     "label": "Puffy star"
+    },
+    {
+     "id": "spark_star_neon",
+     "file": "sparkles/spark_star_neon.webp",
+     "preview": "sparkles/spark_star_neon_s.webp",
+     "label": "Neon star"
+    },
+    {
+     "id": "spark_fireworks",
+     "file": "sparkles/spark_fireworks.webp",
+     "preview": "sparkles/spark_fireworks_s.webp",
+     "label": "Fireworks"
+    },
+    {
+     "id": "spark_bokeh",
+     "file": "sparkles/spark_bokeh.webp",
+     "preview": "sparkles/spark_bokeh_s.webp",
+     "label": "Bokeh lights"
+    },
+    {
+     "id": "spark_fairy_lights",
+     "file": "sparkles/spark_fairy_lights.webp",
+     "preview": "sparkles/spark_fairy_lights_s.webp",
+     "label": "Fairy lights"
+    },
+    {
+     "id": "spark_disco",
+     "file": "sparkles/spark_disco.webp",
+     "preview": "sparkles/spark_disco_s.webp",
+     "label": "Disco ball"
+    },
+    {
+     "id": "spark_rays",
+     "file": "sparkles/spark_rays.webp",
+     "preview": "sparkles/spark_rays_s.webp",
+     "label": "Shine burst"
+    }
+   ]
+  },
+  {
+   "id": "glow",
+   "label": "Glow & smoke",
+   "stickers": [
+    {
+     "id": "glow_soft_round",
+     "file": "glow/glow_soft_round.webp",
+     "preview": "glow/glow_soft_round_s.webp",
+     "label": "Soft white spot"
+    },
+    {
+     "id": "glow_soft_oval",
+     "file": "glow/glow_soft_oval.webp",
+     "preview": "glow/glow_soft_oval_s.webp",
+     "label": "Soft oval"
+    },
+    {
+     "id": "glow_grain",
+     "file": "glow/glow_grain.webp",
+     "preview": "glow/glow_grain_s.webp",
+     "label": "Grainy glow"
+    },
+    {
+     "id": "glow_soft_cloud",
+     "file": "glow/glow_soft_cloud.webp",
+     "preview": "glow/glow_soft_cloud_s.webp",
+     "label": "Soft cloud"
+    },
+    {
+     "id": "glow_cloud_puffy",
+     "file": "glow/glow_cloud_puffy.webp",
+     "preview": "glow/glow_cloud_puffy_s.webp",
+     "label": "Puffy cloud"
+    },
+    {
+     "id": "glow_smoke_white",
+     "file": "glow/glow_smoke_white.webp",
+     "preview": "glow/glow_smoke_white_s.webp",
+     "label": "White smoke"
+    },
+    {
+     "id": "glow_smoke_rising",
+     "file": "glow/glow_smoke_rising.webp",
+     "preview": "glow/glow_smoke_rising_s.webp",
+     "label": "Rising smoke"
+    },
+    {
+     "id": "glow_mist",
+     "file": "glow/glow_mist.webp",
+     "preview": "glow/glow_mist_s.webp",
+     "label": "Drifting mist"
+    },
+    {
+     "id": "glow_smoke_black",
+     "file": "glow/glow_smoke_black.webp",
+     "preview": "glow/glow_smoke_black_s.webp",
+     "label": "Dark smoke"
+    },
+    {
+     "id": "glow_smoke_pink",
+     "file": "glow/glow_smoke_pink.webp",
+     "preview": "glow/glow_smoke_pink_s.webp",
+     "label": "Pink smoke"
+    },
+    {
+     "id": "glow_smoke_blue",
+     "file": "glow/glow_smoke_blue.webp",
+     "preview": "glow/glow_smoke_blue_s.webp",
+     "label": "Blue smoke"
+    },
+    {
+     "id": "glow_smoke_purple",
+     "file": "glow/glow_smoke_purple.webp",
+     "preview": "glow/glow_smoke_purple_s.webp",
+     "label": "Purple haze"
+    },
+    {
+     "id": "glow_fire_smoke",
+     "file": "glow/glow_fire_smoke.webp",
+     "preview": "glow/glow_fire_smoke_s.webp",
+     "label": "Fire glow"
+    },
+    {
+     "id": "glow_orb_blue",
+     "file": "glow/glow_orb_blue.webp",
+     "preview": "glow/glow_orb_blue_s.webp",
+     "label": "Blue orb"
+    },
+    {
+     "id": "glow_orb_gold",
+     "file": "glow/glow_orb_gold.webp",
+     "preview": "glow/glow_orb_gold_s.webp",
+     "label": "Golden orb"
+    },
+    {
+     "id": "glow_orb_pink",
+     "file": "glow/glow_orb_pink.webp",
+     "preview": "glow/glow_orb_pink_s.webp",
+     "label": "Pink orb"
+    },
+    {
+     "id": "glow_ring",
+     "file": "glow/glow_ring.webp",
+     "preview": "glow/glow_ring_s.webp",
+     "label": "Light ring"
+    },
+    {
+     "id": "glow_beam",
+     "file": "glow/glow_beam.webp",
+     "preview": "glow/glow_beam_s.webp",
+     "label": "Spotlight beam"
+    },
+    {
+     "id": "glow_shadow_oval",
+     "file": "glow/glow_shadow_oval.webp",
+     "preview": "glow/glow_shadow_oval_s.webp",
+     "label": "Soft shadow"
+    },
+    {
+     "id": "glow_star_soft",
+     "file": "glow/glow_star_soft.webp",
+     "preview": "glow/glow_star_soft_s.webp",
+     "label": "Soft star"
+    },
+    {
+     "id": "glow_aurora",
+     "file": "glow/glow_aurora.webp",
+     "preview": "glow/glow_aurora_s.webp",
+     "label": "Aurora"
+    },
+    {
+     "id": "glow_rainbow",
+     "file": "glow/glow_rainbow.webp",
+     "preview": "glow/glow_rainbow_s.webp",
+     "label": "Rainbow glow"
+    }
+   ]
+  },
+  {
+   "id": "brush",
+   "label": "Brush & paint",
+   "stickers": [
+    {
+     "id": "brush_bar",
+     "file": "brush/brush_bar.webp",
+     "preview": "brush/brush_bar_s.webp",
+     "label": "White brush bar"
+    },
+    {
+     "id": "brush_bar_wide",
+     "file": "brush/brush_bar_wide.webp",
+     "preview": "brush/brush_bar_wide_s.webp",
+     "label": "Wide brush block"
+    },
+    {
+     "id": "brush_slant",
+     "file": "brush/brush_slant.webp",
+     "preview": "brush/brush_slant_s.webp",
+     "label": "Slanted brush"
+    },
+    {
+     "id": "brush_thin",
+     "file": "brush/brush_thin.webp",
+     "preview": "brush/brush_thin_s.webp",
+     "label": "Thin brush line"
+    },
+    {
+     "id": "brush_scribble",
+     "file": "brush/brush_scribble.webp",
+     "preview": "brush/brush_scribble_s.webp",
+     "label": "Brush scribble"
+    },
+    {
+     "id": "brush_scribble_block",
+     "file": "brush/brush_scribble_block.webp",
+     "preview": "brush/brush_scribble_block_s.webp",
+     "label": "Scribble block"
+    },
+    {
+     "id": "brush_zigzag",
+     "file": "brush/brush_zigzag.webp",
+     "preview": "brush/brush_zigzag_s.webp",
+     "label": "Zigzag stroke"
+    },
+    {
+     "id": "brush_cross",
+     "file": "brush/brush_cross.webp",
+     "preview": "brush/brush_cross_s.webp",
+     "label": "Brush cross"
+    },
+    {
+     "id": "brush_tick",
+     "file": "brush/brush_tick.webp",
+     "preview": "brush/brush_tick_s.webp",
+     "label": "Brush tick"
+    },
+    {
+     "id": "brush_circle",
+     "file": "brush/brush_circle.webp",
+     "preview": "brush/brush_circle_s.webp",
+     "label": "Ink circle"
+    },
+    {
+     "id": "brush_circle_black",
+     "file": "brush/brush_circle_black.webp",
+     "preview": "brush/brush_circle_black_s.webp",
+     "label": "Black ink circle"
+    },
+    {
+     "id": "brush_black_bar",
+     "file": "brush/brush_black_bar.webp",
+     "preview": "brush/brush_black_bar_s.webp",
+     "label": "Black brush bar"
+    },
+    {
+     "id": "brush_red_line",
+     "file": "brush/brush_red_line.webp",
+     "preview": "brush/brush_red_line_s.webp",
+     "label": "Red underline"
+    },
+    {
+     "id": "brush_marker",
+     "file": "brush/brush_marker.webp",
+     "preview": "brush/brush_marker_s.webp",
+     "label": "Yellow highlighter"
+    },
+    {
+     "id": "brush_marker_pink",
+     "file": "brush/brush_marker_pink.webp",
+     "preview": "brush/brush_marker_pink_s.webp",
+     "label": "Pink highlighter"
+    },
+    {
+     "id": "brush_splash_red",
+     "file": "brush/brush_splash_red.webp",
+     "preview": "brush/brush_splash_red_s.webp",
+     "label": "Red paint splash"
+    },
+    {
+     "id": "brush_splash_blue",
+     "file": "brush/brush_splash_blue.webp",
+     "preview": "brush/brush_splash_blue_s.webp",
+     "label": "Blue paint splash"
+    },
+    {
+     "id": "brush_splash_gold",
+     "file": "brush/brush_splash_gold.webp",
+     "preview": "brush/brush_splash_gold_s.webp",
+     "label": "Yellow paint splash"
+    },
+    {
+     "id": "brush_smear_nude",
+     "file": "brush/brush_smear_nude.webp",
+     "preview": "brush/brush_smear_nude_s.webp",
+     "label": "Nude cream smear"
+    },
+    {
+     "id": "brush_smear_rose",
+     "file": "brush/brush_smear_rose.webp",
+     "preview": "brush/brush_smear_rose_s.webp",
+     "label": "Rose cream smear"
+    },
+    {
+     "id": "brush_spray",
+     "file": "brush/brush_spray.webp",
+     "preview": "brush/brush_spray_s.webp",
+     "label": "Spray paint"
+    },
+    {
+     "id": "brush_chalk",
+     "file": "brush/brush_chalk.webp",
+     "preview": "brush/brush_chalk_s.webp",
+     "label": "Chalk scribble"
+    }
+   ]
+  },
+  {
+   "id": "music",
+   "label": "Music & audio",
+   "stickers": [
+    {
+     "id": "music_wave_white",
+     "file": "music/music_wave_white.webp",
+     "preview": "music/music_wave_white_s.webp",
+     "label": "White waveform"
+    },
+    {
+     "id": "music_wave_dense",
+     "file": "music/music_wave_dense.webp",
+     "preview": "music/music_wave_dense_s.webp",
+     "label": "Dense waveform"
+    },
+    {
+     "id": "music_wave_rainbow",
+     "file": "music/music_wave_rainbow.webp",
+     "preview": "music/music_wave_rainbow_s.webp",
+     "label": "Colour waveform"
+    },
+    {
+     "id": "music_equalizer",
+     "file": "music/music_equalizer.webp",
+     "preview": "music/music_equalizer_s.webp",
+     "label": "Equalizer"
+    },
+    {
+     "id": "music_wave_neon",
+     "file": "music/music_wave_neon.webp",
+     "preview": "music/music_wave_neon_s.webp",
+     "label": "Neon sound line"
+    },
+    {
+     "id": "music_circle_wave",
+     "file": "music/music_circle_wave.webp",
+     "preview": "music/music_circle_wave_s.webp",
+     "label": "Circular visualizer"
+    },
+    {
+     "id": "music_player_wave",
+     "file": "music/music_player_wave.webp",
+     "preview": "music/music_player_wave_s.webp",
+     "label": "Wave player"
+    },
+    {
+     "id": "music_player_simple",
+     "file": "music/music_player_simple.webp",
+     "preview": "music/music_player_simple_s.webp",
+     "label": "Simple player"
+    },
+    {
+     "id": "music_player_heart",
+     "file": "music/music_player_heart.webp",
+     "preview": "music/music_player_heart_s.webp",
+     "label": "Love song player"
+    },
+    {
+     "id": "music_player_card",
+     "file": "music/music_player_card.webp",
+     "preview": "music/music_player_card_s.webp",
+     "label": "Album card player"
+    },
+    {
+     "id": "music_player_glass",
+     "file": "music/music_player_glass.webp",
+     "preview": "music/music_player_glass_s.webp",
+     "label": "Glass player"
+    },
+    {
+     "id": "music_player_vinyl",
+     "file": "music/music_player_vinyl.webp",
+     "preview": "music/music_player_vinyl_s.webp",
+     "label": "Vinyl player"
+    },
+    {
+     "id": "music_vinyl_black",
+     "file": "music/music_vinyl_black.webp",
+     "preview": "music/music_vinyl_black_s.webp",
+     "label": "Spinning vinyl"
+    },
+    {
+     "id": "music_vinyl_pink",
+     "file": "music/music_vinyl_pink.webp",
+     "preview": "music/music_vinyl_pink_s.webp",
+     "label": "Pink label vinyl"
+    },
+    {
+     "id": "music_turntable",
+     "file": "music/music_turntable.webp",
+     "preview": "music/music_turntable_s.webp",
+     "label": "Turntable"
+    },
+    {
+     "id": "music_cassette",
+     "file": "music/music_cassette.webp",
+     "preview": "music/music_cassette_s.webp",
+     "label": "Cassette"
+    },
+    {
+     "id": "music_headphones",
+     "file": "music/music_headphones.webp",
+     "preview": "music/music_headphones_s.webp",
+     "label": "Headphones"
+    },
+    {
+     "id": "music_notes_float",
+     "file": "music/music_notes_float.webp",
+     "preview": "music/music_notes_float_s.webp",
+     "label": "Floating notes"
+    },
+    {
+     "id": "music_note_gold",
+     "file": "music/music_note_gold.webp",
+     "preview": "music/music_note_gold_s.webp",
+     "label": "Gold note"
+    },
+    {
+     "id": "music_speaker",
+     "file": "music/music_speaker.webp",
+     "preview": "music/music_speaker_s.webp",
+     "label": "Thumping speaker"
+    },
+    {
+     "id": "music_microphone",
+     "file": "music/music_microphone.webp",
+     "preview": "music/music_microphone_s.webp",
+     "label": "Studio microphone"
+    },
+    {
+     "id": "music_volume",
+     "file": "music/music_volume.webp",
+     "preview": "music/music_volume_s.webp",
+     "label": "Volume slider"
+    }
+   ]
+  },
+  {
+   "id": "buttons",
+   "label": "3D buttons",
+   "stickers": [
+    {
+     "id": "button_plus",
+     "file": "buttons/button_plus.webp",
+     "preview": "buttons/button_plus_s.webp",
+     "label": "Plus"
+    },
+    {
+     "id": "button_star",
+     "file": "buttons/button_star.webp",
+     "preview": "buttons/button_star_s.webp",
+     "label": "Star"
+    },
+    {
+     "id": "button_home",
+     "file": "buttons/button_home.webp",
+     "preview": "buttons/button_home_s.webp",
+     "label": "Home"
+    },
+    {
+     "id": "button_music",
+     "file": "buttons/button_music.webp",
+     "preview": "buttons/button_music_s.webp",
+     "label": "Music"
+    },
+    {
+     "id": "button_menu",
+     "file": "buttons/button_menu.webp",
+     "preview": "buttons/button_menu_s.webp",
+     "label": "Menu"
+    },
+    {
+     "id": "button_lock",
+     "file": "buttons/button_lock.webp",
+     "preview": "buttons/button_lock_s.webp",
+     "label": "Lock"
+    },
+    {
+     "id": "button_heart",
+     "file": "buttons/button_heart.webp",
+     "preview": "buttons/button_heart_s.webp",
+     "label": "Heart"
+    },
+    {
+     "id": "button_play",
+     "file": "buttons/button_play.webp",
+     "preview": "buttons/button_play_s.webp",
+     "label": "Play"
+    },
+    {
+     "id": "button_pause",
+     "file": "buttons/button_pause.webp",
+     "preview": "buttons/button_pause_s.webp",
+     "label": "Pause"
+    },
+    {
+     "id": "button_camera",
+     "file": "buttons/button_camera.webp",
+     "preview": "buttons/button_camera_s.webp",
+     "label": "Camera"
+    },
+    {
+     "id": "button_mic",
+     "file": "buttons/button_mic.webp",
+     "preview": "buttons/button_mic_s.webp",
+     "label": "Microphone"
+    },
+    {
+     "id": "button_search",
+     "file": "buttons/button_search.webp",
+     "preview": "buttons/button_search_s.webp",
+     "label": "Search"
+    },
+    {
+     "id": "button_gear",
+     "file": "buttons/button_gear.webp",
+     "preview": "buttons/button_gear_s.webp",
+     "label": "Settings"
+    },
+    {
+     "id": "button_bell",
+     "file": "buttons/button_bell.webp",
+     "preview": "buttons/button_bell_s.webp",
+     "label": "Bell"
+    },
+    {
+     "id": "button_check",
+     "file": "buttons/button_check.webp",
+     "preview": "buttons/button_check_s.webp",
+     "label": "Tick"
+    },
+    {
+     "id": "button_cross",
+     "file": "buttons/button_cross.webp",
+     "preview": "buttons/button_cross_s.webp",
+     "label": "Cross"
+    },
+    {
+     "id": "button_user",
+     "file": "buttons/button_user.webp",
+     "preview": "buttons/button_user_s.webp",
+     "label": "Profile"
+    },
+    {
+     "id": "button_mail",
+     "file": "buttons/button_mail.webp",
+     "preview": "buttons/button_mail_s.webp",
+     "label": "Mail"
+    },
+    {
+     "id": "button_phone",
+     "file": "buttons/button_phone.webp",
+     "preview": "buttons/button_phone_s.webp",
+     "label": "Phone"
+    },
+    {
+     "id": "button_download",
+     "file": "buttons/button_download.webp",
+     "preview": "buttons/button_download_s.webp",
+     "label": "Download"
+    },
+    {
+     "id": "button_upload",
+     "file": "buttons/button_upload.webp",
+     "preview": "buttons/button_upload_s.webp",
+     "label": "Upload"
+    },
+    {
+     "id": "button_share",
+     "file": "buttons/button_share.webp",
+     "preview": "buttons/button_share_s.webp",
+     "label": "Share"
+    },
+    {
+     "id": "button_pin",
+     "file": "buttons/button_pin.webp",
+     "preview": "buttons/button_pin_s.webp",
+     "label": "Location"
+    },
+    {
+     "id": "button_cart",
+     "file": "buttons/button_cart.webp",
+     "preview": "buttons/button_cart_s.webp",
+     "label": "Cart"
+    },
+    {
+     "id": "button_clock",
+     "file": "buttons/button_clock.webp",
+     "preview": "buttons/button_clock_s.webp",
+     "label": "Clock"
+    },
+    {
+     "id": "button_wifi",
+     "file": "buttons/button_wifi.webp",
+     "preview": "buttons/button_wifi_s.webp",
+     "label": "Wi-Fi"
+    },
+    {
+     "id": "button_send",
+     "file": "buttons/button_send.webp",
+     "preview": "buttons/button_send_s.webp",
+     "label": "Send"
+    }
+   ]
+  },
+  {
+   "id": "social",
+   "label": "Social",
+   "stickers": [
+    {
+     "id": "social_like_bubble",
+     "file": "social/social_like_bubble.webp",
+     "preview": "social/social_like_bubble_s.webp",
+     "label": "Like notification"
+    },
+    {
+     "id": "social_like_count",
+     "file": "social/social_like_count.webp",
+     "preview": "social/social_like_count_s.webp",
+     "label": "Like counter"
+    },
+    {
+     "id": "social_comment_dots",
+     "file": "social/social_comment_dots.webp",
+     "preview": "social/social_comment_dots_s.webp",
+     "label": "Typing bubble"
+    },
+    {
+     "id": "social_comment_pop",
+     "file": "social/social_comment_pop.webp",
+     "preview": "social/social_comment_pop_s.webp",
+     "label": "Comment label"
+    },
+    {
+     "id": "social_question_chat",
+     "file": "social/social_question_chat.webp",
+     "preview": "social/social_question_chat_s.webp",
+     "label": "Question and answer"
+    },
+    {
+     "id": "social_subscribe",
+     "file": "social/social_subscribe.webp",
+     "preview": "social/social_subscribe_s.webp",
+     "label": "Subscribe click"
+    },
+    {
+     "id": "social_like_sub_bell",
+     "file": "social/social_like_sub_bell.webp",
+     "preview": "social/social_like_sub_bell_s.webp",
+     "label": "Like, subscribe, bell"
+    },
+    {
+     "id": "social_live",
+     "file": "social/social_live.webp",
+     "preview": "social/social_live_s.webp",
+     "label": "Live badge"
+    },
+    {
+     "id": "social_rec",
+     "file": "social/social_rec.webp",
+     "preview": "social/social_rec_s.webp",
+     "label": "Recording"
+    },
+    {
+     "id": "social_follow_avatar",
+     "file": "social/social_follow_avatar.webp",
+     "preview": "social/social_follow_avatar_s.webp",
+     "label": "Follow profile"
+    },
+    {
+     "id": "social_follow_button",
+     "file": "social/social_follow_button.webp",
+     "preview": "social/social_follow_button_s.webp",
+     "label": "Follow button"
+    },
+    {
+     "id": "social_love_mail",
+     "file": "social/social_love_mail.webp",
+     "preview": "social/social_love_mail_s.webp",
+     "label": "Sending love"
+    },
+    {
+     "id": "social_share",
+     "file": "social/social_share.webp",
+     "preview": "social/social_share_s.webp",
+     "label": "Share button"
+    },
+    {
+     "id": "social_like_share",
+     "file": "social/social_like_share.webp",
+     "preview": "social/social_like_share_s.webp",
+     "label": "Like and share"
+    },
+    {
+     "id": "social_link_bio",
+     "file": "social/social_link_bio.webp",
+     "preview": "social/social_link_bio_s.webp",
+     "label": "Link in bio"
+    },
+    {
+     "id": "social_swipe_up",
+     "file": "social/social_swipe_up.webp",
+     "preview": "social/social_swipe_up_s.webp",
+     "label": "Swipe up"
+    },
+    {
+     "id": "social_tap",
+     "file": "social/social_tap.webp",
+     "preview": "social/social_tap_s.webp",
+     "label": "Tap here"
+    },
+    {
+     "id": "social_notification",
+     "file": "social/social_notification.webp",
+     "preview": "social/social_notification_s.webp",
+     "label": "Bell alert"
+    },
+    {
+     "id": "social_views",
+     "file": "social/social_views.webp",
+     "preview": "social/social_views_s.webp",
+     "label": "View counter"
+    },
+    {
+     "id": "social_verified",
+     "file": "social/social_verified.webp",
+     "preview": "social/social_verified_s.webp",
+     "label": "Verified tick"
+    },
+    {
+     "id": "social_new_post",
+     "file": "social/social_new_post.webp",
+     "preview": "social/social_new_post_s.webp",
+     "label": "New post"
+    },
+    {
+     "id": "social_story_ring",
+     "file": "social/social_story_ring.webp",
+     "preview": "social/social_story_ring_s.webp",
+     "label": "Story ring"
+    },
+    {
+     "id": "social_poll",
+     "file": "social/social_poll.webp",
+     "preview": "social/social_poll_s.webp",
+     "label": "Poll"
+    }
+   ]
+  },
+  {
+   "id": "arrows",
+   "label": "Arrows & marks",
+   "stickers": [
+    {
+     "id": "arrow_red_hand",
+     "file": "arrows/arrow_red_hand.webp",
+     "preview": "arrows/arrow_red_hand_s.webp",
+     "label": "Red hand arrow"
+    },
+    {
+     "id": "arrow_red_down",
+     "file": "arrows/arrow_red_down.webp",
+     "preview": "arrows/arrow_red_down_s.webp",
+     "label": "Red down arrow"
+    },
+    {
+     "id": "arrow_white_curve",
+     "file": "arrows/arrow_white_curve.webp",
+     "preview": "arrows/arrow_white_curve_s.webp",
+     "label": "White curved arrow"
+    },
+    {
+     "id": "arrow_white_loop",
+     "file": "arrows/arrow_white_loop.webp",
+     "preview": "arrows/arrow_white_loop_s.webp",
+     "label": "Looping arrow"
+    },
+    {
+     "id": "arrow_black_curve",
+     "file": "arrows/arrow_black_curve.webp",
+     "preview": "arrows/arrow_black_curve_s.webp",
+     "label": "Black curved arrow"
+    },
+    {
+     "id": "arrow_yellow_squiggle",
+     "file": "arrows/arrow_yellow_squiggle.webp",
+     "preview": "arrows/arrow_yellow_squiggle_s.webp",
+     "label": "Squiggle arrow"
+    },
+    {
+     "id": "arrow_double_hand",
+     "file": "arrows/arrow_double_hand.webp",
+     "preview": "arrows/arrow_double_hand_s.webp",
+     "label": "Two arrows"
+    },
+    {
+     "id": "arrow_3d_red",
+     "file": "arrows/arrow_3d_red.webp",
+     "preview": "arrows/arrow_3d_red_s.webp",
+     "label": "3D red arrow"
+    },
+    {
+     "id": "arrow_3d_yellow_down",
+     "file": "arrows/arrow_3d_yellow_down.webp",
+     "preview": "arrows/arrow_3d_yellow_down_s.webp",
+     "label": "3D down arrow"
+    },
+    {
+     "id": "arrow_3d_green_up",
+     "file": "arrows/arrow_3d_green_up.webp",
+     "preview": "arrows/arrow_3d_green_up_s.webp",
+     "label": "3D up arrow"
+    },
+    {
+     "id": "arrow_neon",
+     "file": "arrows/arrow_neon.webp",
+     "preview": "arrows/arrow_neon_s.webp",
+     "label": "Neon arrows"
+    },
+    {
+     "id": "arrow_neon_sign",
+     "file": "arrows/arrow_neon_sign.webp",
+     "preview": "arrows/arrow_neon_sign_s.webp",
+     "label": "Neon arrow sign"
+    },
+    {
+     "id": "mark_circle_red",
+     "file": "arrows/mark_circle_red.webp",
+     "preview": "arrows/mark_circle_red_s.webp",
+     "label": "Red circle"
+    },
+    {
+     "id": "mark_circle_white",
+     "file": "arrows/mark_circle_white.webp",
+     "preview": "arrows/mark_circle_white_s.webp",
+     "label": "Sketched circle"
+    },
+    {
+     "id": "mark_underline",
+     "file": "arrows/mark_underline.webp",
+     "preview": "arrows/mark_underline_s.webp",
+     "label": "Double underline"
+    },
+    {
+     "id": "mark_cross",
+     "file": "arrows/mark_cross.webp",
+     "preview": "arrows/mark_cross_s.webp",
+     "label": "Red cross"
+    },
+    {
+     "id": "mark_tick",
+     "file": "arrows/mark_tick.webp",
+     "preview": "arrows/mark_tick_s.webp",
+     "label": "Green tick"
+    },
+    {
+     "id": "mark_exclaim",
+     "file": "arrows/mark_exclaim.webp",
+     "preview": "arrows/mark_exclaim_s.webp",
+     "label": "Red exclamations"
+    },
+    {
+     "id": "mark_question",
+     "file": "arrows/mark_question.webp",
+     "preview": "arrows/mark_question_s.webp",
+     "label": "Question mark"
+    },
+    {
+     "id": "mark_burst",
+     "file": "arrows/mark_burst.webp",
+     "preview": "arrows/mark_burst_s.webp",
+     "label": "Attention lines"
+    },
+    {
+     "id": "mark_focus",
+     "file": "arrows/mark_focus.webp",
+     "preview": "arrows/mark_focus_s.webp",
+     "label": "Focus brackets"
+    },
+    {
+     "id": "mark_box_red",
+     "file": "arrows/mark_box_red.webp",
+     "preview": "arrows/mark_box_red_s.webp",
+     "label": "Red box"
+    },
+    {
+     "id": "mark_target",
+     "file": "arrows/mark_target.webp",
+     "preview": "arrows/mark_target_s.webp",
+     "label": "Target lock"
+    }
+   ]
+  },
+  {
+   "id": "frames",
+   "label": "Frames & borders",
+   "stickers": [
+    {
+     "id": "frame_heart_string",
+     "file": "frames/frame_heart_string.webp",
+     "preview": "frames/frame_heart_string_s.webp",
+     "label": "Heart string frame"
+    },
+    {
+     "id": "frame_floral_corner",
+     "file": "frames/frame_floral_corner.webp",
+     "preview": "frames/frame_floral_corner_s.webp",
+     "label": "White floral corner"
+    },
+    {
+     "id": "frame_floral_pink",
+     "file": "frames/frame_floral_pink.webp",
+     "preview": "frames/frame_floral_pink_s.webp",
+     "label": "Pink floral corner"
+    },
+    {
+     "id": "frame_gold_double",
+     "file": "frames/frame_gold_double.webp",
+     "preview": "frames/frame_gold_double_s.webp",
+     "label": "Gold double frame"
+    },
+    {
+     "id": "frame_neon",
+     "file": "frames/frame_neon.webp",
+     "preview": "frames/frame_neon_s.webp",
+     "label": "Neon frame"
+    },
+    {
+     "id": "frame_neon_circle",
+     "file": "frames/frame_neon_circle.webp",
+     "preview": "frames/frame_neon_circle_s.webp",
+     "label": "Neon circle frame"
+    },
+    {
+     "id": "frame_marching",
+     "file": "frames/frame_marching.webp",
+     "preview": "frames/frame_marching_s.webp",
+     "label": "Moving dashes"
+    },
+    {
+     "id": "frame_marquee",
+     "file": "frames/frame_marquee.webp",
+     "preview": "frames/frame_marquee_s.webp",
+     "label": "Marquee lights"
+    },
+    {
+     "id": "frame_polaroid",
+     "file": "frames/frame_polaroid.webp",
+     "preview": "frames/frame_polaroid_s.webp",
+     "label": "Polaroid"
+    },
+    {
+     "id": "frame_film",
+     "file": "frames/frame_film.webp",
+     "preview": "frames/frame_film_s.webp",
+     "label": "Film strip"
+    },
+    {
+     "id": "frame_viewfinder",
+     "file": "frames/frame_viewfinder.webp",
+     "preview": "frames/frame_viewfinder_s.webp",
+     "label": "Camera viewfinder"
+    },
+    {
+     "id": "frame_phone",
+     "file": "frames/frame_phone.webp",
+     "preview": "frames/frame_phone_s.webp",
+     "label": "Phone frame"
+    },
+    {
+     "id": "frame_browser",
+     "file": "frames/frame_browser.webp",
+     "preview": "frames/frame_browser_s.webp",
+     "label": "Browser window"
+    },
+    {
+     "id": "frame_stars",
+     "file": "frames/frame_stars.webp",
+     "preview": "frames/frame_stars_s.webp",
+     "label": "Star border"
+    },
+    {
+     "id": "frame_lights",
+     "file": "frames/frame_lights.webp",
+     "preview": "frames/frame_lights_s.webp",
+     "label": "String light frame"
+    },
+    {
+     "id": "frame_bow_corner",
+     "file": "frames/frame_bow_corner.webp",
+     "preview": "frames/frame_bow_corner_s.webp",
+     "label": "Ribbon corner"
+    },
+    {
+     "id": "frame_stamp",
+     "file": "frames/frame_stamp.webp",
+     "preview": "frames/frame_stamp_s.webp",
+     "label": "Postage stamp"
+    },
+    {
+     "id": "frame_tv",
+     "file": "frames/frame_tv.webp",
+     "preview": "frames/frame_tv_s.webp",
+     "label": "Retro TV"
+    },
+    {
+     "id": "frame_divider_heart",
+     "file": "frames/frame_divider_heart.webp",
+     "preview": "frames/frame_divider_heart_s.webp",
+     "label": "Heart divider"
+    },
+    {
+     "id": "frame_divider_star",
+     "file": "frames/frame_divider_star.webp",
+     "preview": "frames/frame_divider_star_s.webp",
+     "label": "Star divider"
+    },
+    {
+     "id": "frame_divider_line",
+     "file": "frames/frame_divider_line.webp",
+     "preview": "frames/frame_divider_line_s.webp",
+     "label": "Drawn divider"
+    },
+    {
+     "id": "frame_torn_paper",
+     "file": "frames/frame_torn_paper.webp",
+     "preview": "frames/frame_torn_paper_s.webp",
+     "label": "Torn paper frame"
+    }
+   ]
+  },
+  {
+   "id": "covers",
+   "label": "Cover-ups",
+   "stickers": [
+    {
+     "id": "cover_mosaic_square",
+     "file": "covers/cover_mosaic_square.webp",
+     "preview": "covers/cover_mosaic_square_s.webp",
+     "label": "Grey mosaic"
+    },
+    {
+     "id": "cover_mosaic_bar",
+     "file": "covers/cover_mosaic_bar.webp",
+     "preview": "covers/cover_mosaic_bar_s.webp",
+     "label": "Mosaic bar"
+    },
+    {
+     "id": "cover_mosaic_fine",
+     "file": "covers/cover_mosaic_fine.webp",
+     "preview": "covers/cover_mosaic_fine_s.webp",
+     "label": "Fine mosaic strip"
+    },
+    {
+     "id": "cover_mosaic_skin",
+     "file": "covers/cover_mosaic_skin.webp",
+     "preview": "covers/cover_mosaic_skin_s.webp",
+     "label": "Face mosaic"
+    },
+    {
+     "id": "cover_mosaic_neon",
+     "file": "covers/cover_mosaic_neon.webp",
+     "preview": "covers/cover_mosaic_neon_s.webp",
+     "label": "Colour mosaic"
+    },
+    {
+     "id": "cover_blur_round",
+     "file": "covers/cover_blur_round.webp",
+     "preview": "covers/cover_blur_round_s.webp",
+     "label": "Frosted circle"
+    },
+    {
+     "id": "cover_black_box",
+     "file": "covers/cover_black_box.webp",
+     "preview": "covers/cover_black_box_s.webp",
+     "label": "Black box"
+    },
+    {
+     "id": "cover_censored",
+     "file": "covers/cover_censored.webp",
+     "preview": "covers/cover_censored_s.webp",
+     "label": "Censored bar"
+    },
+    {
+     "id": "cover_caution",
+     "file": "covers/cover_caution.webp",
+     "preview": "covers/cover_caution_s.webp",
+     "label": "Caution tape"
+    },
+    {
+     "id": "cover_glasses_pixel",
+     "file": "covers/cover_glasses_pixel.webp",
+     "preview": "covers/cover_glasses_pixel_s.webp",
+     "label": "Pixel shades"
+    },
+    {
+     "id": "cover_shades_black",
+     "file": "covers/cover_shades_black.webp",
+     "preview": "covers/cover_shades_black_s.webp",
+     "label": "Black sunglasses"
+    },
+    {
+     "id": "cover_shades_heart",
+     "file": "covers/cover_shades_heart.webp",
+     "preview": "covers/cover_shades_heart_s.webp",
+     "label": "Heart glasses"
+    },
+    {
+     "id": "cover_shades_star",
+     "file": "covers/cover_shades_star.webp",
+     "preview": "covers/cover_shades_star_s.webp",
+     "label": "Star glasses"
+    },
+    {
+     "id": "cover_dog",
+     "file": "covers/cover_dog.webp",
+     "preview": "covers/cover_dog_s.webp",
+     "label": "Puppy face"
+    },
+    {
+     "id": "cover_cat",
+     "file": "covers/cover_cat.webp",
+     "preview": "covers/cover_cat_s.webp",
+     "label": "Cat face"
+    },
+    {
+     "id": "cover_bunny",
+     "file": "covers/cover_bunny.webp",
+     "preview": "covers/cover_bunny_s.webp",
+     "label": "Bunny face"
+    },
+    {
+     "id": "cover_crown",
+     "file": "covers/cover_crown.webp",
+     "preview": "covers/cover_crown_s.webp",
+     "label": "Royal crown"
+    },
+    {
+     "id": "cover_moustache",
+     "file": "covers/cover_moustache.webp",
+     "preview": "covers/cover_moustache_s.webp",
+     "label": "Moustache"
+    },
+    {
+     "id": "cover_clown",
+     "file": "covers/cover_clown.webp",
+     "preview": "covers/cover_clown_s.webp",
+     "label": "Clown nose"
+    },
+    {
+     "id": "cover_mask",
+     "file": "covers/cover_mask.webp",
+     "preview": "covers/cover_mask_s.webp",
+     "label": "Party mask"
+    },
+    {
+     "id": "cover_paper_bag",
+     "file": "covers/cover_paper_bag.webp",
+     "preview": "covers/cover_paper_bag_s.webp",
+     "label": "Paper bag head"
+    },
+    {
+     "id": "cover_scribble",
+     "file": "covers/cover_scribble.webp",
+     "preview": "covers/cover_scribble_s.webp",
+     "label": "Scribble cover"
+    }
+   ]
+  },
+  {
+   "id": "emojis",
+   "label": "Emojis",
+   "stickers": [
+    {
+     "id": "emoji_laugh",
+     "file": "emojis/emoji_laugh.webp",
+     "preview": "emojis/emoji_laugh_s.webp",
+     "label": "Laughing"
+    },
+    {
+     "id": "emoji_heart_eyes",
+     "file": "emojis/emoji_heart_eyes.webp",
+     "preview": "emojis/emoji_heart_eyes_s.webp",
+     "label": "Heart eyes"
+    },
+    {
+     "id": "emoji_star_eyes",
+     "file": "emojis/emoji_star_eyes.webp",
+     "preview": "emojis/emoji_star_eyes_s.webp",
+     "label": "Star struck"
+    },
+    {
+     "id": "emoji_pleading",
+     "file": "emojis/emoji_pleading.webp",
+     "preview": "emojis/emoji_pleading_s.webp",
+     "label": "Pleading eyes"
+    },
+    {
+     "id": "emoji_shush",
+     "file": "emojis/emoji_shush.webp",
+     "preview": "emojis/emoji_shush_s.webp",
+     "label": "Shy secret"
+    },
+    {
+     "id": "emoji_wink",
+     "file": "emojis/emoji_wink.webp",
+     "preview": "emojis/emoji_wink_s.webp",
+     "label": "Wink"
+    },
+    {
+     "id": "emoji_kiss",
+     "file": "emojis/emoji_kiss.webp",
+     "preview": "emojis/emoji_kiss_s.webp",
+     "label": "Blowing a kiss"
+    },
+    {
+     "id": "emoji_hug_heart",
+     "file": "emojis/emoji_hug_heart.webp",
+     "preview": "emojis/emoji_hug_heart_s.webp",
+     "label": "Hugging a heart"
+    },
+    {
+     "id": "emoji_crying",
+     "file": "emojis/emoji_crying.webp",
+     "preview": "emojis/emoji_crying_s.webp",
+     "label": "Crying"
+    },
+    {
+     "id": "emoji_angry",
+     "file": "emojis/emoji_angry.webp",
+     "preview": "emojis/emoji_angry_s.webp",
+     "label": "Angry"
+    },
+    {
+     "id": "emoji_shocked",
+     "file": "emojis/emoji_shocked.webp",
+     "preview": "emojis/emoji_shocked_s.webp",
+     "label": "Shocked"
+    },
+    {
+     "id": "emoji_dizzy",
+     "file": "emojis/emoji_dizzy.webp",
+     "preview": "emojis/emoji_dizzy_s.webp",
+     "label": "Dizzy"
+    },
+    {
+     "id": "emoji_cool",
+     "file": "emojis/emoji_cool.webp",
+     "preview": "emojis/emoji_cool_s.webp",
+     "label": "Cool shades"
+    },
+    {
+     "id": "emoji_sleepy",
+     "file": "emojis/emoji_sleepy.webp",
+     "preview": "emojis/emoji_sleepy_s.webp",
+     "label": "Sleeping"
+    },
+    {
+     "id": "emoji_tongue",
+     "file": "emojis/emoji_tongue.webp",
+     "preview": "emojis/emoji_tongue_s.webp",
+     "label": "Cheeky tongue"
+    },
+    {
+     "id": "emoji_salute",
+     "file": "emojis/emoji_salute.webp",
+     "preview": "emojis/emoji_salute_s.webp",
+     "label": "Calm salute"
+    },
+    {
+     "id": "emoji_blue_king_shush",
+     "file": "emojis/emoji_blue_king_shush.webp",
+     "preview": "emojis/emoji_blue_king_shush_s.webp",
+     "label": "Blue king, quiet"
+    },
+    {
+     "id": "emoji_blue_king_ok",
+     "file": "emojis/emoji_blue_king_ok.webp",
+     "preview": "emojis/emoji_blue_king_ok_s.webp",
+     "label": "Blue king, perfect"
+    },
+    {
+     "id": "emoji_pink_love",
+     "file": "emojis/emoji_pink_love.webp",
+     "preview": "emojis/emoji_pink_love_s.webp",
+     "label": "Pink in love"
+    },
+    {
+     "id": "emoji_green_sick",
+     "file": "emojis/emoji_green_sick.webp",
+     "preview": "emojis/emoji_green_sick_s.webp",
+     "label": "Feeling sick"
+    },
+    {
+     "id": "emoji_devil",
+     "file": "emojis/emoji_devil.webp",
+     "preview": "emojis/emoji_devil_s.webp",
+     "label": "Little devil"
+    },
+    {
+     "id": "emoji_mind_blown",
+     "file": "emojis/emoji_mind_blown.webp",
+     "preview": "emojis/emoji_mind_blown_s.webp",
+     "label": "Mind blown"
+    }
+   ]
+  },
+  {
+   "id": "animals",
+   "label": "Cats & animals",
+   "stickers": [
+    {
+     "id": "cat_orange_shy",
+     "file": "animals/cat_orange_shy.webp",
+     "preview": "animals/cat_orange_shy_s.webp",
+     "label": "Shy ginger cat"
+    },
+    {
+     "id": "cat_gray_bow",
+     "file": "animals/cat_gray_bow.webp",
+     "preview": "animals/cat_gray_bow_s.webp",
+     "label": "Grey cat with bow"
+    },
+    {
+     "id": "cat_tuxedo_cry",
+     "file": "animals/cat_tuxedo_cry.webp",
+     "preview": "animals/cat_tuxedo_cry_s.webp",
+     "label": "Crying tuxedo cat"
+    },
+    {
+     "id": "cat_cool",
+     "file": "animals/cat_cool.webp",
+     "preview": "animals/cat_cool_s.webp",
+     "label": "Cool cat"
+    },
+    {
+     "id": "cat_pink_love",
+     "file": "animals/cat_pink_love.webp",
+     "preview": "animals/cat_pink_love_s.webp",
+     "label": "Pink cat in love"
+    },
+    {
+     "id": "cat_white_heart",
+     "file": "animals/cat_white_heart.webp",
+     "preview": "animals/cat_white_heart_s.webp",
+     "label": "Cat with heart"
+    },
+    {
+     "id": "cat_flowers",
+     "file": "animals/cat_flowers.webp",
+     "preview": "animals/cat_flowers_s.webp",
+     "label": "Cat with flowers"
+    },
+    {
+     "id": "cat_shocked",
+     "file": "animals/cat_shocked.webp",
+     "preview": "animals/cat_shocked_s.webp",
+     "label": "Shocked cat"
+    },
+    {
+     "id": "dog_golden",
+     "file": "animals/dog_golden.webp",
+     "preview": "animals/dog_golden_s.webp",
+     "label": "Happy puppy"
+    },
+    {
+     "id": "dog_husky",
+     "file": "animals/dog_husky.webp",
+     "preview": "animals/dog_husky_s.webp",
+     "label": "Husky"
+    },
+    {
+     "id": "bunny_white",
+     "file": "animals/bunny_white.webp",
+     "preview": "animals/bunny_white_s.webp",
+     "label": "White bunny"
+    },
+    {
+     "id": "bear_brown",
+     "file": "animals/bear_brown.webp",
+     "preview": "animals/bear_brown_s.webp",
+     "label": "Brown bear"
+    },
+    {
+     "id": "panda",
+     "file": "animals/panda.webp",
+     "preview": "animals/panda_s.webp",
+     "label": "Panda"
+    },
+    {
+     "id": "fox",
+     "file": "animals/fox.webp",
+     "preview": "animals/fox_s.webp",
+     "label": "Fox"
+    },
+    {
+     "id": "pig",
+     "file": "animals/pig.webp",
+     "preview": "animals/pig_s.webp",
+     "label": "Pink pig"
+    },
+    {
+     "id": "frog",
+     "file": "animals/frog.webp",
+     "preview": "animals/frog_s.webp",
+     "label": "Frog"
+    },
+    {
+     "id": "chick",
+     "file": "animals/chick.webp",
+     "preview": "animals/chick_s.webp",
+     "label": "Baby chick"
+    },
+    {
+     "id": "penguin",
+     "file": "animals/penguin.webp",
+     "preview": "animals/penguin_s.webp",
+     "label": "Penguin"
+    },
+    {
+     "id": "koala",
+     "file": "animals/koala.webp",
+     "preview": "animals/koala_s.webp",
+     "label": "Koala"
+    },
+    {
+     "id": "tiger",
+     "file": "animals/tiger.webp",
+     "preview": "animals/tiger_s.webp",
+     "label": "Tiger cub"
+    },
+    {
+     "id": "lion",
+     "file": "animals/lion.webp",
+     "preview": "animals/lion_s.webp",
+     "label": "Lion"
+    },
+    {
+     "id": "paw_prints",
+     "file": "animals/paw_prints.webp",
+     "preview": "animals/paw_prints_s.webp",
+     "label": "Paw prints"
+    }
+   ]
+  },
+  {
+   "id": "bubbles",
+   "label": "Speech bubbles",
+   "stickers": [
+    {
+     "id": "bubble_wow",
+     "file": "bubbles/bubble_wow.webp",
+     "preview": "bubbles/bubble_wow_s.webp",
+     "label": "WOW burst"
+    },
+    {
+     "id": "bubble_boom",
+     "file": "bubbles/bubble_boom.webp",
+     "preview": "bubbles/bubble_boom_s.webp",
+     "label": "BOOM burst"
+    },
+    {
+     "id": "bubble_pow",
+     "file": "bubbles/bubble_pow.webp",
+     "preview": "bubbles/bubble_pow_s.webp",
+     "label": "POW burst"
+    },
+    {
+     "id": "bubble_omg",
+     "file": "bubbles/bubble_omg.webp",
+     "preview": "bubbles/bubble_omg_s.webp",
+     "label": "OMG burst"
+    },
+    {
+     "id": "bubble_bam",
+     "file": "bubbles/bubble_bam.webp",
+     "preview": "bubbles/bubble_bam_s.webp",
+     "label": "BAM burst"
+    },
+    {
+     "id": "bubble_haha",
+     "file": "bubbles/bubble_haha.webp",
+     "preview": "bubbles/bubble_haha_s.webp",
+     "label": "Haha"
+    },
+    {
+     "id": "bubble_hello",
+     "file": "bubbles/bubble_hello.webp",
+     "preview": "bubbles/bubble_hello_s.webp",
+     "label": "Hello"
+    },
+    {
+     "id": "bubble_yes",
+     "file": "bubbles/bubble_yes.webp",
+     "preview": "bubbles/bubble_yes_s.webp",
+     "label": "Yes"
+    },
+    {
+     "id": "bubble_no",
+     "file": "bubbles/bubble_no.webp",
+     "preview": "bubbles/bubble_no_s.webp",
+     "label": "No"
+    },
+    {
+     "id": "bubble_love_you",
+     "file": "bubbles/bubble_love_you.webp",
+     "preview": "bubbles/bubble_love_you_s.webp",
+     "label": "Love you"
+    },
+    {
+     "id": "bubble_lol",
+     "file": "bubbles/bubble_lol.webp",
+     "preview": "bubbles/bubble_lol_s.webp",
+     "label": "LOL"
+    },
+    {
+     "id": "bubble_why",
+     "file": "bubbles/bubble_why.webp",
+     "preview": "bubbles/bubble_why_s.webp",
+     "label": "Why"
+    },
+    {
+     "id": "bubble_think",
+     "file": "bubbles/bubble_think.webp",
+     "preview": "bubbles/bubble_think_s.webp",
+     "label": "Thought cloud"
+    },
+    {
+     "id": "bubble_idea",
+     "file": "bubbles/bubble_idea.webp",
+     "preview": "bubbles/bubble_idea_s.webp",
+     "label": "Idea cloud"
+    },
+    {
+     "id": "bubble_heart_talk",
+     "file": "bubbles/bubble_heart_talk.webp",
+     "preview": "bubbles/bubble_heart_talk_s.webp",
+     "label": "Heart bubble"
+    },
+    {
+     "id": "bubble_shout",
+     "file": "bubbles/bubble_shout.webp",
+     "preview": "bubbles/bubble_shout_s.webp",
+     "label": "Shout bubble"
+    },
+    {
+     "id": "bubble_outline",
+     "file": "bubbles/bubble_outline.webp",
+     "preview": "bubbles/bubble_outline_s.webp",
+     "label": "Line bubble"
+    },
+    {
+     "id": "bubble_neon",
+     "file": "bubbles/bubble_neon.webp",
+     "preview": "bubbles/bubble_neon_s.webp",
+     "label": "Neon bubble"
+    },
+    {
+     "id": "bubble_message_in",
+     "file": "bubbles/bubble_message_in.webp",
+     "preview": "bubbles/bubble_message_in_s.webp",
+     "label": "Chat message"
+    },
+    {
+     "id": "bubble_typing_text",
+     "file": "bubbles/bubble_typing_text.webp",
+     "preview": "bubbles/bubble_typing_text_s.webp",
+     "label": "Typed message"
+    },
+    {
+     "id": "bubble_quote",
+     "file": "bubbles/bubble_quote.webp",
+     "preview": "bubbles/bubble_quote_s.webp",
+     "label": "Quote marks"
+    },
+    {
+     "id": "bubble_thanks",
+     "file": "bubbles/bubble_thanks.webp",
+     "preview": "bubbles/bubble_thanks_s.webp",
+     "label": "Thank you"
+    }
+   ]
+  },
+  {
+   "id": "labels",
+   "label": "Labels",
+   "stickers": [
+    {
+     "id": "label_new",
+     "file": "labels/label_new.webp",
+     "preview": "labels/label_new_s.webp",
+     "label": "New"
+    },
+    {
+     "id": "label_sale",
+     "file": "labels/label_sale.webp",
+     "preview": "labels/label_sale_s.webp",
+     "label": "Sale"
+    },
+    {
+     "id": "label_half_off",
+     "file": "labels/label_half_off.webp",
+     "preview": "labels/label_half_off_s.webp",
+     "label": "50% off"
+    },
+    {
+     "id": "label_best_seller",
+     "file": "labels/label_best_seller.webp",
+     "preview": "labels/label_best_seller_s.webp",
+     "label": "Best seller"
+    },
+    {
+     "id": "label_free",
+     "file": "labels/label_free.webp",
+     "preview": "labels/label_free_s.webp",
+     "label": "Free"
+    },
+    {
+     "id": "label_hot",
+     "file": "labels/label_hot.webp",
+     "preview": "labels/label_hot_s.webp",
+     "label": "Hot"
+    },
+    {
+     "id": "label_limited",
+     "file": "labels/label_limited.webp",
+     "preview": "labels/label_limited_s.webp",
+     "label": "Limited offer"
+    },
+    {
+     "id": "label_wait_for_it",
+     "file": "labels/label_wait_for_it.webp",
+     "preview": "labels/label_wait_for_it_s.webp",
+     "label": "Wait for it"
+    },
+    {
+     "id": "label_part_1",
+     "file": "labels/label_part_1.webp",
+     "preview": "labels/label_part_1_s.webp",
+     "label": "Part 1"
+    },
+    {
+     "id": "label_part_2",
+     "file": "labels/label_part_2.webp",
+     "preview": "labels/label_part_2_s.webp",
+     "label": "Part 2"
+    },
+    {
+     "id": "label_before",
+     "file": "labels/label_before.webp",
+     "preview": "labels/label_before_s.webp",
+     "label": "Before"
+    },
+    {
+     "id": "label_after",
+     "file": "labels/label_after.webp",
+     "preview": "labels/label_after_s.webp",
+     "label": "After"
+    },
+    {
+     "id": "label_top_5",
+     "file": "labels/label_top_5.webp",
+     "preview": "labels/label_top_5_s.webp",
+     "label": "Top 5"
+    },
+    {
+     "id": "label_tips",
+     "file": "labels/label_tips.webp",
+     "preview": "labels/label_tips_s.webp",
+     "label": "Tips"
+    },
+    {
+     "id": "label_vlog",
+     "file": "labels/label_vlog.webp",
+     "preview": "labels/label_vlog_s.webp",
+     "label": "Vlog"
+    },
+    {
+     "id": "label_tutorial",
+     "file": "labels/label_tutorial.webp",
+     "preview": "labels/label_tutorial_s.webp",
+     "label": "Tutorial"
+    },
+    {
+     "id": "label_must_try",
+     "file": "labels/label_must_try.webp",
+     "preview": "labels/label_must_try_s.webp",
+     "label": "Must try"
+    },
+    {
+     "id": "label_favourite",
+     "file": "labels/label_favourite.webp",
+     "preview": "labels/label_favourite_s.webp",
+     "label": "Favourite"
+    },
+    {
+     "id": "label_link_in_bio",
+     "file": "labels/label_link_in_bio.webp",
+     "preview": "labels/label_link_in_bio_s.webp",
+     "label": "Link in bio"
+    },
+    {
+     "id": "label_thank_you",
+     "file": "labels/label_thank_you.webp",
+     "preview": "labels/label_thank_you_s.webp",
+     "label": "Thank you"
+    },
+    {
+     "id": "label_trending",
+     "file": "labels/label_trending.webp",
+     "preview": "labels/label_trending_s.webp",
+     "label": "Trending"
+    },
+    {
+     "id": "label_swipe",
+     "file": "labels/label_swipe.webp",
+     "preview": "labels/label_swipe_s.webp",
+     "label": "Swipe"
+    },
+    {
+     "id": "new",
+     "file": "labels/new.png",
+     "label": "NEW"
+    },
+    {
+     "id": "sale",
+     "file": "labels/sale.png",
+     "label": "SALE"
+    },
+    {
+     "id": "wow",
+     "file": "labels/wow.png",
+     "label": "WOW!"
+    },
+    {
+     "id": "omg",
+     "file": "labels/omg.png",
+     "label": "OMG"
+    },
+    {
+     "id": "part_2",
+     "file": "labels/part_2.png",
+     "label": "PART 2"
+    },
+    {
+     "id": "wait_for_it",
+     "file": "labels/wait_for_it.png",
+     "label": "Wait for it"
+    },
+    {
+     "id": "top_5",
+     "file": "labels/top_5.png",
+     "label": "TOP 5"
+    },
+    {
+     "id": "before",
+     "file": "labels/before.png",
+     "label": "BEFORE"
+    },
+    {
+     "id": "after",
+     "file": "labels/after.png",
+     "label": "AFTER"
+    },
+    {
+     "id": "like_share",
+     "file": "labels/like_share.png",
+     "label": "Like & Share"
+    },
+    {
+     "id": "free",
+     "file": "labels/free.png",
+     "label": "FREE"
+    },
+    {
+     "id": "tips",
+     "file": "labels/tips.png",
+     "label": "TIPS"
+    }
+   ]
+  },
+  {
+   "id": "objects",
+   "label": "Fun objects",
+   "stickers": [
+    {
+     "id": "object_film_countdown",
+     "file": "objects/object_film_countdown.webp",
+     "preview": "objects/object_film_countdown_s.webp",
+     "label": "Film countdown"
+    },
+    {
+     "id": "object_clapper",
+     "file": "objects/object_clapper.webp",
+     "preview": "objects/object_clapper_s.webp",
+     "label": "Clapperboard"
+    },
+    {
+     "id": "object_camera_retro",
+     "file": "objects/object_camera_retro.webp",
+     "preview": "objects/object_camera_retro_s.webp",
+     "label": "Vintage camera"
+    },
+    {
+     "id": "object_fire",
+     "file": "objects/object_fire.webp",
+     "preview": "objects/object_fire_s.webp",
+     "label": "Fire"
+    },
+    {
+     "id": "object_fire_blue",
+     "file": "objects/object_fire_blue.webp",
+     "preview": "objects/object_fire_blue_s.webp",
+     "label": "Blue fire"
+    },
+    {
+     "id": "object_fire_black",
+     "file": "objects/object_fire_black.webp",
+     "preview": "objects/object_fire_black_s.webp",
+     "label": "Black flame heart"
+    },
+    {
+     "id": "object_lightning",
+     "file": "objects/object_lightning.webp",
+     "preview": "objects/object_lightning_s.webp",
+     "label": "Lightning"
+    },
+    {
+     "id": "object_lips_red",
+     "file": "objects/object_lips_red.webp",
+     "preview": "objects/object_lips_red_s.webp",
+     "label": "Red lips"
+    },
+    {
+     "id": "object_kiss_mark",
+     "file": "objects/object_kiss_mark.webp",
+     "preview": "objects/object_kiss_mark_s.webp",
+     "label": "Lipstick kiss"
+    },
+    {
+     "id": "object_diamond",
+     "file": "objects/object_diamond.webp",
+     "preview": "objects/object_diamond_s.webp",
+     "label": "Diamond"
+    },
+    {
+     "id": "object_money_rain",
+     "file": "objects/object_money_rain.webp",
+     "preview": "objects/object_money_rain_s.webp",
+     "label": "Money rain"
+    },
+    {
+     "id": "object_coins",
+     "file": "objects/object_coins.webp",
+     "preview": "objects/object_coins_s.webp",
+     "label": "Coin drop"
+    },
+    {
+     "id": "object_gold_coin",
+     "file": "objects/object_gold_coin.webp",
+     "preview": "objects/object_gold_coin_s.webp",
+     "label": "Spinning coin"
+    },
+    {
+     "id": "object_trophy",
+     "file": "objects/object_trophy.webp",
+     "preview": "objects/object_trophy_s.webp",
+     "label": "Trophy"
+    },
+    {
+     "id": "object_party_popper",
+     "file": "objects/object_party_popper.webp",
+     "preview": "objects/object_party_popper_s.webp",
+     "label": "Party popper"
+    },
+    {
+     "id": "object_confetti",
+     "file": "objects/object_confetti.webp",
+     "preview": "objects/object_confetti_s.webp",
+     "label": "Confetti"
+    },
+    {
+     "id": "object_balloons",
+     "file": "objects/object_balloons.webp",
+     "preview": "objects/object_balloons_s.webp",
+     "label": "Balloons"
+    },
+    {
+     "id": "object_cake",
+     "file": "objects/object_cake.webp",
+     "preview": "objects/object_cake_s.webp",
+     "label": "Birthday cake"
+    },
+    {
+     "id": "object_rocket",
+     "file": "objects/object_rocket.webp",
+     "preview": "objects/object_rocket_s.webp",
+     "label": "Rocket launch"
+    },
+    {
+     "id": "object_hourglass",
+     "file": "objects/object_hourglass.webp",
+     "preview": "objects/object_hourglass_s.webp",
+     "label": "Hourglass"
+    },
+    {
+     "id": "object_alarm",
+     "file": "objects/object_alarm.webp",
+     "preview": "objects/object_alarm_s.webp",
+     "label": "Ringing alarm"
+    },
+    {
+     "id": "object_eyes",
+     "file": "objects/object_eyes.webp",
+     "preview": "objects/object_eyes_s.webp",
+     "label": "Looking eyes"
+    }
+   ]
+  },
+  {
+   "id": "summer",
+   "label": "Summer",
+   "stickers": [
+    {
+     "id": "summer_palm_island",
+     "file": "summer/summer_palm_island.webp",
+     "preview": "summer/summer_palm_island_s.webp",
+     "label": "Palm island"
+    },
+    {
+     "id": "summer_umbrella",
+     "file": "summer/summer_umbrella.webp",
+     "preview": "summer/summer_umbrella_s.webp",
+     "label": "Beach umbrella"
+    },
+    {
+     "id": "summer_beach_ball",
+     "file": "summer/summer_beach_ball.webp",
+     "preview": "summer/summer_beach_ball_s.webp",
+     "label": "Beach ball"
+    },
+    {
+     "id": "summer_waves",
+     "file": "summer/summer_waves.webp",
+     "preview": "summer/summer_waves_s.webp",
+     "label": "Ocean waves"
+    },
+    {
+     "id": "summer_ice_cream",
+     "file": "summer/summer_ice_cream.webp",
+     "preview": "summer/summer_ice_cream_s.webp",
+     "label": "Ice cream cone"
+    },
+    {
+     "id": "summer_popsicle",
+     "file": "summer/summer_popsicle.webp",
+     "preview": "summer/summer_popsicle_s.webp",
+     "label": "Rainbow popsicle"
+    },
+    {
+     "id": "summer_watermelon",
+     "file": "summer/summer_watermelon.webp",
+     "preview": "summer/summer_watermelon_s.webp",
+     "label": "Watermelon"
+    },
+    {
+     "id": "summer_coconut",
+     "file": "summer/summer_coconut.webp",
+     "preview": "summer/summer_coconut_s.webp",
+     "label": "Coconut drink"
+    },
+    {
+     "id": "summer_juice_orange",
+     "file": "summer/summer_juice_orange.webp",
+     "preview": "summer/summer_juice_orange_s.webp",
+     "label": "Orange juice"
+    },
+    {
+     "id": "summer_lemonade",
+     "file": "summer/summer_lemonade.webp",
+     "preview": "summer/summer_lemonade_s.webp",
+     "label": "Lemonade"
+    },
+    {
+     "id": "summer_mocktail",
+     "file": "summer/summer_mocktail.webp",
+     "preview": "summer/summer_mocktail_s.webp",
+     "label": "Berry mocktail"
+    },
+    {
+     "id": "summer_pineapple",
+     "file": "summer/summer_pineapple.webp",
+     "preview": "summer/summer_pineapple_s.webp",
+     "label": "Cool pineapple"
+    },
+    {
+     "id": "summer_flamingo",
+     "file": "summer/summer_flamingo.webp",
+     "preview": "summer/summer_flamingo_s.webp",
+     "label": "Flamingo float"
+    },
+    {
+     "id": "summer_flipflops",
+     "file": "summer/summer_flipflops.webp",
+     "preview": "summer/summer_flipflops_s.webp",
+     "label": "Flip-flops"
+    },
+    {
+     "id": "summer_hat",
+     "file": "summer/summer_hat.webp",
+     "preview": "summer/summer_hat_s.webp",
+     "label": "Sun hat"
+    },
+    {
+     "id": "summer_starfish",
+     "file": "summer/summer_starfish.webp",
+     "preview": "summer/summer_starfish_s.webp",
+     "label": "Starfish"
+    },
+    {
+     "id": "summer_shell",
+     "file": "summer/summer_shell.webp",
+     "preview": "summer/summer_shell_s.webp",
+     "label": "Seashell"
+    },
+    {
+     "id": "summer_surfboard",
+     "file": "summer/summer_surfboard.webp",
+     "preview": "summer/summer_surfboard_s.webp",
+     "label": "Surfboard"
+    },
+    {
+     "id": "summer_sandcastle",
+     "file": "summer/summer_sandcastle.webp",
+     "preview": "summer/summer_sandcastle_s.webp",
+     "label": "Sandcastle"
+    },
+    {
+     "id": "summer_sunset",
+     "file": "summer/summer_sunset.webp",
+     "preview": "summer/summer_sunset_s.webp",
+     "label": "Sunset badge"
+    },
+    {
+     "id": "summer_hello",
+     "file": "summer/summer_hello.webp",
+     "preview": "summer/summer_hello_s.webp",
+     "label": "Hello summer"
+    }
+   ]
+  },
+  {
+   "id": "christmas",
+   "label": "Christmas",
+   "stickers": [
+    {
+     "id": "xmas_santa_hat",
+     "file": "christmas/xmas_santa_hat.webp",
+     "preview": "christmas/xmas_santa_hat_s.webp",
+     "label": "Santa hat"
+    },
+    {
+     "id": "xmas_tree",
+     "file": "christmas/xmas_tree.webp",
+     "preview": "christmas/xmas_tree_s.webp",
+     "label": "Christmas tree"
+    },
+    {
+     "id": "xmas_santa",
+     "file": "christmas/xmas_santa.webp",
+     "preview": "christmas/xmas_santa_s.webp",
+     "label": "Jolly Santa"
+    },
+    {
+     "id": "xmas_snowman",
+     "file": "christmas/xmas_snowman.webp",
+     "preview": "christmas/xmas_snowman_s.webp",
+     "label": "Snowman"
+    },
+    {
+     "id": "xmas_reindeer",
+     "file": "christmas/xmas_reindeer.webp",
+     "preview": "christmas/xmas_reindeer_s.webp",
+     "label": "Reindeer"
+    },
+    {
+     "id": "xmas_gingerbread",
+     "file": "christmas/xmas_gingerbread.webp",
+     "preview": "christmas/xmas_gingerbread_s.webp",
+     "label": "Gingerbread man"
+    },
+    {
+     "id": "xmas_candy_cane",
+     "file": "christmas/xmas_candy_cane.webp",
+     "preview": "christmas/xmas_candy_cane_s.webp",
+     "label": "Candy cane"
+    },
+    {
+     "id": "xmas_candy_canes_bow",
+     "file": "christmas/xmas_candy_canes_bow.webp",
+     "preview": "christmas/xmas_candy_canes_bow_s.webp",
+     "label": "Crossed candy canes"
+    },
+    {
+     "id": "xmas_gift_red",
+     "file": "christmas/xmas_gift_red.webp",
+     "preview": "christmas/xmas_gift_red_s.webp",
+     "label": "Jumping gift"
+    },
+    {
+     "id": "xmas_gift_open",
+     "file": "christmas/xmas_gift_open.webp",
+     "preview": "christmas/xmas_gift_open_s.webp",
+     "label": "Surprise gift"
+    },
+    {
+     "id": "xmas_bauble_red",
+     "file": "christmas/xmas_bauble_red.webp",
+     "preview": "christmas/xmas_bauble_red_s.webp",
+     "label": "Red bauble"
+    },
+    {
+     "id": "xmas_bauble_gold",
+     "file": "christmas/xmas_bauble_gold.webp",
+     "preview": "christmas/xmas_bauble_gold_s.webp",
+     "label": "Gold bauble"
+    },
+    {
+     "id": "xmas_bells",
+     "file": "christmas/xmas_bells.webp",
+     "preview": "christmas/xmas_bells_s.webp",
+     "label": "Jingle bells"
+    },
+    {
+     "id": "xmas_stocking",
+     "file": "christmas/xmas_stocking.webp",
+     "preview": "christmas/xmas_stocking_s.webp",
+     "label": "Stocking"
+    },
+    {
+     "id": "xmas_wreath",
+     "file": "christmas/xmas_wreath.webp",
+     "preview": "christmas/xmas_wreath_s.webp",
+     "label": "Holly wreath"
+    },
+    {
+     "id": "xmas_holly",
+     "file": "christmas/xmas_holly.webp",
+     "preview": "christmas/xmas_holly_s.webp",
+     "label": "Holly"
+    },
+    {
+     "id": "xmas_snowflake",
+     "file": "christmas/xmas_snowflake.webp",
+     "preview": "christmas/xmas_snowflake_s.webp",
+     "label": "Snowflake"
+    },
+    {
+     "id": "xmas_snowfall",
+     "file": "christmas/xmas_snowfall.webp",
+     "preview": "christmas/xmas_snowfall_s.webp",
+     "label": "Falling snow"
+    },
+    {
+     "id": "xmas_snowflakes_fall",
+     "file": "christmas/xmas_snowflakes_fall.webp",
+     "preview": "christmas/xmas_snowflakes_fall_s.webp",
+     "label": "Falling snowflakes"
+    },
+    {
+     "id": "xmas_snow_globe",
+     "file": "christmas/xmas_snow_globe.webp",
+     "preview": "christmas/xmas_snow_globe_s.webp",
+     "label": "Snow globe"
+    },
+    {
+     "id": "xmas_candle",
+     "file": "christmas/xmas_candle.webp",
+     "preview": "christmas/xmas_candle_s.webp",
+     "label": "Christmas candle"
+    },
+    {
+     "id": "xmas_merry",
+     "file": "christmas/xmas_merry.webp",
+     "preview": "christmas/xmas_merry_s.webp",
+     "label": "Merry Christmas"
+    }
+   ]
+  },
+  {
+   "id": "icons",
+   "label": "Icons",
+   "stickers": [
+    {
+     "id": "waveform_white",
+     "file": "icons/waveform_white.png",
+     "label": "Waveform"
+    },
+    {
+     "id": "waveform_gray",
+     "file": "icons/waveform_gray.png",
+     "label": "Waveform 2"
+    },
+    {
+     "id": "social_cta_v2",
+     "file": "icons/social_cta_v2.png",
+     "label": "Like · Comment · Share"
+    },
+    {
+     "id": "loading_spinner",
+     "file": "icons/loading_spinner.png",
+     "label": "Loading"
+    },
+    {
+     "id": "music_player_v2",
+     "file": "icons/music_player_v2.png",
+     "label": "Music player"
+    },
+    {
+     "id": "subscribe_red_v2",
+     "file": "icons/subscribe_red_v2.png",
+     "label": "Subscribe"
+    },
+    {
+     "id": "like_circle_v2",
+     "file": "icons/like_circle_v2.png",
+     "label": "Like"
+    },
+    {
+     "id": "subscribe_simple",
+     "file": "icons/subscribe_simple.png",
+     "label": "Subscribe"
+    },
+    {
+     "id": "subscribed_pill",
+     "file": "icons/subscribed_pill.png",
+     "label": "Subscribed"
+    },
+    {
+     "id": "subscribe_yt",
+     "file": "icons/subscribe_yt.png",
+     "label": "Subscribe (logo)"
+    },
+    {
+     "id": "like_pink_v2",
+     "file": "icons/like_pink_v2.png",
+     "label": "Like 2"
+    },
+    {
+     "id": "bar_chart",
+     "file": "icons/bar_chart.png",
+     "label": "Equalizer"
+    },
+    {
+     "id": "share_comment_v2",
+     "file": "icons/share_comment_v2.png",
+     "label": "Share + Comment"
+    },
+    {
+     "id": "countdown_3",
+     "file": "icons/countdown_3.png",
+     "label": "Countdown"
+    },
+    {
+     "id": "music_card_v2",
+     "file": "icons/music_card_v2.png",
+     "label": "Now playing"
+    },
+    {
+     "id": "bell_notify",
+     "file": "icons/bell_notify.png",
+     "label": "Notification bell"
+    },
+    {
+     "id": "follow_pink",
+     "file": "icons/follow_pink.png",
+     "label": "Follow"
+    },
+    {
+     "id": "heart_count",
+     "file": "icons/heart_count.png",
+     "label": "Heart"
+    },
+    {
+     "id": "comment_bubble",
+     "file": "icons/comment_bubble.png",
+     "label": "Comment"
+    },
+    {
+     "id": "verified_badge",
+     "file": "icons/verified_badge.png",
+     "label": "Verified"
+    },
+    {
+     "id": "location_pin",
+     "file": "icons/location_pin.png",
+     "label": "Location"
+    },
+    {
+     "id": "link_in_bio",
+     "file": "icons/link_in_bio.png",
+     "label": "Link in bio"
+    },
+    {
+     "id": "swipe_up",
+     "file": "icons/swipe_up.png",
+     "label": "Swipe up"
+    },
+    {
+     "id": "play_button",
+     "file": "icons/play_button.png",
+     "label": "Play"
+    },
+    {
+     "id": "rec_dot",
+     "file": "icons/rec_dot.png",
+     "label": "REC"
+    },
+    {
+     "id": "live_badge",
+     "file": "icons/live_badge.png",
+     "label": "LIVE"
+    },
+    {
+     "id": "save_bookmark",
+     "file": "icons/save_bookmark.png",
+     "label": "Save"
+    }
+   ]
+  },
+  {
+   "id": "real_food",
+   "label": "Real food & nature",
+   "stickers": [
+    {
+     "id": "croissant",
+     "file": "real_food/croissant.png",
+     "label": "Croissant"
+    },
+    {
+     "id": "carrot_cake",
+     "file": "real_food/carrot_cake.png",
+     "label": "Carrot cake"
+    },
+    {
+     "id": "strawberry_cake",
+     "file": "real_food/strawberry_cake.png",
+     "label": "Strawberry cake"
+    },
+    {
+     "id": "apple",
+     "file": "real_food/apple.png",
+     "label": "Apple"
+    },
+    {
+     "id": "bananas",
+     "file": "real_food/bananas.png",
+     "label": "Bananas"
+    },
+    {
+     "id": "lemon",
+     "file": "real_food/lemon.png",
+     "label": "Lemon"
+    },
+    {
+     "id": "lime",
+     "file": "real_food/lime.png",
+     "label": "Lime"
+    },
+    {
+     "id": "pomegranate",
+     "file": "real_food/pomegranate.png",
+     "label": "Pomegranate"
+    },
+    {
+     "id": "lychee",
+     "file": "real_food/lychee.png",
+     "label": "Lychee"
+    },
+    {
+     "id": "kiwi",
+     "file": "real_food/kiwi.png",
+     "label": "Kiwi"
+    },
+    {
+     "id": "avocado",
+     "file": "real_food/avocado.png",
+     "label": "Avocado"
+    },
+    {
+     "id": "pears",
+     "file": "real_food/pears.png",
+     "label": "Pears"
+    },
+    {
+     "id": "onion",
+     "file": "real_food/onion.png",
+     "label": "Onion"
+    },
+    {
+     "id": "bread_bun",
+     "file": "real_food/bread_bun.png",
+     "label": "Bread bun"
+    },
+    {
+     "id": "teapot",
+     "file": "real_food/teapot.png",
+     "label": "Teapot"
+    },
+    {
+     "id": "tea_bowl",
+     "file": "real_food/tea_bowl.png",
+     "label": "Tea bowl"
+    },
+    {
+     "id": "ivy_pot",
+     "file": "real_nature/ivy_pot.png",
+     "label": "Ivy pot"
+    },
+    {
+     "id": "leafy_pot_plant",
+     "file": "real_nature/leafy_pot_plant.png",
+     "label": "Leafy pot plant"
+    },
+    {
+     "id": "succulent",
+     "file": "real_nature/succulent.png",
+     "label": "Succulent"
+    },
+    {
+     "id": "periwinkle",
+     "file": "real_nature/periwinkle.png",
+     "label": "Periwinkle"
+    },
+    {
+     "id": "green_leaves",
+     "file": "real_nature/green_leaves.png",
+     "label": "Green leaves"
+    },
+    {
+     "id": "striped_leaves",
+     "file": "real_nature/striped_leaves.png",
+     "label": "Striped leaves"
+    },
+    {
+     "id": "fern",
+     "file": "real_nature/fern.png",
+     "label": "Fern"
+    },
+    {
+     "id": "tree_stump",
+     "file": "real_nature/tree_stump.png",
+     "label": "Tree stump"
+    },
+    {
+     "id": "sea_shell",
+     "file": "real_nature/sea_shell.png",
+     "label": "Sea shell"
+    },
+    {
+     "id": "rock",
+     "file": "real_nature/rock.png",
+     "label": "Rock"
+    },
+    {
+     "id": "fire_pit",
+     "file": "real_nature/fire_pit.png",
+     "label": "Fire pit"
+    }
+   ]
+  },
+  {
+   "id": "real_fun",
+   "label": "Real fun & decor",
+   "stickers": [
+    {
+     "id": "rubber_duck",
+     "file": "real_fun/rubber_duck.png",
+     "label": "Rubber duck"
+    },
+    {
+     "id": "garden_gnome",
+     "file": "real_fun/garden_gnome.png",
+     "label": "Garden gnome"
+    },
+    {
+     "id": "treasure_chest",
+     "file": "real_fun/treasure_chest.png",
+     "label": "Treasure chest"
+    },
+    {
+     "id": "old_football",
+     "file": "real_fun/old_football.png",
+     "label": "Old football"
+    },
+    {
+     "id": "football",
+     "file": "real_fun/football.png",
+     "label": "Football"
+    },
+    {
+     "id": "baseball",
+     "file": "real_fun/baseball.png",
+     "label": "Baseball"
+    },
+    {
+     "id": "american_football",
+     "file": "real_fun/american_football.png",
+     "label": "American football"
+    },
+    {
+     "id": "baseball_bat",
+     "file": "real_fun/baseball_bat.png",
+     "label": "Baseball bat"
+    },
+    {
+     "id": "dartboard",
+     "file": "real_fun/dartboard.png",
+     "label": "Dartboard"
+    },
+    {
+     "id": "chess_set",
+     "file": "real_fun/chess_set.png",
+     "label": "Chess set"
+    },
+    {
+     "id": "ukulele",
+     "file": "real_fun/ukulele.png",
+     "label": "Ukulele"
+    },
+    {
+     "id": "megaphone",
+     "file": "real_fun/megaphone.png",
+     "label": "Megaphone"
+    },
+    {
+     "id": "binoculars",
+     "file": "real_fun/binoculars.png",
+     "label": "Binoculars"
+    },
+    {
+     "id": "sun_hat",
+     "file": "real_fun/sun_hat.png",
+     "label": "Sun hat"
+    },
+    {
+     "id": "glasses",
+     "file": "real_fun/glasses.png",
+     "label": "Glasses"
+    },
+    {
+     "id": "life_jacket",
+     "file": "real_fun/life_jacket.png",
+     "label": "Life jacket"
+    },
+    {
+     "id": "lifebuoy",
+     "file": "real_fun/lifebuoy.png",
+     "label": "Lifebuoy"
+    },
+    {
+     "id": "sailing_ship",
+     "file": "real_fun/sailing_ship.png",
+     "label": "Sailing ship"
+    },
+    {
+     "id": "armchair",
+     "file": "real_decor/armchair.png",
+     "label": "Armchair"
+    },
+    {
+     "id": "white_sofa",
+     "file": "real_decor/white_sofa.png",
+     "label": "White sofa"
+    },
+    {
+     "id": "leather_sofa",
+     "file": "real_decor/leather_sofa.png",
+     "label": "Leather sofa"
+    },
+    {
+     "id": "pillow",
+     "file": "real_decor/pillow.png",
+     "label": "Pillow"
+    },
+    {
+     "id": "mirror",
+     "file": "real_decor/mirror.png",
+     "label": "Mirror"
+    },
+    {
+     "id": "blue_vase",
+     "file": "real_decor/blue_vase.png",
+     "label": "Blue vase"
+    },
+    {
+     "id": "basket",
+     "file": "real_decor/basket.png",
+     "label": "Basket"
+    },
+    {
+     "id": "barrel",
+     "file": "real_decor/barrel.png",
+     "label": "Barrel"
+    },
+    {
+     "id": "goblet",
+     "file": "real_decor/goblet.png",
+     "label": "Goblet"
+    },
+    {
+     "id": "kettle",
+     "file": "real_decor/kettle.png",
+     "label": "Kettle"
+    },
+    {
+     "id": "marble_bust",
+     "file": "real_decor/marble_bust.png",
+     "label": "Marble bust"
+    },
+    {
+     "id": "horse_statue",
+     "file": "real_decor/horse_statue.png",
+     "label": "Horse statue"
+    },
+    {
+     "id": "cat_statue",
+     "file": "real_decor/cat_statue.png",
+     "label": "Cat statue"
+    },
+    {
+     "id": "whale_statue",
+     "file": "real_decor/whale_statue.png",
+     "label": "Whale statue"
+    },
+    {
+     "id": "wooden_elephant",
+     "file": "real_decor/wooden_elephant.png",
+     "label": "Wooden elephant"
+    },
+    {
+     "id": "lion_head",
+     "file": "real_decor/lion_head.png",
+     "label": "Lion head"
+    }
+   ]
+  },
+  {
+   "id": "real_objects",
+   "label": "Real objects",
+   "stickers": [
+    {
+     "id": "alarm_clock",
+     "file": "real_objects/alarm_clock.png",
+     "label": "Alarm clock"
+    },
+    {
+     "id": "pocket_watch",
+     "file": "real_objects/pocket_watch.png",
+     "label": "Pocket watch"
+    },
+    {
+     "id": "mantel_clock",
+     "file": "real_objects/mantel_clock.png",
+     "label": "Mantel clock"
+    },
+    {
+     "id": "grandfather_clock",
+     "file": "real_objects/grandfather_clock.png",
+     "label": "Grandfather clock"
+    },
+    {
+     "id": "compass",
+     "file": "real_objects/compass.png",
+     "label": "Compass"
+    },
+    {
+     "id": "magnifying_glass",
+     "file": "real_objects/magnifying_glass.png",
+     "label": "Magnifying glass"
+    },
+    {
+     "id": "light_bulb",
+     "file": "real_objects/light_bulb.png",
+     "label": "Light bulb"
+    },
+    {
+     "id": "oil_lantern",
+     "file": "real_objects/oil_lantern.png",
+     "label": "Oil lantern"
+    },
+    {
+     "id": "wooden_lantern",
+     "file": "real_objects/wooden_lantern.png",
+     "label": "Wooden lantern"
+    },
+    {
+     "id": "oil_lamp",
+     "file": "real_objects/oil_lamp.png",
+     "label": "Oil lamp"
+    },
+    {
+     "id": "flashlight",
+     "file": "real_objects/flashlight.png",
+     "label": "Flashlight"
+    },
+    {
+     "id": "street_lamp",
+     "file": "real_objects/street_lamp.png",
+     "label": "Street lamp"
+    },
+    {
+     "id": "suitcase",
+     "file": "real_objects/suitcase.png",
+     "label": "Suitcase"
+    },
+    {
+     "id": "old_laptop",
+     "file": "real_objects/old_laptop.png",
+     "label": "Old laptop"
+    },
+    {
+     "id": "old_tv",
+     "file": "real_objects/old_tv.png",
+     "label": "Old TV"
+    },
+    {
+     "id": "cash_register",
+     "file": "real_objects/cash_register.png",
+     "label": "Cash register"
+    },
+    {
+     "id": "microscope",
+     "file": "real_objects/microscope.png",
+     "label": "Microscope"
+    },
+    {
+     "id": "cardboard_box",
+     "file": "real_objects/cardboard_box.png",
+     "label": "Cardboard box"
+    },
+    {
+     "id": "watering_can",
+     "file": "real_objects/watering_can.png",
+     "label": "Watering can"
+    },
+    {
+     "id": "metal_bins",
+     "file": "real_objects/metal_bins.png",
+     "label": "Metal bins"
+    },
+    {
+     "id": "fire_hydrant",
+     "file": "real_objects/fire_hydrant.png",
+     "label": "Fire hydrant"
+    }
+   ]
+  }
+ ]
 }
