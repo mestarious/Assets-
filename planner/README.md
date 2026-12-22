@@ -1,6 +1,6 @@
 # Planning 360 template pack
 
-`templates.json` holds 66 original planner templates. The Planning 360 app downloads it
+`templates.json` holds 67 original planner templates. The Planning 360 app downloads it
 from this repo's default branch, so an edit here reaches the app without a new release.
 
 - Keep each `id` unique and never change it. The app skips repeated or broken entries.
@@ -8,11 +8,11 @@ from this repo's default branch, so an edit here reaches the app without a new r
   (adds up its columns), `month` (calendar of the page's month).
 - `paper` is optional: `dots`, `lines` or `squares`.
 
-The last 14 entries come from `tools/build_planner_pages.mjs`, so change them there.
+The last 31 entries come from `tools/build_planner_pages.mjs`, so change them there.
 
 # Designed pages
 
-`pages.json` lists 31 designed pages for Discipline360, My Diary and Planning 360. Each is a
+`pages.json` lists 32 designed pages for Discipline360, My Diary and Planning 360. Each is a
 picture in `pages/` (1500 x 2121, WebP) plus the places on it that can be filled in.
 
 ```
@@ -77,6 +77,10 @@ day (29 February included). Rebuild it with `node tools/build_balance_book.mjs`.
 and for each evening a checklist and 18 lined question pages. Rebuild it with
 `node tools/build_evening_book.mjs`.
 
+`books/2027-bullet/` is a dotted open-book bullet journal (2121 x 1500) with 81 pages: a cover, a name page,
+a start page, the year, and for each month a picture page, a calendar and its weeks (53 in all). The month
+pictures are in `tools/bullet_art.mjs`.
+
 Make another year with `node tools/build_planner_book.mjs 2028`,
-`node tools/build_wellness_book.mjs 2028`, `node tools/build_life_book.mjs 2028` or
-`node tools/build_everyday_book.mjs 2028`.
+`node tools/build_wellness_book.mjs 2028`, `node tools/build_life_book.mjs 2028`,
+`node tools/build_everyday_book.mjs 2028` or `node tools/build_bullet_book.mjs 2028`.

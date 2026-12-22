@@ -1168,6 +1168,32 @@ const PAGES = [
       ['text', 'What scares me', '', ['1', '2', '3', '4', '5'], ['Fear', 'What I tell myself instead']], ['text', 'Goals reached', '', ['1', '2', '3', '4', '5'], ['Goal', 'How I celebrate']],
     ],
   },
+  {
+    id: 'habit-stars', name: 'Daily Habit Tracker', category: 'Health & Wellness', apps: ALL,
+    blurb: 'Eighteen habits with a tick, stars, time spent and streak',
+    draw() {
+      const s = new Sheet({ font: 'Poppins', bg: '#FDFEFC', ink: '#22302A', line: '#83958A', mark: '#4F9D6B' });
+      const green = '#CFE3D0', X = [48, 112, 452, 526, 744, 848, 952]; // number, habit, done, stars, time, streak
+      s.text(48, 112, 'MY DAILY HABITS', 66, { weight: 700 });
+      s.rect(660, 62, 292, 54, green, s.line, 27); s.text(684, 98, 'Date:', 24, { weight: 600 }); s.field('date', 'date', 'Date', 762, 68, 176, 42);
+      s.rect(48, 146, 904, 52, green, s.line, 26);
+      ['#', 'Habit', 'Done', 'How well?', 'Time', 'Streak'].forEach((t, i) => s.text((X[i] + X[i + 1]) / 2, 180, t, 22, { weight: 600, at: 'middle' }));
+      for (const r of range(18)) {
+        const y = 206 + (r - 1) * 65;
+        s.rect(48, y, 904, 57, '#fff', s.line, 28); for (const x of X.slice(1, -1)) s.rule(x, y, x, y + 57, 2);
+        s.text(83, y + 37, r, 23, { weight: 600, at: 'middle' });
+        s.field('text', `habit-${r}`, `Habit ${r}`, 118, y + 5, 328, 47);
+        s.tick(`habit-${r}-done`, `Habit ${r}: done`, 468, y + 8, 41, { round: true });
+        s.stars(`habit-${r}-stars`, `Habit ${r} stars`, 531, y + 9, 42, 39);
+        s.field('text', `habit-${r}-time`, `Habit ${r}: time`, 749, y + 5, 94, 47); s.field('text', `habit-${r}-streak`, `Habit ${r}: streak`, 853, y + 5, 80, 47);
+      }
+      return s;
+    },
+    blocks: [
+      ['tick', 'My daily habits', 'Habit', range(18).map(String), ['Done', '★1', '★2', '★3', '★4', '★5']],
+      ['text', 'Habit details', '', range(18).map(String), ['Habit', 'Time', 'Streak']],
+    ],
+  },
 ];
 
 // The same page in the block format of templates.json, for Planning 360.
