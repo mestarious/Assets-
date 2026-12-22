@@ -69,6 +69,10 @@ four questions each, and 12 free spreads. Rebuild it with `node tools/build_refl
 and four weeks of five pages a day (morning, today, gratitude, mood, tomorrow) and one page to look back on
 the week. Rebuild it with `node tools/build_daily_reflection_book.mjs`.
 
+`books/balance/` is an open-book journal for any year (2121 x 1500) with 410 pages: a cover, contents, six
+pages about life, goals, lists and people, and for each month a plan, trackers, money and a page for every
+day (29 February included). Rebuild it with `node tools/build_balance_book.mjs`.
+
 Make another year with `node tools/build_planner_book.mjs 2028`,
 `node tools/build_wellness_book.mjs 2028`, `node tools/build_life_book.mjs 2028` or
 `node tools/build_everyday_book.mjs 2028`.
