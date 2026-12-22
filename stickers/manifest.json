@@ -19,7 +19,7 @@
         {
           "id": "social_cta_v2",
           "file": "icons/social_cta_v2.png",
-          "label": "Like · Comment · Share"
+          "label": "Like \u00b7 Comment \u00b7 Share"
         },
         {
           "id": "loading_spinner",
@@ -206,6 +206,446 @@
           "id": "tips",
           "file": "labels/tips.png",
           "label": "TIPS"
+        }
+      ]
+    },
+    {
+      "id": "real_food",
+      "label": "Real food",
+      "stickers": [
+        {
+          "id": "croissant",
+          "file": "real_food/croissant.png",
+          "label": "Croissant"
+        },
+        {
+          "id": "carrot_cake",
+          "file": "real_food/carrot_cake.png",
+          "label": "Carrot cake"
+        },
+        {
+          "id": "strawberry_cake",
+          "file": "real_food/strawberry_cake.png",
+          "label": "Strawberry cake"
+        },
+        {
+          "id": "apple",
+          "file": "real_food/apple.png",
+          "label": "Apple"
+        },
+        {
+          "id": "bananas",
+          "file": "real_food/bananas.png",
+          "label": "Bananas"
+        },
+        {
+          "id": "lemon",
+          "file": "real_food/lemon.png",
+          "label": "Lemon"
+        },
+        {
+          "id": "lime",
+          "file": "real_food/lime.png",
+          "label": "Lime"
+        },
+        {
+          "id": "pomegranate",
+          "file": "real_food/pomegranate.png",
+          "label": "Pomegranate"
+        },
+        {
+          "id": "lychee",
+          "file": "real_food/lychee.png",
+          "label": "Lychee"
+        },
+        {
+          "id": "kiwi",
+          "file": "real_food/kiwi.png",
+          "label": "Kiwi"
+        },
+        {
+          "id": "avocado",
+          "file": "real_food/avocado.png",
+          "label": "Avocado"
+        },
+        {
+          "id": "pears",
+          "file": "real_food/pears.png",
+          "label": "Pears"
+        },
+        {
+          "id": "onion",
+          "file": "real_food/onion.png",
+          "label": "Onion"
+        },
+        {
+          "id": "bread_bun",
+          "file": "real_food/bread_bun.png",
+          "label": "Bread bun"
+        },
+        {
+          "id": "teapot",
+          "file": "real_food/teapot.png",
+          "label": "Teapot"
+        },
+        {
+          "id": "tea_bowl",
+          "file": "real_food/tea_bowl.png",
+          "label": "Tea bowl"
+        }
+      ]
+    },
+    {
+      "id": "real_nature",
+      "label": "Real nature",
+      "stickers": [
+        {
+          "id": "ivy_pot",
+          "file": "real_nature/ivy_pot.png",
+          "label": "Ivy pot"
+        },
+        {
+          "id": "leafy_pot_plant",
+          "file": "real_nature/leafy_pot_plant.png",
+          "label": "Leafy pot plant"
+        },
+        {
+          "id": "succulent",
+          "file": "real_nature/succulent.png",
+          "label": "Succulent"
+        },
+        {
+          "id": "periwinkle",
+          "file": "real_nature/periwinkle.png",
+          "label": "Periwinkle"
+        },
+        {
+          "id": "green_leaves",
+          "file": "real_nature/green_leaves.png",
+          "label": "Green leaves"
+        },
+        {
+          "id": "striped_leaves",
+          "file": "real_nature/striped_leaves.png",
+          "label": "Striped leaves"
+        },
+        {
+          "id": "fern",
+          "file": "real_nature/fern.png",
+          "label": "Fern"
+        },
+        {
+          "id": "tree_stump",
+          "file": "real_nature/tree_stump.png",
+          "label": "Tree stump"
+        },
+        {
+          "id": "sea_shell",
+          "file": "real_nature/sea_shell.png",
+          "label": "Sea shell"
+        },
+        {
+          "id": "rock",
+          "file": "real_nature/rock.png",
+          "label": "Rock"
+        },
+        {
+          "id": "fire_pit",
+          "file": "real_nature/fire_pit.png",
+          "label": "Fire pit"
+        }
+      ]
+    },
+    {
+      "id": "real_fun",
+      "label": "Real fun",
+      "stickers": [
+        {
+          "id": "rubber_duck",
+          "file": "real_fun/rubber_duck.png",
+          "label": "Rubber duck"
+        },
+        {
+          "id": "garden_gnome",
+          "file": "real_fun/garden_gnome.png",
+          "label": "Garden gnome"
+        },
+        {
+          "id": "treasure_chest",
+          "file": "real_fun/treasure_chest.png",
+          "label": "Treasure chest"
+        },
+        {
+          "id": "old_football",
+          "file": "real_fun/old_football.png",
+          "label": "Old football"
+        },
+        {
+          "id": "football",
+          "file": "real_fun/football.png",
+          "label": "Football"
+        },
+        {
+          "id": "baseball",
+          "file": "real_fun/baseball.png",
+          "label": "Baseball"
+        },
+        {
+          "id": "american_football",
+          "file": "real_fun/american_football.png",
+          "label": "American football"
+        },
+        {
+          "id": "baseball_bat",
+          "file": "real_fun/baseball_bat.png",
+          "label": "Baseball bat"
+        },
+        {
+          "id": "dartboard",
+          "file": "real_fun/dartboard.png",
+          "label": "Dartboard"
+        },
+        {
+          "id": "chess_set",
+          "file": "real_fun/chess_set.png",
+          "label": "Chess set"
+        },
+        {
+          "id": "ukulele",
+          "file": "real_fun/ukulele.png",
+          "label": "Ukulele"
+        },
+        {
+          "id": "megaphone",
+          "file": "real_fun/megaphone.png",
+          "label": "Megaphone"
+        },
+        {
+          "id": "binoculars",
+          "file": "real_fun/binoculars.png",
+          "label": "Binoculars"
+        },
+        {
+          "id": "sun_hat",
+          "file": "real_fun/sun_hat.png",
+          "label": "Sun hat"
+        },
+        {
+          "id": "glasses",
+          "file": "real_fun/glasses.png",
+          "label": "Glasses"
+        },
+        {
+          "id": "life_jacket",
+          "file": "real_fun/life_jacket.png",
+          "label": "Life jacket"
+        },
+        {
+          "id": "lifebuoy",
+          "file": "real_fun/lifebuoy.png",
+          "label": "Lifebuoy"
+        },
+        {
+          "id": "sailing_ship",
+          "file": "real_fun/sailing_ship.png",
+          "label": "Sailing ship"
+        }
+      ]
+    },
+    {
+      "id": "real_objects",
+      "label": "Real objects",
+      "stickers": [
+        {
+          "id": "alarm_clock",
+          "file": "real_objects/alarm_clock.png",
+          "label": "Alarm clock"
+        },
+        {
+          "id": "pocket_watch",
+          "file": "real_objects/pocket_watch.png",
+          "label": "Pocket watch"
+        },
+        {
+          "id": "mantel_clock",
+          "file": "real_objects/mantel_clock.png",
+          "label": "Mantel clock"
+        },
+        {
+          "id": "grandfather_clock",
+          "file": "real_objects/grandfather_clock.png",
+          "label": "Grandfather clock"
+        },
+        {
+          "id": "compass",
+          "file": "real_objects/compass.png",
+          "label": "Compass"
+        },
+        {
+          "id": "magnifying_glass",
+          "file": "real_objects/magnifying_glass.png",
+          "label": "Magnifying glass"
+        },
+        {
+          "id": "light_bulb",
+          "file": "real_objects/light_bulb.png",
+          "label": "Light bulb"
+        },
+        {
+          "id": "oil_lantern",
+          "file": "real_objects/oil_lantern.png",
+          "label": "Oil lantern"
+        },
+        {
+          "id": "wooden_lantern",
+          "file": "real_objects/wooden_lantern.png",
+          "label": "Wooden lantern"
+        },
+        {
+          "id": "oil_lamp",
+          "file": "real_objects/oil_lamp.png",
+          "label": "Oil lamp"
+        },
+        {
+          "id": "flashlight",
+          "file": "real_objects/flashlight.png",
+          "label": "Flashlight"
+        },
+        {
+          "id": "street_lamp",
+          "file": "real_objects/street_lamp.png",
+          "label": "Street lamp"
+        },
+        {
+          "id": "suitcase",
+          "file": "real_objects/suitcase.png",
+          "label": "Suitcase"
+        },
+        {
+          "id": "old_laptop",
+          "file": "real_objects/old_laptop.png",
+          "label": "Old laptop"
+        },
+        {
+          "id": "old_tv",
+          "file": "real_objects/old_tv.png",
+          "label": "Old TV"
+        },
+        {
+          "id": "cash_register",
+          "file": "real_objects/cash_register.png",
+          "label": "Cash register"
+        },
+        {
+          "id": "microscope",
+          "file": "real_objects/microscope.png",
+          "label": "Microscope"
+        },
+        {
+          "id": "cardboard_box",
+          "file": "real_objects/cardboard_box.png",
+          "label": "Cardboard box"
+        },
+        {
+          "id": "watering_can",
+          "file": "real_objects/watering_can.png",
+          "label": "Watering can"
+        },
+        {
+          "id": "metal_bins",
+          "file": "real_objects/metal_bins.png",
+          "label": "Metal bins"
+        },
+        {
+          "id": "fire_hydrant",
+          "file": "real_objects/fire_hydrant.png",
+          "label": "Fire hydrant"
+        }
+      ]
+    },
+    {
+      "id": "real_decor",
+      "label": "Real decor",
+      "stickers": [
+        {
+          "id": "armchair",
+          "file": "real_decor/armchair.png",
+          "label": "Armchair"
+        },
+        {
+          "id": "white_sofa",
+          "file": "real_decor/white_sofa.png",
+          "label": "White sofa"
+        },
+        {
+          "id": "leather_sofa",
+          "file": "real_decor/leather_sofa.png",
+          "label": "Leather sofa"
+        },
+        {
+          "id": "pillow",
+          "file": "real_decor/pillow.png",
+          "label": "Pillow"
+        },
+        {
+          "id": "mirror",
+          "file": "real_decor/mirror.png",
+          "label": "Mirror"
+        },
+        {
+          "id": "blue_vase",
+          "file": "real_decor/blue_vase.png",
+          "label": "Blue vase"
+        },
+        {
+          "id": "basket",
+          "file": "real_decor/basket.png",
+          "label": "Basket"
+        },
+        {
+          "id": "barrel",
+          "file": "real_decor/barrel.png",
+          "label": "Barrel"
+        },
+        {
+          "id": "goblet",
+          "file": "real_decor/goblet.png",
+          "label": "Goblet"
+        },
+        {
+          "id": "kettle",
+          "file": "real_decor/kettle.png",
+          "label": "Kettle"
+        },
+        {
+          "id": "marble_bust",
+          "file": "real_decor/marble_bust.png",
+          "label": "Marble bust"
+        },
+        {
+          "id": "horse_statue",
+          "file": "real_decor/horse_statue.png",
+          "label": "Horse statue"
+        },
+        {
+          "id": "cat_statue",
+          "file": "real_decor/cat_statue.png",
+          "label": "Cat statue"
+        },
+        {
+          "id": "whale_statue",
+          "file": "real_decor/whale_statue.png",
+          "label": "Whale statue"
+        },
+        {
+          "id": "wooden_elephant",
+          "file": "real_decor/wooden_elephant.png",
+          "label": "Wooden elephant"
+        },
+        {
+          "id": "lion_head",
+          "file": "real_decor/lion_head.png",
+          "label": "Lion head"
         }
       ]
     }

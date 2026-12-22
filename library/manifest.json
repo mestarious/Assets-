@@ -3026,6 +3026,138 @@
       "style": "Extended",
       "durationMs": 1100,
       "sha256": "41c193282c56dc162d957ac7bff09e87483d38e3c974b23e277eb1f3671070be"
+    },
+    {
+      "id": "crackling-fire",
+      "name": "Crackling Fire",
+      "category": "audio",
+      "group": "Nature ambience",
+      "durationMs": 45000,
+      "file": "audio/nature/crackling-fire.ogg",
+      "bytes": 811471,
+      "license": "Public domain (U.S. National Park Service)",
+      "sha256": "9ce90ae3dfc9d8f34928b46b97c5e02211ca52b7cbd377a7e335fb8807075ce0"
+    },
+    {
+      "id": "frogs-at-night",
+      "name": "Frogs at Night",
+      "category": "audio",
+      "group": "Nature ambience",
+      "durationMs": 38000,
+      "file": "audio/nature/frogs-at-night.ogg",
+      "bytes": 850982,
+      "license": "Public domain (U.S. National Park Service)",
+      "sha256": "a9dd4f9b2af1a4b0ae54852ce6fca1d68351f2bfdc101efedd0437b7683346db"
+    },
+    {
+      "id": "marsh-birds",
+      "name": "Marsh Birds",
+      "category": "audio",
+      "group": "Nature ambience",
+      "durationMs": 34000,
+      "file": "audio/nature/marsh-birds.ogg",
+      "bytes": 398830,
+      "license": "Public domain (U.S. National Park Service)",
+      "sha256": "170e41c07322b159648203ca2bbf5336e5d5212d0a4e16bbe6ca5da2a402bb01"
+    },
+    {
+      "id": "dawn-chorus",
+      "name": "Dawn Chorus",
+      "category": "audio",
+      "group": "Nature ambience",
+      "durationMs": 45000,
+      "file": "audio/nature/dawn-chorus.ogg",
+      "bytes": 599443,
+      "license": "Public domain (U.S. National Park Service)",
+      "sha256": "4fa64eebc70acc4bca03d7e0736b7b4bec8e3e9fd95e8ff72e6350101f00fa72"
+    },
+    {
+      "id": "coyotes-in-the-distance",
+      "name": "Coyotes in the Distance",
+      "category": "audio",
+      "group": "Nature ambience",
+      "durationMs": 45000,
+      "file": "audio/nature/coyotes-in-the-distance.ogg",
+      "bytes": 517704,
+      "license": "Public domain (U.S. National Park Service)",
+      "sha256": "d6193704f5579dc23a8faf8d44bb1e1d5e33dbdc93b42446cf5360ffbd11498b"
+    },
+    {
+      "id": "wolves-on-a-windy-morning",
+      "name": "Wolves on a Windy Morning",
+      "category": "audio",
+      "group": "Nature ambience",
+      "durationMs": 45000,
+      "file": "audio/nature/wolves-on-a-windy-morning.ogg",
+      "bytes": 575144,
+      "license": "Public domain (U.S. National Park Service)",
+      "sha256": "b1a8f5ef004d1e214df3e865708c32882a55b3af90c7c9dd7b854d366f47fb74"
+    },
+    {
+      "id": "steaming-hot-spring",
+      "name": "Steaming Hot Spring",
+      "category": "audio",
+      "group": "Nature ambience",
+      "durationMs": 40000,
+      "file": "audio/nature/steaming-hot-spring.ogg",
+      "bytes": 706786,
+      "license": "Public domain (U.S. National Park Service)",
+      "sha256": "31467a8f8cdb1eba8cb2b0098754bd47fa6092ac5d4ee1d8493ebe80d3985de7"
+    },
+    {
+      "id": "old-faithful-geyser",
+      "name": "Old Faithful Geyser",
+      "category": "audio",
+      "group": "Nature ambience",
+      "durationMs": 45000,
+      "file": "audio/nature/old-faithful-geyser.ogg",
+      "bytes": 571800,
+      "license": "Public domain (U.S. National Park Service)",
+      "sha256": "0d98b25b3b12a8ae434a0a4724aa6ca38ee938f3a1dac019816a8dbf1b6dded5"
+    },
+    {
+      "id": "rain-and-thunder",
+      "name": "Rain and Thunder",
+      "category": "audio",
+      "group": "Nature ambience",
+      "durationMs": 44000,
+      "file": "audio/nature/rain-and-thunder.ogg",
+      "bytes": 488059,
+      "license": "Public domain (U.S. National Park Service)",
+      "sha256": "335405fa2a230de388de7a66348f8f4c88ca6310a6df0d2521b69250a25b36be"
+    },
+    {
+      "id": "mountain-thunderstorm",
+      "name": "Mountain Thunderstorm",
+      "category": "audio",
+      "group": "Nature ambience",
+      "durationMs": 45000,
+      "file": "audio/nature/mountain-thunderstorm.ogg",
+      "bytes": 571311,
+      "license": "Public domain (U.S. National Park Service)",
+      "sha256": "118cc4aea54a9b206cd025659aa692c3841f32df4f1bf6cfe603622816989007"
+    },
+    {
+      "id": "singing-lake-ice",
+      "name": "Singing Lake Ice",
+      "category": "audio",
+      "group": "Nature ambience",
+      "durationMs": 45000,
+      "file": "audio/nature/singing-lake-ice.ogg",
+      "bytes": 559381,
+      "license": "Public domain (U.S. National Park Service)",
+      "sha256": "9b9c1b2e0b4b67baf292053101404b710a71f4eedc4cbb3ff93912a13fabeadc"
+    },
+    {
+      "id": "splashing-geyser",
+      "name": "Splashing Geyser",
+      "category": "audio",
+      "group": "Nature ambience",
+      "durationMs": 45000,
+      "file": "audio/nature/splashing-geyser.ogg",
+      "bytes": 713623,
+      "license": "Public domain (U.S. National Park Service)",
+      "sha256": "58b4a0188e8f38aef02b5fe33d27234c342d8d7e4fc4a103ef5cb7ab2500fb57"
     }
   ]
 }
