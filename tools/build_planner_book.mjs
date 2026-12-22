@@ -3,7 +3,7 @@
 // Usage: node tools/build_planner_book.mjs [year] [preview folder]
 // Needs the same packages as build_planner_pages.mjs. The preview folder gets every
 // page with its fields filled in and its links outlined, to check them by eye.
-import { box, DAYS, H, range, Sheet, W, writeBook } from './planner_sheet.mjs';
+import { box, DAYS, H, MONTHS, range, Sheet, two, W, writeBook } from './planner_sheet.mjs';
 
 const YEAR = Number(process.argv[2] ?? 2027);
 if (!Number.isInteger(YEAR) || YEAR < 2000 || YEAR > 2100) throw new Error('The year must be a whole number, like 2027');
@@ -11,8 +11,6 @@ const preview = process.argv[3];
 
 const PAPER = '#FFFDF8', CLAY = '#E8CBB5', BLUSH = '#F7E9DE', GREEN = '#3F6B5C', INK = '#2E2A28';
 const L = 40, R = 910, CW = R - L; // the writing area, left of the side tabs
-const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
-const two = (n) => String(n).padStart(2, '0');
 const daysIn = (m) => new Date(Date.UTC(YEAR, m, 0)).getUTCDate();
 const firstDay = (m) => (new Date(Date.UTC(YEAR, m - 1, 1)).getUTCDay() + 6) % 7; // Monday is 0
 const FINANCE = [['income', 'Income'], ['expense', 'Expense'], ['debt', 'Debt'], ['bill', 'Bill']];

@@ -53,5 +53,9 @@ opens another page.
 `width` and `height`). Its 535 pages are a cover, index, goals, self-care, wellness, a 75-day
 challenge, 12 months, 53 weeks each with a skin routine, a page for every day, and 40 note pages.
 
-Make another year with `node tools/build_planner_book.mjs 2028` or
-`node tools/build_wellness_book.mjs 2028`.
+`books/2027-life/` is a one-page landscape planner (2121 x 1500) with 876 pages: cover, index, yearly
+plan and goals, a plan and a budget for each month, a plan and a meal page for each week, a plan and
+a to-do list for each day, and 12 note pages.
+
+Make another year with `node tools/build_planner_book.mjs 2028`,
+`node tools/build_wellness_book.mjs 2028` or `node tools/build_life_book.mjs 2028`.

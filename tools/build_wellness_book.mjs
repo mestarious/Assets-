@@ -4,7 +4,7 @@
 // Needs the same packages as build_planner_pages.mjs. Object pictures come from stickers/.
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { box, DAYS, range, ROOT, setPage, Sheet, writeBook } from './planner_sheet.mjs';
+import { box, calendar, DAY, DAYS, LONG, MONTHS, range, ROOT, setPage, Sheet, two, writeBook } from './planner_sheet.mjs';
 
 const YEAR = Number(process.argv[2] ?? 2027);
 if (!Number.isInteger(YEAR) || YEAR < 2000 || YEAR > 2100) throw new Error('The year must be a whole number, like 2027');
@@ -14,19 +14,9 @@ setPage(W, H);
 const PLUM = '#573648', DEEP = '#452938', PAPER = '#FDFAF5', TAB = '#EBDAD5', PALE = '#F6EAE6', INK = '#35262D', LINE = '#BCA7A9', ROSE = '#D98E96', GOLD = '#DDA95B', SAGE = '#8FA387', MOSS = '#5F7A62';
 const SERIF = { font: 'Playfair Display', weight: 700 };
 const L = 96, LR = 668, R = 748, RR = 1318; // left page and right page writing edges
-const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
-const LONG = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
 const SECTIONS = [['index', 'Index'], ['goals', 'Goals'], ['self-care', 'Self-Care'], ['wellness', 'Wellness'], ['notes', 'Notes']];
-const two = (n) => String(n).padStart(2, '0');
 
-const DAY = 86400000;
-const utc = (m, d) => Date.UTC(YEAR, m - 1, d);
-const at = (t) => { const d = new Date(t); return { y: d.getUTCFullYear(), m: d.getUTCMonth() + 1, d: d.getUTCDate(), wd: (d.getUTCDay() + 6) % 7 }; };
-const daysIn = (m) => at(utc(m + 1, 0)).d;
-const dayId = (t) => { const { m, d } = at(t); return `day-${two(m)}-${two(d)}`; };
-const FIRST = utc(1, 1), LAST = utc(12, 31), WEEK1 = FIRST - at(FIRST).wd * DAY; // weeks start on Monday
-const weekOf = (t) => Math.floor((t - WEEK1) / DAY / 7) + 1;
-const WEEKS = weekOf(LAST);
+const { utc, at, FIRST, LAST, WEEKS, weekOf, weekStart, weekMonth, weekName, short, daysIn, dayId, dates } = calendar(YEAR);
 
 const MH = 932 / 12, SH = 118;
 const NAV = [
@@ -383,12 +373,9 @@ const month = (m) => {
   return s;
 };
 
-const short = (t) => { const { d, m } = at(t); return `${d} ${MONTHS[m - 1].slice(0, 3)}`; };
-const weekStart = (n) => WEEK1 + (n - 1) * 7 * DAY;
-const weekMonth = (n) => at(Math.min(Math.max(weekStart(n) + 3 * DAY, FIRST), LAST)).m; // the month most of the week is in
 const week = (n) => {
   const m = weekMonth(n), s = new Spread({ month: m }), t0 = weekStart(n);
-  s.values = { week: `Week ${n}: ${short(t0)} – ${short(t0 + 6 * DAY)}` };
+  s.values = { week: weekName(n) };
   s.title('My Week', [`month-${two(m)}`, 'Month']);
   s.field('text', 'week', 'Week', 310, 56, 270, 34);
   if (n > 1) s.link(`week-${two(n - 1)}`, 'Week before', 588, 56, 36, 36);
@@ -409,8 +396,8 @@ const week = (n) => {
 };
 
 const skin = (n) => {
-  const s = new Spread({ month: weekMonth(n) }), t0 = weekStart(n);
-  s.values = { week: `Week ${n}: ${short(t0)} – ${short(t0 + 6 * DAY)}` };
+  const s = new Spread({ month: weekMonth(n) });
+  s.values = { week: weekName(n) };
   s.title('Skin Routine', [`week-${two(n)}`, 'My week']);
   s.field('text', 'week', 'Week', 398, 56, 270, 34);
   [['Morning', [['Cleanser', BUBBLES], ['Serum', DROP], ['Moisturiser', JAR], ['Sunscreen', SUN]]],
@@ -525,7 +512,6 @@ const note = (id, n) => {
   return s;
 };
 
-const dates = Array.from({ length: (LAST - FIRST) / DAY + 1 }, (_, i) => FIRST + i * DAY);
 await writeBook({
   folder: `${YEAR}-wellness`, nav: NAV, ink: INK, mark: '#A94F68', preview: process.argv[3],
   info: { id: `wellness-${YEAR}`, name: `Life & Wellness ${YEAR}`, year: YEAR, apps: ['discipline360', 'mydiary', 'planning360'] },

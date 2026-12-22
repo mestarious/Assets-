@@ -1,4 +1,4 @@
-// The drawing kit shared by build_planner_pages.mjs and build_planner_book.mjs.
+// The drawing kit shared by the build_*.mjs planner scripts.
 import { createHash } from 'node:crypto';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
@@ -13,7 +13,29 @@ export let W = 1000, H = 1414; // pages are drawn in these units and saved SCALE
 export const SCALE = 1.5;
 export const setPage = (w, h) => { W = w; H = h; };
 export const DAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+export const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+export const LONG = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
+export const two = (n) => String(n).padStart(2, '0');
 export const range = (n) => Array.from({ length: n }, (_, i) => i + 1);
+
+// The dates of one year. Weeks start on Monday; a week belongs to the month most of it is in.
+export const DAY = 86400000;
+export function calendar(year) {
+  const utc = (m, d) => Date.UTC(year, m - 1, d);
+  const at = (t) => { const d = new Date(t); return { m: d.getUTCMonth() + 1, d: d.getUTCDate(), wd: (d.getUTCDay() + 6) % 7 }; };
+  const FIRST = utc(1, 1), LAST = utc(12, 31), WEEK1 = FIRST - at(FIRST).wd * DAY;
+  const weekOf = (t) => Math.floor((t - WEEK1) / DAY / 7) + 1, weekStart = (n) => WEEK1 + (n - 1) * 7 * DAY;
+  const short = (t) => { const { d, m } = at(t); return `${d} ${MONTHS[m - 1].slice(0, 3)}`; };
+  return {
+    utc, at, FIRST, LAST, weekOf, weekStart, short, WEEKS: weekOf(LAST),
+    daysIn: (m) => at(utc(m + 1, 0)).d,
+    dayId: (t) => { const { m, d } = at(t); return `day-${two(m)}-${two(d)}`; },
+    weekMonth: (n) => at(Math.min(Math.max(weekStart(n) + 3 * DAY, FIRST), LAST)).m,
+    weekName: (n) => `Week ${n}: ${short(weekStart(n))} – ${short(weekStart(n) + 6 * DAY)}`,
+    dates: Array.from({ length: (LAST - FIRST) / DAY + 1 }, (_, i) => FIRST + i * DAY),
+  };
+}
+
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
 
 export class Sheet {
