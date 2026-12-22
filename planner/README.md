@@ -35,11 +35,12 @@ Rebuild after an edit with `node tools/build_planner_pages.mjs`.
 
 # Linked planners
 
-`books.json` lists whole-year planners. Each has a `cover` picture and a `file`, its `book.json`.
+`books.json` lists planners and journals; one without a `year` is undated. Each has a `cover` picture and a `file`, its `book.json`.
 `books/2027/` has 164 pages: a cover, the year, quarters, months, money and wellness trackers
 for every month, recipes, a watchlist, contacts and eight note papers. Tapping a tab or a button
 opens another page.
 
+- `pages` are in reading order, so a swipe left opens the next one and a swipe right the one before.
 - Open the page whose id is `start`. Download a page's picture (`file`) when it is first opened.
 - `links` are the tap areas of a page: go to the page whose id is `to`. `nav` holds the tabs that
   every page with `"nav": true` also has.
@@ -60,6 +61,9 @@ a to-do list for each day, and 12 note pages.
 
 `books/2027-everyday/` is a simple portrait planner (1500 x 2121) with 453 pages: cover, index, year,
 12 months, 53 weeks, a page for every day, and 10 blank and 10 lined note pages.
+
+`books/reflection/` is an undated open-book journal (2121 x 1500) with 25 pages: a cover, 12 spreads of
+four questions each, and 12 free spreads. Rebuild it with `node tools/build_reflection_book.mjs`.
 
 Make another year with `node tools/build_planner_book.mjs 2028`,
 `node tools/build_wellness_book.mjs 2028`, `node tools/build_life_book.mjs 2028` or

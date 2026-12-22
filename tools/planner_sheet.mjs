@@ -242,7 +242,7 @@ ${pages.map(row).join(',\n')}
   const listFile = join(ROOT, 'planner/books.json');
   const books = JSON.parse(readFileSync(listFile, 'utf8')).books.filter((b) => b.id !== info.id);
   books.push({ ...info, cover: `${folder}/cover.webp`, file, bytes: Buffer.byteLength(text), sha256: sha256(text) });
-  books.sort((a, b) => a.year - b.year || (a.id < b.id ? -1 : 1));
+  books.sort((a, b) => (a.year ?? 9999) - (b.year ?? 9999) || (a.id < b.id ? -1 : 1));
   writeFileSync(listFile, `{"version":1,"books":[\n${books.map(row).join(',\n')}\n]}\n`);
   console.log(`${pages.length} pages, ${drawn.size} pictures, ${layouts.size} layouts`);
 }
