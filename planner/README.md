@@ -57,5 +57,9 @@ challenge, 12 months, 53 weeks each with a skin routine, a page for every day, a
 plan and goals, a plan and a budget for each month, a plan and a meal page for each week, a plan and
 a to-do list for each day, and 12 note pages.
 
+`books/2027-everyday/` is a simple portrait planner (1500 x 2121) with 453 pages: cover, index, year,
+12 months, 53 weeks, a page for every day, and 10 blank and 10 lined note pages.
+
 Make another year with `node tools/build_planner_book.mjs 2028`,
-`node tools/build_wellness_book.mjs 2028` or `node tools/build_life_book.mjs 2028`.
+`node tools/build_wellness_book.mjs 2028`, `node tools/build_life_book.mjs 2028` or
+`node tools/build_everyday_book.mjs 2028`.

@@ -28,7 +28,6 @@ const MOON = 'M4 -16A16 16 0 1 0 15 9A14 14 0 0 1 4 -16Z';
 class Page extends Sheet {
   constructor({ top, month, note } = {}) {
     super({ font: 'Poppins', ink: INK, line: LINE, mark: MARK });
-    this.links = [];
     this.tint = month ? HUES[month - 1] : note ? HUES[note - 1] : PLAIN;
     [['index', 'INDEX', L], ['year', 'YEAR', L + 124]].forEach(([id, t, x]) => this.chip(x, 14, 116, t, top === id));
     range(12).forEach((n) => {
@@ -43,7 +42,6 @@ class Page extends Sheet {
       this.raw('</g>');
     });
   }
-  link(to, label, x, y, w, h) { this.links.push(box(to, label, x, y, w, h)); }
   chip(x, y, w, t, on) { this.rect(x, y, w, 36, on ? this.tint : '#fff', on ? INK : LINE, 18, 1.5); this.text(x + w / 2, y + 25, t, 17, { at: 'middle', weight: 600 }); }
   go(to, x, w, t) { this.chip(x, 14, w, t); this.link(to, t, x, 14, w, 36); }
   // Arrows are on every picture; only those with a page behind them can be tapped.
@@ -62,14 +60,6 @@ class Page extends Sheet {
     });
   }
   when(id, label, text, x = 1010) { this.field('text', id, label, x, 14, R - x, 36); this.values = { ...this.values, [id]: text }; }
-  panel(x, y, w, h, t, { at: side = 'middle', size = 19 } = {}) {
-    this.raw(`<path d="M${x} ${y + 36}V${y + 8}q0 -8 8 -8H${x + w - 8}q8 0 8 8V${y + 36}Z" fill="${this.tint}"/>`);
-    this.rect(x, y, w, h, 'none', LINE, 8, 1.8);
-    this.rule(x, y + 36, x + w, y + 36, 1.8);
-    this.text(side === 'middle' ? x + w / 2 : x + 14, y + 25, t, size, { at: side, weight: 600 });
-  }
-  note(id, t, x, y, w, h) { this.panel(x, y, w, h, t); this.area(id, t, x + 8, y + 40, w - 16, h - 46); }
-  todo(id, label, x, y, w, s = 26) { this.tick(`${id}-done`, `${label} done`, x, y - s - 3, s); this.write(id, label, x + s + 8, y, w - s - 8); }
   // Eight or so little shapes to colour in.
   row(id, label, d, n, x, y, step) {
     for (const i of range(n)) {

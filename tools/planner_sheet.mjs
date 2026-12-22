@@ -40,7 +40,7 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
 
 export class Sheet {
   constructor({ font, bg = '#fff', ink, line, mark }) {
-    Object.assign(this, { font, ink, line, mark, svg: [], fields: [] });
+    Object.assign(this, { font, ink, line, mark, svg: [], fields: [], links: [] });
     this.rect(0, 0, W, H, bg);
   }
   raw(s) { this.svg.push(s); }
@@ -112,6 +112,16 @@ export class Sheet {
       this.text(x + (i - 1) * step + s / 2, y + s / 2 + s * 0.17, i, s * 0.46, { at: 'middle' });
     }
   }
+  link(to, label, x, y, w, h) { this.links.push(box(to, label, x, y, w, h)); }
+  // A box with a title bar in the page's tint.
+  panel(x, y, w, h, t, { at: side = 'middle', size = 19 } = {}) {
+    this.raw(`<path d="M${x} ${y + 36}V${y + 8}q0 -8 8 -8H${x + w - 8}q8 0 8 8V${y + 36}Z" fill="${this.tint}"/>`);
+    this.rect(x, y, w, h, 'none', this.line, 8, 1.8);
+    this.rule(x, y + 36, x + w, y + 36, 1.8);
+    this.text(side === 'middle' ? x + w / 2 : x + 14, y + 25, t, size, { at: side, weight: 600 });
+  }
+  note(id, t, x, y, w, h) { this.panel(x, y, w, h, t); this.area(id, t, x + 8, y + 40, w - 16, h - 46); }
+  todo(id, label, x, y, w, s = 26, look) { this.tick(`${id}-done`, `${label} done`, x, y - s - 3, s, look); this.write(id, label, x + s + 8, y, w - s - 8); }
   target(x, y, r, color) {
     this.raw(`<g fill="none" stroke="${color}" stroke-width="${r / 9}" stroke-linecap="round"><circle cx="${x}" cy="${y}" r="${r}"/><circle cx="${x}" cy="${y}" r="${r * 0.6}"/><circle cx="${x}" cy="${y}" r="${r * 0.2}" fill="${color}"/><path d="M${x} ${y}L${x + r * 1.15} ${y - r * 1.15}m0 0v${-r * 0.35}m0 ${r * 0.35}h${r * 0.35}"/></g>`);
   }
