@@ -73,6 +73,10 @@ the week. Rebuild it with `node tools/build_daily_reflection_book.mjs`.
 pages about life, goals, lists and people, and for each month a plan, trackers, money and a page for every
 day (29 February included). Rebuild it with `node tools/build_balance_book.mjs`.
 
+`books/evening/` is an undated portrait journal (1500 x 2121) with 572 pages: a cover, a list of 30 evenings,
+and for each evening a checklist and 18 lined question pages. Rebuild it with
+`node tools/build_evening_book.mjs`.
+
 Make another year with `node tools/build_planner_book.mjs 2028`,
 `node tools/build_wellness_book.mjs 2028`, `node tools/build_life_book.mjs 2028` or
 `node tools/build_everyday_book.mjs 2028`.
