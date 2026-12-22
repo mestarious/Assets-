@@ -3,7 +3,7 @@
 // Usage: node tools/build_planner_book.mjs [year] [preview folder]
 // Needs the same packages as build_planner_pages.mjs. The preview folder gets every
 // page with its fields filled in and its links outlined, to check them by eye.
-import { box, DAYS, H, MONTHS, range, Sheet, two, W, writeBook } from './planner_sheet.mjs';
+import { box, DAYS, H, MONTHS, range, Sheet, two, W, WATER, writeBook } from './planner_sheet.mjs';
 
 const YEAR = Number(process.argv[2] ?? 2027);
 if (!Number.isInteger(YEAR) || YEAR < 2000 || YEAR > 2100) throw new Error('The year must be a whole number, like 2027');
@@ -280,7 +280,7 @@ const water = (m) => {
     for (const g of range(8)) {
       const gx = x + 64 + (g - 1) * 45;
       s.raw(`<path d="M${gx} ${y + 16}h34l-5 41h-24ZM${gx + 2} ${y + 25}h30" fill="none" stroke="#5C93A8" stroke-width="2" stroke-linejoin="round"/>`);
-      s.field('rate', `day-${d}-${g}`, `Day ${d}, glass ${g}`, gx, y + 15, 34, 43, { group: `day-${d}`, value: g });
+      s.field('rate', `day-${d}-${g}`, `Day ${d}, glass ${g}`, gx, y + 15, 34, 43, { group: `day-${d}`, value: g, tint: WATER });
     }
   }
   s.labelled('best', 'Best day', 490, 605, top + 15 * rh + 52, R - 10);

@@ -1,6 +1,6 @@
 // The drawing kit shared by the build_*.mjs planner scripts.
 import { createHash } from 'node:crypto';
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { copyFileSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -35,6 +35,10 @@ export function calendar(year) {
     dates: Array.from({ length: (LAST - FIRST) / DAY + 1 }, (_, i) => FIRST + i * DAY),
   };
 }
+
+// The colours a face, star, drop or heart turns when tapped. Anything else turns the page's mark colour.
+const FACE = ['#7DCB72', '#BBDD5F', '#FFD84A', '#FFAE57', '#F47C7C'];
+export const GOLD = '#FFD23F', WATER = '#7CC4F2', LOVE = '#F58CA4';
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
 
@@ -92,7 +96,7 @@ export class Sheet {
     ][mood];
     this.raw(`<g fill="none" stroke="${this.ink}" stroke-width="${2.4 * k}" stroke-linecap="round" stroke-linejoin="round"><circle cx="${X}" cy="${Y}" r="${c - 2}"/><path d="${mouth}"/></g><g fill="${this.ink}"><circle cx="${X - 9 * k}" cy="${Y - 6 * k}" r="${3 * k}"/><circle cx="${X + 9 * k}" cy="${Y - 6 * k}" r="${3 * k}"/></g>`);
     const label = ['Great', 'Good', 'Okay', 'Low', 'Awful'][mood];
-    this.field('pick', `${id}-${mood + 1}`, label, x, y, s, s, { group: id, value: mood + 1 });
+    this.field('pick', `${id}-${mood + 1}`, label, x, y, s, s, { group: id, value: mood + 1, tint: FACE[mood] });
   }
   faces(id, x, y, step = 68, s = 54) { for (const m of range(5)) this.face(id, x + (m - 1) * step, y, m - 1, s); }
   stars(id, label, x, y, step = 64, s = 50) {
@@ -103,7 +107,7 @@ export class Sheet {
         return `${(cx + r * Math.cos(a)).toFixed(1)},${(cy + r * Math.sin(a)).toFixed(1)}`;
       });
       this.raw(`<polygon points="${pts.join(' ')}" fill="none" stroke="${this.line}" stroke-width="2" stroke-linejoin="round"/>`);
-      this.field('rate', `${id}-${n}`, `${label} ${n}`, x + (n - 1) * step, y, s, s, { group: id, value: n });
+      this.field('rate', `${id}-${n}`, `${label} ${n}`, x + (n - 1) * step, y, s, s, { group: id, value: n, tint: GOLD });
     }
   }
   numbers(id, label, x, y, n, step, s) {
@@ -142,11 +146,23 @@ export function check(id, fields) {
 }
 
 const FONTS = { Poppins: ['poppins', 400, 600, 700], 'Patrick Hand': ['patrick-hand', 400], Oswald: ['oswald', 400, 600, 700], Nunito: ['nunito', 400, 600, 700], 'Playfair Display': ['playfair-display', 400, 700, '400i'], 'Great Vibes': ['great-vibes', 400] };
-const css = Object.entries(FONTS).flatMap(([name, [pkg, ...weights]]) => weights.map((w) => {
-  const italic = String(w).endsWith('i'), n = parseInt(w, 10);
-  const file = require.resolve(`@fontsource/${pkg}/files/${pkg}-latin-${n}-${italic ? 'italic' : 'normal'}.woff2`);
-  return `@font-face{font-family:"${name}";font-weight:${n};font-style:${italic ? 'italic' : 'normal'};src:url(data:font/woff2;base64,${readFileSync(file).toString('base64')})}`;
-})).join('');
+const FILES = Object.entries(FONTS).flatMap(([family, [pkg, ...weights]]) => weights.map((w) => {
+  const style = String(w).endsWith('i') ? 'italic' : 'normal', weight = parseInt(w, 10);
+  return { family, weight, style, pkg, from: require.resolve(`@fontsource/${pkg}/files/${pkg}-latin-${weight}-${style}.woff2`) };
+}));
+const css = FILES.map((f) => `@font-face{font-family:"${f.family}";font-weight:${f.weight};font-style:${f.style};src:url(data:font/woff2;base64,${readFileSync(f.from).toString('base64')})}`).join('');
+
+// The fonts apps need to show a printed word that was changed.
+export function saveFonts() {
+  mkdirSync(join(ROOT, 'planner/fonts'), { recursive: true });
+  const fonts = FILES.map(({ family, weight, style, pkg, from }) => {
+    const file = `planner/fonts/${pkg}-${weight}${style === 'italic' ? '-italic' : ''}.woff2`, bytes = readFileSync(from);
+    writeFileSync(join(ROOT, file), bytes);
+    copyFileSync(join(dirname(from), '../LICENSE'), join(ROOT, `planner/fonts/${pkg}-LICENSE`));
+    return { family, weight, style, file, bytes: bytes.length, sha256: sha256(bytes) };
+  });
+  writeFileSync(join(ROOT, 'planner/fonts.json'), `{"version":1,"fonts":[\n${fonts.map((f) => JSON.stringify(f)).join(',\n')}\n]}\n`);
+}
 
 // What a filled-in page looks like, drawn only from its fields.
 export const filled = (f, s) => {
@@ -162,6 +178,85 @@ export const filled = (f, s) => {
 export const sha256 = (bytes) => createHash('sha256').update(bytes).digest('hex');
 export const rounded = (f) => Object.fromEntries(Object.entries(f).map(([k, v]) => [k, typeof v === 'number' ? +v.toFixed(5) : v]));
 
+// Runs in the browser: finds the printed words and pictures people can change, then hides those words.
+// taps are the boxes of the page's fields and links, in page units.
+function findPrinted({ taps, W, H }) {
+  const svg = document.querySelector('svg');
+  const cross = (a, b) => Math.max(0, Math.min(a.x + a.w, b.x + b.w) - Math.max(a.x, b.x)) * Math.max(0, Math.min(a.y + a.h, b.y + b.h) - Math.max(a.y, b.y));
+  const holds = (a, b) => b.x + b.w / 2 > a.x && b.x + b.w / 2 < a.x + a.w && b.y + b.h / 2 > a.y && b.y + b.h / 2 < a.y + a.h;
+  const boxOf = (el) => { const r = el.getBoundingClientRect(); const x = Math.max(0, r.x - 3), y = Math.max(0, r.y - 3); return { x, y, w: Math.min(W, r.right + 3) - x, h: Math.min(H, r.bottom + 3) - y }; };
+  const area = (b) => Math.max(0, b.w) * Math.max(0, b.h);
+  const seen = {};
+
+  const words = [...svg.querySelectorAll('text')].flatMap((el) => {
+    const upright = boxOf(el), text = el.textContent.trim();
+    // Words inside a circle, a writing box or a link belong to it.
+    if (!text || area(upright) < 20 || taps.some((t) => holds(t, upright))) return [];
+    const b = el.getBBox(), m = el.getScreenCTM(), k = Math.hypot(m.a, m.b), look = getComputedStyle(el.querySelector('tspan') ?? el), base = getComputedStyle(el);
+    const w = b.width * k, h = b.height * k, cx = m.a * (b.x + b.width / 2) + m.c * (b.y + b.height / 2) + m.e, cy = m.b * (b.x + b.width / 2) + m.d * (b.y + b.height / 2) + m.f;
+    const rot = Math.round(Math.atan2(m.b, m.a) * 180 / Math.PI), n = seen[text] = (seen[text] ?? 0) + 1, gap = parseFloat(base.letterSpacing) || 0;
+    el.style.visibility = 'hidden';
+    return [{
+      id: `word:${text}${n > 1 ? `#${n}` : ''}`, text, x: cx - w / 2, y: cy - h / 2, w, h, size: parseFloat(base.fontSize) * k,
+      font: base.fontFamily.replace(/"/g, ''), weight: +look.fontWeight, color: look.fill, align: base.textAnchor,
+      ...(base.fontStyle === 'italic' && { italic: true }), ...(gap && { gap: gap * k }), ...(rot && { rot }),
+    }];
+  });
+  // How much wider a word may grow before it meets something else.
+  for (const a of words) {
+    const near = [...taps, ...words.filter((b) => b !== a)].filter((b) => b.y < a.y + a.h * 0.8 && b.y + b.h > a.y + a.h * 0.2);
+    const left = a.x - Math.max(12, ...near.filter((b) => b.x < a.x).map((b) => b.x + b.w)), right = Math.min(W - 12, ...near.filter((b) => b.x > a.x).map((b) => b.x)) - a.x - a.w;
+    const free = a.align === 'middle' ? 2 * Math.min(left, right) : a.align === 'end' ? left : right;
+    a.room = a.rot ? 0 : Math.max(0, Math.min(free - 6, a.w * 3));
+  }
+
+  // Separate drawings: shapes with curves, but not a face or star to tap, nor the shape behind a title.
+  // A group spread over the page, or over places to write, is only a list of drawings.
+  const spread = (el) => { const b = boxOf(el); return area(b) > W * H / 5 || taps.some((t) => cross(t, b)); };
+  const parts = (el) => (el.tagName === 'g' && !el.hasAttribute('transform') && spread(el) ? [...el.children].flatMap(parts) : [el]);
+  let pics = [...svg.children].flatMap(parts).flatMap((el) => {
+    const whole = ['g', 'image'].includes(el.tagName);
+    const drawn = whole ? !el.querySelector('text') : ['circle', 'ellipse', 'polygon'].includes(el.tagName) || (el.tagName === 'path' && /[cqasz]/i.test(el.getAttribute('d')));
+    if (!drawn) return [];
+    const b = boxOf(el);
+    if (area(b) <= 0 || taps.some((t) => cross(t, b) > area(b) / 2) || (!whole && words.some((w) => holds(b, w)))) return [];
+    return [b];
+  });
+  for (let again = true; again;) {
+    again = false;
+    for (let i = 0; i < pics.length && !again; i++) for (let j = i + 1; j < pics.length && !again; j++) {
+      const a = pics[i], b = pics[j];
+      if (!cross(a, b)) continue;
+      const x = Math.min(a.x, b.x), y = Math.min(a.y, b.y), u = { x, y, w: Math.max(a.x + a.w, b.x + b.w) - x, h: Math.max(a.y + a.h, b.y + b.h) - y };
+      if (taps.some((t) => cross(t, u) > cross(t, a) + cross(t, b) + 1)) continue;
+      pics[i] = u; pics.splice(j, 1); again = true;
+    }
+  }
+  const pictures = [];
+  for (const was of pics.sort((a, b) => area(b) - area(a))) {
+    let b = was;
+    // A new photo must not cover a place to write or another photo, so cut off the smallest side that does.
+    for (const t of [...taps, ...pictures]) if (area(b) && cross(t, b)) {
+      const right = b.x + b.w, low = b.y + b.h, size = (c) => (Math.min(c.w, c.h) > 0 ? area(c) : 0);
+      b = [{ ...b, w: t.x - b.x }, { ...b, h: t.y - b.y }, { ...b, x: t.x + t.w, w: right - t.x - t.w }, { ...b, y: t.y + t.h, h: low - t.y - t.h }].sort((p, q) => size(q) - size(p))[0];
+    }
+    if (Math.min(b.w, b.h) >= 34 && Math.max(b.w / b.h, b.h / b.w) < 10 && area(b) >= area(was) * 0.45) pictures.push({ ...b, id: `picture:${Math.round(b.x)}-${Math.round(b.y)}` });
+  }
+
+  // The outline of what is tapped in each group of faces, stars or circles, in percent of its box.
+  const looks = {}, shapes = [...svg.querySelectorAll('circle,ellipse,polygon,path,rect')].map((el) => ({ el, b: boxOf(el) }));
+  for (const f of taps) if (f.group && !f.rot && !looks[f.group]) {
+    const fit = shapes.filter(({ b }) => holds(f, b) && area(b) > area(f) * 0.35 && area(b) < area(f) * 1.9).sort((p, q) => area(q.b) - area(p.b))[0]?.el;
+    if (!fit) continue;
+    const m = fit.getScreenCTM(), long = fit.getTotalLength();
+    looks[f.group] = Array.from({ length: 40 }, (_, i) => {
+      const p = fit.getPointAtLength(long * i / 40).matrixTransform(m);
+      return `${Math.round((p.x - f.x) / f.w * 100)}% ${Math.round((p.y - f.y) / f.h * 100)}%`;
+    }).join(',');
+  }
+  return { words, pictures, looks };
+}
+
 // Opens a browser; shot(svg) gives the page as WebP bytes. Up to `tabs` shots run at once.
 export async function openStudio(tabs = 4) {
   const browser = await chromium.launch();
@@ -172,10 +267,11 @@ export async function openStudio(tabs = 4) {
     return tab;
   }));
   const waiting = [];
-  const shot = async (body) => {
+  const shot = async (body, prepare) => {
     const tab = free.pop() ?? await new Promise((give) => waiting.push(give));
     await tab.evaluate((svg) => { document.querySelector('svg').innerHTML = svg; }, body);
     await tab.evaluate(() => Promise.all([...document.querySelectorAll('image')].map((i) => i.decode())));
+    await prepare?.(tab);
     const png = (await tab.screenshot()).toString('base64');
     const url = await tab.evaluate(async (data) => {
       const img = new Image();
@@ -189,9 +285,19 @@ export async function openStudio(tabs = 4) {
     if (next) next(tab); else free.push(tab);
     return Buffer.from(url.split(',')[1], 'base64');
   };
-  return { shot, close: () => browser.close() };
+  // The same page without its words, saved next to it, with what can be changed on it.
+  const printed = async (body, taps, file) => {
+    let found;
+    const image = await shot(body, async (tab) => { found = await tab.evaluate(findPrinted, { taps: taps.map((t) => ({ ...t, x: t.x * W, y: t.y * H, w: t.w * W, h: t.h * H })), W, H }); });
+    writeFileSync(join(ROOT, file), image);
+    const part = ({ x, y, w, h, size, gap, room, ...rest }) => rounded({ ...rest, x: x / W, y: y / H, w: w / W, h: h / H, ...(size && { size: size / H, room: room / W }), ...(gap && { gap: gap / H }) });
+    return { blank: { file, bytes: image.length, sha256: sha256(image) }, words: found.words.map(part), pictures: found.pictures.map(part), looks: found.looks };
+  };
+  return { shot, printed, close: () => browser.close() };
 }
 
+// A link this big (a cover, say) lies under the words and pictures people can change; apps show an Open button for it.
+const BIG = 0.1;
 export const box = (to, label, x, y, w, h) => ({ to, label, x: x / W, y: y / H, w: w / W, h: h / H });
 
 // Draws a linked planner into planner/books/<folder> and lists it in planner/books.json.
@@ -202,7 +308,7 @@ export async function writeBook({ folder: name, info, ink, mark, nav, plan, prev
   if (preview) mkdirSync(preview, { recursive: true });
   const ids = new Set(plan.map(([id]) => id));
   if (ids.size !== plan.length) throw new Error('two pages have the same id');
-  const { shot, close } = await openStudio();
+  const { shot, printed, close } = await openStudio();
   const drawn = new Map(), layouts = new Map(), previews = [];
   const outline = (l) => `<rect x="${l.x * W}" y="${l.y * H}" width="${l.w * W}" height="${l.h * H}" fill="none" stroke="#1565FF" stroke-width="3"/>`;
   const sheets = plan.map(([id, title, draw, art = id]) => {
@@ -215,7 +321,7 @@ export async function writeBook({ folder: name, info, ink, mark, nav, plan, prev
       drawn.set(art, { svg, picture: shot(svg).then((image) => {
         writeFileSync(join(ROOT, folder, `${art}.webp`), image);
         return { file: `${folder}/${art}.webp`, bytes: image.length, sha256: sha256(image) };
-      }) });
+      }), print: printed(svg, [...s.fields, ...taps.filter((l) => l.w * l.h < BIG)], `${folder}/${art}-blank.webp`) });
       if (preview) previews.push(shot(svg + s.fields.map((f) => filled(f, s)).join('') + taps.map(outline).join('')).then((image) => writeFileSync(join(preview, `${art}.webp`), image)));
     } else if (drawn.get(art).svg !== svg) throw new Error(`${id} does not look like the other ${art} pages`);
     const fields = JSON.stringify(s.fields.map(rounded));
@@ -223,7 +329,8 @@ export async function writeBook({ folder: name, info, ink, mark, nav, plan, prev
     return { id, title, art, nav: hasNav, layout: layouts.get(fields), links: s.links.map(rounded), ...(s.values && { values: s.values }) };
   });
   if (new Set(layouts.values()).size !== layouts.size) throw new Error('two layouts have the same name');
-  const pages = await Promise.all(sheets.map(async ({ id, title, art, ...rest }) => ({ id, title, ...await drawn.get(art).picture, ...rest })));
+  const pages = await Promise.all(sheets.map(async ({ id, title, art, ...rest }) => ({ id, title, ...await drawn.get(art).picture, print: art, ...rest })));
+  const prints = await Promise.all([...drawn].map(async ([art, d]) => `${JSON.stringify(art)}:${JSON.stringify(await d.print)}`));
   await Promise.all(previews);
   await close();
 
@@ -232,6 +339,9 @@ export async function writeBook({ folder: name, info, ink, mark, nav, plan, prev
 "nav":${row(nav.map(rounded))},
 "layouts":{
 ${[...layouts].map(([fields, key]) => `${row(key)}:${fields}`).join(',\n')}
+},
+"prints":{
+${prints.join(',\n')}
 },
 "pages":[
 ${pages.map(row).join(',\n')}

@@ -1,0 +1,16 @@
+{"version":1,"fonts":[
+{"family":"Poppins","weight":400,"style":"normal","file":"planner/fonts/poppins-400.woff2","bytes":7884,"sha256":"7d93459d86585bfcdbb7e0376056226adb25821ee54b96236fe2123e9560929f"},
+{"family":"Poppins","weight":600,"style":"normal","file":"planner/fonts/poppins-600.woff2","bytes":8000,"sha256":"f4e80d9dfd374d02989b87a27b5ed4cb78fbb177c27f1478e9a8b0afb7513149"},
+{"family":"Poppins","weight":700,"style":"normal","file":"planner/fonts/poppins-700.woff2","bytes":7816,"sha256":"9338e65fc077355c7a87ae0d64cc101e23b9bf8ad78ae65f0f319c857311b526"},
+{"family":"Patrick Hand","weight":400,"style":"normal","file":"planner/fonts/patrick-hand-400.woff2","bytes":23944,"sha256":"ac5bc9033b2572bf84d39f7150c1634e37ed16e8dbee632d6d0bceac0bbf0199"},
+{"family":"Oswald","weight":400,"style":"normal","file":"planner/fonts/oswald-400.woff2","bytes":12248,"sha256":"e902b779e43944c300cf8ae5e4a1affa68cb8a823fd263dd2f479c4cdfbd213c"},
+{"family":"Oswald","weight":600,"style":"normal","file":"planner/fonts/oswald-600.woff2","bytes":12740,"sha256":"f6cb541f4d9794b86145c9c3e7d778ffb78c92f8180c577e245238991503da6f"},
+{"family":"Oswald","weight":700,"style":"normal","file":"planner/fonts/oswald-700.woff2","bytes":12672,"sha256":"aae665c75af89ea7cb7d8ccc8b0911ea72267442ebcd84f6e3efa041ad3b3c16"},
+{"family":"Nunito","weight":400,"style":"normal","file":"planner/fonts/nunito-400.woff2","bytes":16316,"sha256":"a5906e15ceb68f73d3b2c2076b4057c3f6ed401186d56283b45ce12944ca0735"},
+{"family":"Nunito","weight":600,"style":"normal","file":"planner/fonts/nunito-600.woff2","bytes":16556,"sha256":"45f437de32ff5973eb5616b43c1308bf9fe897442f3d78a603c4cd0a06d66573"},
+{"family":"Nunito","weight":700,"style":"normal","file":"planner/fonts/nunito-700.woff2","bytes":16228,"sha256":"fa89300b9bbb3bd0f60d6991aa055965d98e2ccca27bf8688fe0c39cdc796846"},
+{"family":"Playfair Display","weight":400,"style":"normal","file":"planner/fonts/playfair-display-400.woff2","bytes":21856,"sha256":"1fe9ad5d8b2ebd8ecb8fbd05bed1e3fdfa52dae3f1a04e1c219918442fe9394d"},
+{"family":"Playfair Display","weight":700,"style":"normal","file":"planner/fonts/playfair-display-700.woff2","bytes":23224,"sha256":"28453852ea165c47b5a941be00e418402e1407002ed87507f062a1e316328fe6"},
+{"family":"Playfair Display","weight":400,"style":"italic","file":"planner/fonts/playfair-display-400-italic.woff2","bytes":21884,"sha256":"eabce94d4a69e439cd050755c31f9894ac8a78f93e58b063c6c01f370474e1de"},
+{"family":"Great Vibes","weight":400,"style":"normal","file":"planner/fonts/great-vibes-400.woff2","bytes":42800,"sha256":"c59dc73d29daf142ef2431f455d21464172374aa750d793a79d608735db2d856"}
+]}

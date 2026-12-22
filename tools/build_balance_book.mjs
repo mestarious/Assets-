@@ -2,7 +2,7 @@
 //
 // Usage: node tools/build_balance_book.mjs [preview folder]
 // Needs the same packages as build_planner_pages.mjs.
-import { box, H, MONTHS, range, setPage, Sheet, two, W, writeBook } from './planner_sheet.mjs';
+import { box, H, LOVE, MONTHS, range, setPage, Sheet, two, W, writeBook } from './planner_sheet.mjs';
 
 setPage(1414, 1000); // an open book, two pages side by side
 
@@ -257,7 +257,7 @@ function dayPage(m, d) {
   for (const n of range(5)) {
     const x = 456 + (n - 1) * 42;
     s.round(`rate-work-${n}`, `Work ${n}`, x, 776, 36, { type: 'rate', group: 'rate-work', value: n });
-    s.raw(`<path transform="translate(${x + 18} 856) scale(1.300)" d="${HEART}" fill="none" stroke="${LINE}" stroke-width="1.600"/>`); s.field('rate', `rate-family-${n}`, `Family ${n}`, x, 838, 36, 36, { group: 'rate-family', value: n });
+    s.raw(`<path transform="translate(${x + 18} 856) scale(1.300)" d="${HEART}" fill="none" stroke="${LINE}" stroke-width="1.600"/>`); s.field('rate', `rate-family-${n}`, `Family ${n}`, x, 838, 36, 36, { group: 'rate-family', value: n, tint: LOVE });
   }
   s.stars('rate-self', 'Myself', 456, 900, 42, 36);
   s.rect(750, 164, 580, 180, MINT); s.head(766, 194, 'I am grateful for'); s.area('grateful', 'I am grateful for', 760, 204, 560, 134);

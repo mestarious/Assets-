@@ -6,7 +6,7 @@
 // The preview folder gets each page filled in from its own fields, to check them by eye.
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { check, DAYS, filled, H, LONG, openStudio, range, ROOT, rounded, SCALE, sha256, Sheet, two, W } from './planner_sheet.mjs';
+import { check, DAYS, filled, GOLD, H, LONG, LOVE, openStudio, range, ROOT, rounded, saveFonts, SCALE, sha256, Sheet, two, W, WATER } from './planner_sheet.mjs';
 
 const ALL = ['discipline360', 'mydiary', 'planning360'];
 // A leafy stem growing up from (x, y).
@@ -19,6 +19,13 @@ const weekdays = (s, x, y, step, size) => DAYS.forEach((d, i) => {
   s.tick(`weekday-${i + 1}`, d, x + i * step, y, size, { round: true, type: 'pick', group: 'weekday', value: i + 1, fill: '#fff' });
   s.text(x + i * step + size / 2, y + size * 0.67, d[0], size * 0.47, { at: 'middle' });
 });
+
+const nums = (n) => range(n).map(String);
+// One written line on a dashed rule at y.
+const dashed = (s, id, label, x, y, w) => {
+  s.raw(`<path d="M${x} ${y}H${x + w}" stroke="${s.line}" stroke-width="2" stroke-dasharray="7 5"/>`);
+  s.field('text', id, label, x, y - 38, w, 37);
+};
 
 const PAGES = [
   {
@@ -403,7 +410,7 @@ const PAGES = [
       for (const i of range(8)) {
         const x = 155 + (i - 1) * 42;
         s.raw(`<path d="M${x} 1200h32l-5 38h-22Z" fill="none" stroke="#2F8F83" stroke-width="2.5" stroke-linejoin="round"/>`);
-        s.field('rate', `water-${i}`, `Glass ${i}`, x, 1198, 34, 42, { group: 'water', value: i });
+        s.field('rate', `water-${i}`, `Glass ${i}`, x, 1198, 34, 42, { group: 'water', value: i, tint: WATER });
       }
       bar(1140, 'NOTES'); s.ruled('notes', 'Notes', 515, 1190, 425, 4, 42);
       s.text(60, 1300, 'One line about today', 22, { weight: 600 }); s.write('line', 'One line about today', 60, 1358, 425);
@@ -627,7 +634,7 @@ const PAGES = [
       for (const n of range(10)) {
         const x = 176 + (n - 1) * 76, y = 911;
         drop(s, x, y);
-        s.field('rate', `water-${n}`, `Water ${n}`, x, y, 42, 42, { group: 'water', value: n });
+        s.field('rate', `water-${n}`, `Water ${n}`, x, y, 42, 42, { group: 'water', value: n, tint: WATER });
       }
       const x4 = (i) => 60 + i * 224, w4 = 208;
       ['Breakfast', 'Lunch', 'Dinner', 'Snacks'].forEach((t, i) => { s.tint = [peach, sage, sky, butter][i]; s.note(t.toLowerCase(), t, x4(i), 970, w4, 94); });
@@ -644,7 +651,7 @@ const PAGES = [
       for (const n of range(5)) {
         const x = x4(3) + 9 + (n - 1) * 39, y = 1353;
         s.raw(`<path d="M${x + 16} ${y + 28}C${x - 8} ${y + 11} ${x + 7} ${y - 3} ${x + 16} ${y + 9}C${x + 25} ${y - 3} ${x + 40} ${y + 11} ${x + 16} ${y + 28}Z" fill="none" stroke="${s.line}" stroke-width="2"/>`);
-        s.field('rate', `health-${n}`, `Health ${n}`, x, y, 32, 32, { group: 'health', value: n });
+        s.field('rate', `health-${n}`, `Health ${n}`, x, y, 32, 32, { group: 'health', value: n, tint: LOVE });
       }
       return s;
     },
@@ -956,7 +963,7 @@ const PAGES = [
       s.rule(b + 10, 728, b + 486);
       s.text(b + 14, 756, 'Snacks', 21, { weight: 700 }); s.area('snacks', 'Snacks', b + 8, 762, 226, 70);
       s.text(c + 6, 756, 'Water', 21, { weight: 700 });
-      for (const n of range(7)) { const x = c + 2 + (n - 1) * 34; drop(s, x, 776, 0.78); s.field('rate', `water-${n}`, `Water ${n}`, x, 776, 33, 33, { group: 'water', value: n }); }
+      for (const n of range(7)) { const x = c + 2 + (n - 1) * 34; drop(s, x, 776, 0.78); s.field('rate', `water-${n}`, `Water ${n}`, x, 776, 33, 33, { group: 'water', value: n, tint: WATER }); }
       list('schedule', 'Schedule', a, 850, 8, lilac); list('clean', 'Clean', b, 850, 4, blue); list('buy', 'Buy', c, 850, 4, rose);
       s.rect(b, 1094, 496, 172, butter);
       s.text(b + 14, 1122, 'Notes', 21, { weight: 700 }); s.ruled('notes', 'Notes', b + 14, 1126, 468, 3, 44);
@@ -994,7 +1001,7 @@ const PAGES = [
         for (const n of range(8)) {
           const x = 520 + (n - 1) * 53;
           s.raw(`<path transform="translate(${x} ${y + 14})" d="${d}" fill="#fff" stroke="${s.line}" stroke-width="2.4" stroke-linejoin="round"/>`);
-          s.field('rate', `${id}-${n}`, `${t} ${n}`, x, y + 14, 46, 46, { group: id, value: n });
+          s.field('rate', `${id}-${n}`, `${t} ${n}`, x, y + 14, 46, 46, { group: id, value: n, tint: id === 'water' ? WATER : GOLD });
           s.text(x + 23, y + 82, n, 19, { at: 'middle' });
         }
       };
@@ -1194,6 +1201,254 @@ const PAGES = [
       ['text', 'Habit details', '', range(18).map(String), ['Habit', 'Time', 'Streak']],
     ],
   },
+  {
+    id: 'priority-day', name: 'Daily Priority Planner', category: 'Planner Essentials', apps: ALL,
+    blurb: 'Ten jobs with time and priority, mood, energy and tomorrow',
+    draw() {
+      const s = new Sheet({ font: 'Patrick Hand', bg: '#FFFEFB', ink: '#2E2A33', line: '#8D8691', mark: '#D9825B' });
+      const [PEACH, LILAC, CREAM, SAND] = ['#FBE6DA', '#ECE8F6', '#FCF4DA', '#F3EDE4'];
+      const head = (x, y, t) => s.text(x, y, t, 32, { at: 'middle' });
+      s.raw('<path d="M90 58Q480 22 912 52Q936 92 908 128Q500 150 98 132Q66 92 90 58Z" fill="#FBEDB5"/>'); s.text(500, 116, 'DAILY PRIORITY PLANNER', 80, { at: 'middle' });
+      s.text(310, 190, 'Date', 32); s.rect(380, 156, 320, 46, LILAC, 'none', 10); s.field('date', 'date', 'Date', 388, 160, 304, 38);
+      for (const [x, w, t, c] of [[40, 460, 'To do', PEACH], [514, 226, 'Time to finish', LILAC], [754, 206, 'Priority (1–10)', PEACH]]) { s.rect(x, 218, w, 548, c, 'none', 14); head(x + w / 2, 256, t); }
+      for (const i of range(10)) {
+        const y = 308 + (i - 1) * 49;
+        s.text(58, y - 6, `${i}.`, 28); s.write(`todo-${i}`, `To do ${i}`, 98, y, 384); s.write(`time-${i}`, `To do ${i}: time`, 530, y, 194); s.write(`priority-${i}`, `To do ${i}: priority`, 770, y, 174);
+      }
+      s.rect(40, 782, 920, 218, SAND, 'none', 14); head(500, 818, 'Notes'); s.ruled('notes', 'Notes', 60, 826, 880, 4, 41);
+      s.rect(40, 1016, 446, 156, CREAM, 'none', 14); head(263, 1052, "Today's mood"); s.faces('mood', 66, 1078, 82, 66);
+      s.rect(40, 1188, 446, 190, PEACH, 'none', 14); head(263, 1226, 'How much energy I had');
+      for (const i of range(10)) { const x = 58 + (i - 1) * 41.5; s.raw(`<path transform="translate(${x} 1248)" d="M24 2L6 32H18L11 60L34 25H21L30 2Z" fill="#FFFEFB" stroke="${s.ink}" stroke-width="2" stroke-linejoin="round"/>`); s.field('rate', `energy-${i}`, `Energy ${i * 10}%`, x, 1246, 39, 64, { group: 'energy', value: i, tint: GOLD }); }
+      ['0%', '25%', '50%', '75%', '100%'].forEach((t, i) => s.text(76 + i * 93, 1350, t, 24, { at: 'middle' }));
+      s.rect(502, 1016, 458, 236, CREAM, 'none', 14); head(731, 1052, 'For tomorrow'); for (const i of range(4)) { s.text(520, 1096 + (i - 1) * 46, `${i}.`, 28); s.write(`tomorrow-${i}`, `For tomorrow ${i}`, 558, 1102 + (i - 1) * 46, 384); }
+      s.rect(502, 1268, 458, 110, LILAC, 'none', 14); s.field('area', 'words', 'My words for today', 530, 1276, 410, 96, { lineHeight: 48 / H }); s.values = { words: 'One thing at a time.\nSmall steps count.' };
+      return s;
+    },
+    blocks: [
+      ['text', 'To do', '', nums(10), ['Job', 'Time', 'Priority 1–10']], ['h', 'Notes'], ['t'], ['tick', "Today's mood", '', ['Today'], ['😄', '🙂', '😐', '😔', '😣']],
+      ['tick', 'Energy', '', ['Today'], ['0%', '25%', '50%', '75%', '100%']], ['h', 'For tomorrow'], ['c'], ['c'], ['c'], ['c'],
+    ],
+  },
+  {
+    id: 'task-steps', name: 'Break It Down', category: 'Planning & Organization', apps: ALL,
+    blurb: 'One big task split into three steps, with progress',
+    draw() {
+      const s = new Sheet({ font: 'Poppins', ink: '#26222A', line: '#8C8490', mark: '#C2558F' });
+      const pink = '#F1BEDD', pale = '#FAE3F0';
+      const tag = (x, y, w, t) => s.bar(x, y, w, 40, t, pink, { size: 21 });
+      s.text(40, 108, 'BREAK IT DOWN', 74, { weight: 700 }); s.text(40, 168, 'One big task, three small steps', 25); s.labelled('date', 'Date', 600, 676, 172, 960, { type: 'date' });
+      s.rect(40, 214, 920, 150, 'none', s.line); tag(280, 194, 440, 'THE TASK'); s.field('area', 'task', 'The task', 52, 240, 896, 118, { lineHeight: 56 / H });
+      for (const c of range(3)) {
+        const x = 40 + (c - 1) * 313;
+        s.rect(x, 388, 294, 488, 'none', s.line); s.rect(x, 388, 294, 48, pink, s.line); s.text(x + 170, 420, `STEP ${c}`, 22, { weight: 600, at: 'middle' }); s.raw(`<path d="M${x + 14} 412l7 8l13 -16" fill="none" stroke="${s.ink}" stroke-width="3.500"/>`); s.rule(x + 48, 388, x + 48, 876);
+        for (const i of range(10)) { const y = 436 + (i - 1) * 44; if (i > 1) s.rule(x, y, x + 294, y, 1.6); s.field('tick', `step-${c}-${i}-done`, `Step ${c}, part ${i} done`, x + 6, y + 4, 36, 36); s.field('text', `step-${c}-${i}`, `Step ${c}, part ${i}`, x + 52, y + 3, 238, 38); }
+      }
+      for (const [x, id, t] of [[40, 'priority', 'WHY IT MATTERS'], [510, 'needs', 'WHAT I NEED TO FINISH']]) { s.rect(x, 922, 450, 184, 'none', s.line); tag(x + 65, 902, 320, t); s.area(id, t[0] + t.slice(1).toLowerCase(), x + 10, 948, 430, 152); }
+      s.bar(40, 1130, 260, 56, 'PROGRESS', '#fff', { size: 22, stroke: s.line });
+      for (const i of range(10)) { const x = 324 + (i - 1) * 64.5; s.tick(`progress-${i}`, `Progress ${i * 10}%`, x, 1131, 54, { round: true, type: 'rate', group: 'progress', value: i, fill: pale }); s.text(x + 27, 1165, i * 10, 18, { at: 'middle' }); }
+      s.rect(40, 1210, 920, 164, pale, s.line); s.rect(40, 1210, 130, 164, pink, s.line); s.text(105, 1300, 'NOTES', 22, { weight: 600, at: 'middle' }); s.area('notes', 'Notes', 182, 1216, 770, 152);
+      return s;
+    },
+    blocks: [['h', 'The task'], ['t'], ...[1, 2, 3].flatMap((n) => [['h', `Step ${n}`], ['c'], ['c'], ['c'], ['c'], ['c']]), ['h', 'Why it matters'], ['t'], ['h', 'What I need to finish'], ['t'], ['tick', 'Progress', '', ['Done'], ['20%', '40%', '60%', '80%', '100%']], ['h', 'Notes'], ['t']],
+  },
+  {
+    id: 'mom-tasks', name: 'Priority Tasks for Moms', category: 'Planning & Organization', apps: ALL,
+    blurb: 'Nineteen tasks with a due date, for busy moms',
+    draw() {
+      const s = new Sheet({ font: 'Poppins', ink: '#3A2A2C', line: '#A08A88', mark: '#D9705F' });
+      s.rect(0, 0, 1000, 206, '#F8C3B8'); s.rect(0, 1390, 1000, 24, '#F8C3B8');
+      s.text(48, 94, 'Priority Tasks', 60, { weight: 600 }); s.bar(48, 120, 220, 54, 'For Moms', '#FFF9F6', { size: 30, r: 6 });
+      sprig(s, 560, 188, -20, 0.8, '#E58F80'); sprig(s, 566, 188, 24, 0.7, '#EFA99B'); flower(s, 556, 178, 0.5, '#FFF1EC', 7);
+      s.text(800, 112, 'Dear Mom,', 74, { font: 'Great Vibes', at: 'middle' }); s.text(800, 158, "you're doing great", 26, { font: 'Playfair Display', at: 'middle' });
+      s.rect(48, 230, 904, 54, '#FDE9E4', s.line); s.text(82, 266, '✓', 28, { weight: 600, at: 'middle' }); s.text(440, 266, 'Task', 25, { weight: 600, at: 'middle' }); s.text(858, 266, 'Due', 25, { weight: 600, at: 'middle' });
+      s.rect(48, 296, 904, 1064, 'none', s.line); s.rule(116, 296, 116, 1360); s.rule(764, 296, 764, 1360);
+      for (const i of range(19)) { const y = 296 + (i - 1) * 56; if (i > 1) s.rule(48, y, 952, y); s.tick(`task-${i}-done`, `Task ${i} done`, 62, y + 8, 40, { round: true }); s.field('text', `task-${i}`, `Task ${i}`, 122, y + 6, 636, 45); s.field('text', `task-${i}-due`, `Task ${i}: due`, 770, y + 6, 176, 45); }
+      return s;
+    },
+    blocks: [['h', 'Priority tasks'], ...range(8).map(() => ['c']), ['text', 'Due dates', '', nums(10), ['Task', 'Due']]],
+  },
+  {
+    id: 'priority-matrix', name: 'Priority Matrix', category: 'Planning & Organization', apps: ALL,
+    blurb: 'Urgent or not, important or not: four lists of eight',
+    draw() {
+      const s = new Sheet({ font: 'Poppins', ink: '#25302A', line: '#7F8F85', mark: '#4F9D6B' }), green = '#D8E9D9';
+      s.text(500, 104, 'Priority Matrix', 78, { weight: 600, at: 'middle' });
+      s.labelled('date', 'Date', 40, 118, 176, 500, { type: 'date' }); weekdays(s, 560, 134, 58, 50);
+      s.rect(40, 206, 920, 1170, 'none', s.line, 0, 2.5); s.text(312, 240, 'Urgent', 27, { weight: 600, at: 'middle' }); s.text(740, 240, 'Can wait', 27, { weight: 600, at: 'middle' });
+      const LISTS = [['now', 'Important and urgent', 'Do it today'], ['plan', 'Important, not urgent', 'Pick a day for it'], ['share', 'Urgent, not important', 'Ask for help'], ['treat', 'Neither one', 'Only as a treat']];
+      LISTS.forEach(([id, sub, t], q) => {
+        const x = q % 2 ? 530 : 100, y = q < 2 ? 256 : 816;
+        s.rect(x, y, 430, 86, green); s.text(x + 215, y + 32, sub, 21, { at: 'middle' }); s.text(x + 215, y + 70, t, 26, { weight: 700, at: 'middle' });
+        for (const i of range(8)) s.todo(`${id}-${i}`, `${t} ${i}`, x + 16, y + 140 + (i - 1) * 57, 396, 40, { round: true });
+      });
+      for (const y of [256, 342, 816, 902]) s.rule(y === 256 || y === 816 ? 40 : 100, y, 960, y); s.rule(100, 206, 100, 1376); s.rule(530, 206, 530, 1376);
+      for (const [t, y] of [['Important', 536], ['Not important', 1096]]) { s.raw(`<g transform="translate(80 ${y}) rotate(-90)">`); s.text(0, 0, t, 28, { weight: 600, at: 'middle' }); s.raw('</g>'); }
+      return s;
+    },
+    blocks: [['h', 'Do it today (important, urgent)'], ['c'], ['c'], ['c'], ['c'], ['h', 'Pick a day for it (important, not urgent)'], ['c'], ['c'], ['c'], ['c'], ['h', 'Ask for help (urgent, not important)'], ['c'], ['c'], ['c'], ['h', 'Only as a treat (neither one)'], ['c'], ['c'], ['c']],
+  },
+  {
+    id: 'boho-week', name: 'Plan for My Week', category: 'Planner Essentials', apps: ALL,
+    blurb: 'The week, priorities, a checklist and three habits, in earthy colours',
+    draw() {
+      const s = new Sheet({ font: 'Poppins', bg: '#E9E2D3', ink: '#3E2E22', line: '#94836F', mark: '#A8673B' }), brown = '#8A5A3C';
+      s.raw(`<g fill="${brown}"><path d="M770 0H1000V250C950 240 968 176 916 160C850 142 772 150 782 78C786 44 776 20 770 0Z"/><path d="M0 1120C40 1140 36 1200 32 1260C30 1330 70 1392 300 1414H0Z"/></g><circle cx="30" cy="120" r="130" fill="#F2EDE1"/><circle cx="960" cy="1390" r="120" fill="#D8CDB8"/>`);
+      const cross = (x, y, c) => s.raw(`<path transform="translate(${x} ${y})" d="M-13 -13Q0 -2 13 -13Q2 0 13 13Q0 2 -13 13Q-2 0 -13 -13Z" fill="none" stroke="${c}" stroke-width="3" stroke-linejoin="round"/>`);
+      for (const i of range(9)) cross(34 + ((i - 1) % 3) * 38, 34 + Math.floor((i - 1) / 3) * 38, brown); cross(866, 76, '#F2EDE1'); for (const i of range(10)) s.raw(`<circle cx="${936 + (i % 2) * 24}" cy="${60 + Math.floor((i - 1) / 2) * 24}" r="5" fill="#F2EDE1"/>`);
+      s.text(460, 130, 'Plan for my week', 92, { font: 'Great Vibes', at: 'middle' }); s.rect(44, 186, 912, 1194, '#FFFDF8', 'none', 28);
+      s.labelled('week', 'Week of', 180, 296, 244, 820, { type: 'date' });
+      ['MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT\nSUN'].forEach((t, i) => {
+        const right = i % 2, x = right ? 512 : 100, y = 268 + Math.floor(i / 2) * 178, cx = right ? 900 : 100, id = t.slice(0, 3).toLowerCase(), label = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Weekend'][i];
+        s.rect(x, y, 388, 162, 'none', s.line); s.raw(`<circle cx="${cx}" cy="${y + 81}" r="38" fill="#EADFCB"/>`); t.split('\n').forEach((p, k, all) => s.text(cx, y + 88 + (k - (all.length - 1) / 2) * 24, p, 20, { weight: 600, at: 'middle' }));
+        s.ruled(id, label, right ? 528 : 150, y + 12, 322, 3, 45);
+      });
+      s.rect(80, 812, 410, 280, 'none', s.line); s.text(285, 850, 'PRIORITIES', 23, { weight: 600, at: 'middle' }); for (const i of range(5)) s.write(`priority-${i}`, `Priority ${i}`, 98, 896 + (i - 1) * 44, 374);
+      s.rect(510, 812, 410, 280, 'none', s.line); s.text(715, 850, 'CHECKLIST', 23, { weight: 600, at: 'middle' }); for (const i of range(5)) s.todo(`check-${i}`, `Checklist ${i}`, 528, 896 + (i - 1) * 44, 374, 32);
+      s.rect(80, 1112, 840, 46, '#EADFCB', s.line); s.text(265, 1143, 'HABITS', 23, { weight: 600, at: 'middle' }); DAYS.forEach((d, i) => s.text(500 + i * 66, 1143, d[0], 22, { weight: 600, at: 'middle' }));
+      for (const r of range(3)) { const y = 1172 + (r - 1) * 64; s.rect(80, y, 374, 50, 'none', s.line); s.field('text', `habit-${r}`, `Habit ${r}`, 86, y + 4, 362, 42); DAYS.forEach((d, i) => s.tick(`habit-${r}-${d.toLowerCase()}`, `Habit ${r}, ${d}`, 477 + i * 66, y + 2, 46)); }
+      return s;
+    },
+    blocks: [['text', 'My week', '', ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Weekend'], ['Plans']], ['h', 'Priorities'], ['t'], ['h', 'Checklist'], ['c'], ['c'], ['c'], ['c'], ['c'], ['tick', 'Habits', 'Habit', ['1', '2', '3'], ['M', 'T', 'W', 'Th', 'F', 'Sa', 'Su']]],
+  },
+  {
+    id: 'routine-day', name: 'Daily Routine Planner', category: 'Planner Essentials', apps: ALL,
+    blurb: 'Morning, afternoon and evening by the hour, with priorities',
+    draw() {
+      const s = new Sheet({ font: 'Patrick Hand', ink: '#2A2A33', line: '#8A8A94', mark: '#D98A3A' }); s.values = {};
+      s.raw(`<g transform="translate(92 96)" fill="none" stroke="#C98A55" stroke-width="5" stroke-linecap="round"><circle r="36" fill="#FDF3E6"/><path d="M0 -20V0L14 8M-34 -34L-22 -44M34 -34L22 -44M-24 28L-32 40M24 28L32 40"/></g>`);
+      s.text(150, 104, 'MY ROUTINE', 78); s.text(152, 146, 'morning to night', 34, { fill: '#7A7480' });
+      s.rect(560, 40, 400, 52, '#fff', s.line, 12); s.text(578, 76, 'Date:', 28); s.field('date', 'date', 'Date', 642, 46, 308, 40); weekdays(s, 560, 104, 58, 50);
+      for (const [x, id, t] of [[40, 'priority', 'Top priorities'], [510, 'todo', 'Other to-dos']]) { s.rect(x, 172, 450, 296, '#fff', s.line, 16); s.text(x + 225, 212, t, 34, { at: 'middle' }); for (const i of range(5)) s.todo(`${id}-${i}`, `${t} ${i}`, x + 20, 262 + (i - 1) * 47, 410, 32, { round: true }); }
+      [['morning', 'Good morning', '#FCF0C4', 6, 'My words for today'], ['afternoon', 'Good afternoon', '#FADDE2', 12, 'Notes'], ['evening', 'Good evening', '#DCE7F6', 18, 'How was my day?']].forEach(([id, t, tint, from, ask], k) => {
+        const y = 486 + k * 302;
+        s.rect(40, y, 920, 286, tint, 'none', 18); s.text(64, y + 48, t, 42);
+        if (k === 0) s.raw(`<g transform="translate(436 ${y + 38})"><circle r="17" fill="#F5B83D"/><path d="M0 -24V-31M0 24V31M-24 0H-31M24 0H31M-17 -17L-22 -22M17 -17L22 -22M-17 17L-22 22M17 17L22 22" stroke="#F5B83D" stroke-width="4" stroke-linecap="round"/></g>`);
+        if (k === 1) s.raw(`<g transform="translate(436 ${y + 38})"><circle cx="-8" cy="-6" r="16" fill="#F5B83D"/><path d="M-20 18a11 11 0 0 1 2 -22a15 15 0 0 1 28 2a10 10 0 0 1 6 20Z" fill="#fff" stroke="${s.line}" stroke-width="2"/></g>`);
+        if (k === 2) s.raw(`<path transform="translate(436 ${y + 36})" d="M4 -22A22 22 0 1 0 22 8A18 18 0 0 1 4 -22Z" fill="#8FA6CF"/>`);
+        s.text(66, y + 86, ask, 27);
+        if (k === 0) s.ruled('words', ask, 64, y + 92, 412, 4, 44);
+        if (k === 1) { s.rect(64, y + 98, 412, 172, '#FFF7F8', s.line, 12); s.area('notes', ask, 72, y + 104, 396, 160); }
+        if (k === 2) { s.faces('mood', 64, y + 100, 82, 60); s.ruled('day', 'More about my day', 64, y + 172, 412, 2, 48); }
+        for (const i of range(6)) { const h = from + i - 1, at = y + 50 + (i - 1) * 43; s.field('text', `${id}-time-${i}`, `${t} ${i}: time`, 500, at - 34, 112, 33); s.values[`${id}-time-${i}`] = `${(h + 11) % 12 + 1}:00 ${h < 12 ? 'AM' : 'PM'}`; s.write(`${id}-${i}`, `${t} ${i}`, 616, at, 324); s.rule(500, at, 612, at); }
+      });
+      return s;
+    },
+    blocks: [['h', 'Top priorities'], ['c'], ['c'], ['c'], ['h', 'Other to-dos'], ['c'], ['c'], ['c'], ['text', 'Good morning', '', ['6 AM', '7 AM', '8 AM', '9 AM', '10 AM', '11 AM'], ['Plan']], ['text', 'Good afternoon', '', ['12 PM', '1 PM', '2 PM', '3 PM', '4 PM', '5 PM'], ['Plan']], ['text', 'Good evening', '', ['6 PM', '7 PM', '8 PM', '9 PM', '10 PM', '11 PM'], ['Plan']], ['tick', 'How was my day?', '', ['Today'], ['😄', '🙂', '😐', '😔', '😣']]],
+  },
+  {
+    id: 'accountability-day', name: 'Accountability Planner', category: 'Planning & Organization', apps: ALL,
+    blurb: 'What I promise to do, what got in the way and one promise for tomorrow',
+    draw() {
+      const s = new Sheet({ font: 'Nunito', bg: '#FBFDFC', ink: '#1D4A52', line: '#7FA09F', mark: '#2F9C6E' });
+      const head = (x, y, w, t, sub) => { s.text(x, y - (sub ? 42 : 12), t, 28, { weight: 700 }); if (sub) s.text(x, y - 11, sub, 24); s.rule(x, y, x + w, y, 3, s.ink); };
+      s.text(500, 108, 'ACCOUNTABILITY PLANNER', 82, { font: 'Oswald', weight: 700, at: 'middle' }); s.labelled('date', 'DATE', 520, 610, 168, 950, { type: 'date', size: 27, weight: 700 });
+      head(50, 226, 900, "TODAY'S MAIN FOCUS"); for (const i of range(2)) dashed(s, `focus-${i}`, `Main focus ${i}`, 50, 270 + (i - 1) * 44, 900);
+      head(50, 420, 496, "TODAY'S TOP PRIORITIES", 'What I promise to do today'); for (const [x, w, t] of [[564, 150, 'START'], [732, 150, 'FINISH'], [900, 50, '✓']]) { s.text(x + w / 2, 409, t, 26, { weight: 700, at: 'middle' }); s.rule(x, 420, x + w, 420, 3, s.ink); }
+      for (const i of range(4)) { const y = 468 + (i - 1) * 46; dashed(s, `top-${i}`, `Priority ${i}`, 50, y, 496); dashed(s, `top-${i}-start`, `Priority ${i}: start`, 564, y, 150); dashed(s, `top-${i}-finish`, `Priority ${i}: finish`, 732, y, 150); s.tick(`top-${i}-done`, `Priority ${i} done`, 907, y - 37, 36); }
+      head(50, 672, 664, 'WHERE MY TIME GOES'); head(732, 672, 218, 'HOW LONG'); for (const i of range(4)) { const y = 716 + (i - 1) * 44; dashed(s, `focus-time-${i}`, `Where my time goes ${i}`, 50, y, 664); dashed(s, `focus-time-${i}-long`, `Where my time goes ${i}: how long`, 732, y, 218); }
+      head(50, 916, 436, 'NOT FINISHED'); head(514, 916, 436, 'WHY'); for (const i of range(2)) { const y = 960 + (i - 1) * 44; dashed(s, `left-${i}`, `Not finished ${i}`, 50, y, 436); dashed(s, `why-${i}`, `Why ${i}`, 514, y, 436); }
+      head(50, 1108, 900, 'MY PROMISE FOR TOMORROW', 'The one thing I will not skip'); for (const i of range(2)) dashed(s, `promise-${i}`, `My promise ${i}`, 50, 1152 + (i - 1) * 44, 900);
+      ['Finished', 'Not finished', 'Move to tomorrow'].forEach((t, i) => { const y = 1226 + i * 54; s.tick(`result-${i + 1}`, t, 50, y, 40, { type: 'pick', group: 'result', value: i + 1 }); s.text(106, y + 30, t.toUpperCase(), 26, { weight: 700 }); });
+      s.raw(`<g transform="translate(640 1376)"><rect x="-70" y="-136" width="230" height="132" rx="10" fill="#DCE9E8" stroke="${s.line}" stroke-width="4"/><path d="M-106 -4H196L176 14H-86Z" fill="#BFD6D4"/><path d="M-36 -98H84M-36 -70H124M-36 -42H54" stroke="${s.line}" stroke-width="6" stroke-linecap="round"/></g><g transform="translate(880 1352)"><ellipse cy="24" rx="60" ry="11" fill="#E7EFEE"/><path d="M-34 -34H34V4C34 18 22 24 10 24H-10C-22 24 -34 18 -34 4Z" fill="#fff" stroke="${s.line}" stroke-width="4"/><path d="M34 -22C62 -26 62 12 32 8" fill="none" stroke="${s.line}" stroke-width="6"/><ellipse cy="-34" rx="34" ry="7" fill="#7A4A32"/><path d="M-10 -54q-8 -10 0 -20t0 -20M12 -54q-8 -10 0 -20t0 -20" fill="none" stroke="#B9CBC9" stroke-width="4" stroke-linecap="round"/></g>`);
+      sprig(s, 486, 1384, -14, 0.95, '#6EA58A'); sprig(s, 500, 1386, 20, 0.75, '#A3C8AE');
+      return s;
+    },
+    blocks: [['h', "Today's main focus"], ['t'], ['text', "Today's top priorities", '', nums(4), ['What I promise to do', 'Start', 'Finish', 'Done']], ['text', 'Where my time goes', '', nums(4), ['What', 'How long']], ['text', 'Not finished', '', ['1', '2'], ['What', 'Why']], ['h', 'My promise for tomorrow'], ['c'], ['tick', 'How it went', '', ['Today'], ['Finished', 'Not finished', 'Move on']]],
+  },
+  {
+    id: 'must-do', name: 'Must Do Checklist', category: 'Planning & Organization', apps: ALL,
+    blurb: 'Must do, should do, calls to make and notes',
+    draw() {
+      const s = new Sheet({ font: 'Poppins', ink: '#24291C', line: '#87907A', mark: '#6C9A1F' }), lime = '#CFE48A';
+      const bar = (x, y, w, t) => { s.rect(x, y, w, 48, lime, s.line); s.text(x + (w - 50) / 2, y + 33, t, 23, { weight: 600, at: 'middle' }); s.raw(`<path d="M${x + w - 39} ${y + 24}l8 9l15 -18" fill="none" stroke="${s.ink}" stroke-width="3.500"/>`); };
+      const row = (id, label, x, y, w) => { s.write(id, label, x, y, w - 62); s.tick(`${id}-done`, `${label} done`, x + w - 45, y - 38, 40); };
+      s.raw(`<text x="500" y="118" font-family="Nunito" font-size="84" fill="${s.ink}" text-anchor="middle"><tspan font-weight="700">MUST DO</tspan> <tspan font-weight="400">CHECKLIST</tspan></text>`);
+      s.rect(250, 146, 500, 52, lime, s.line); s.text(268, 181, 'DATE:', 23, { weight: 600 }); s.field('date', 'date', 'Date', 350, 152, 392, 40);
+      for (const [x, id, t] of [[40, 'must', 'MUST DO'], [510, 'should', 'SHOULD DO']]) { bar(x, 222, 450, t); for (const i of range(9)) row(`${id}-${i}`, `${t[0]}${t.slice(1).toLowerCase()} ${i}`, x, 318 + (i - 1) * 50, 450); }
+      s.rect(40, 744, 920, 48, lime, s.line); s.text(270, 777, 'CALLS TO MAKE', 23, { weight: 600, at: 'middle' }); s.text(690, 777, 'PHONE NUMBER', 23, { weight: 600, at: 'middle' }); s.raw(`<path d="M921 768l8 9l15 -18" fill="none" stroke="${s.ink}" stroke-width="3.500"/>`);
+      for (const i of range(5)) { const y = 840 + (i - 1) * 50; s.write(`call-${i}`, `Call ${i}`, 40, y, 450); row(`phone-${i}`, `Phone number ${i}`, 510, y, 450); }
+      s.rect(40, 1072, 920, 302, '#E6F1BF', s.line); s.text(500, 1112, 'NOTES', 24, { weight: 600, at: 'middle' }); s.area('notes', 'Notes', 54, 1122, 892, 244);
+      return s;
+    },
+    blocks: [['h', 'Must do'], ['c'], ['c'], ['c'], ['c'], ['c'], ['h', 'Should do'], ['c'], ['c'], ['c'], ['c'], ['c'], ['text', 'Calls to make', '', nums(5), ['Who', 'Phone number', 'Done']], ['h', 'Notes'], ['t']],
+  },
+  {
+    id: 'doodle-day', name: 'Doodle Daily Planner', category: 'Planner Essentials', apps: ALL,
+    blurb: 'A long task list, urgent things, priorities, spending and notes',
+    draw() {
+      const s = new Sheet({ font: 'Nunito', ink: '#26262B', line: '#8B8B93', mark: '#6E6AA8' }), pen = `fill="none" stroke="${s.ink}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"`;
+      const label = (x, y, w, t) => { s.rect(x, y, w, 42, '#ECECF0', 'none', 21); s.text(x + 22, y + 30, t, 25, { weight: 700 }); };
+      const smile = (x, y) => `<g transform="translate(${x} ${y})" fill="${s.ink}"><circle cx="-7" cy="-2" r="2.600"/><circle cx="7" cy="-2" r="2.600"/><path d="M-5 5Q0 10 5 5" ${pen}/></g>`;
+      const cloud = (x, y, k) => `<path transform="translate(${x} ${y}) scale(${k})" d="${range(6).map((i) => { const a = (i * 60 - 90) * Math.PI / 180, b = a - Math.PI / 3; return `${i === 1 ? `M${(24 * Math.cos(b)).toFixed(1)} ${(24 * Math.sin(b)).toFixed(1)}` : ''}A15 15 0 0 1 ${(24 * Math.cos(a)).toFixed(1)} ${(24 * Math.sin(a)).toFixed(1)}`; }).join('')}Z" ${pen}/>`;
+      const burst = (x, y, r) => `<path d="M${range(20).map((i) => { const a = i * Math.PI / 10, q = i % 2 ? r : r * 0.55; return `${(x + q * Math.cos(a)).toFixed(1)} ${(y + q * Math.sin(a)).toFixed(1)}`; }).join('L')}Z" ${pen}/>`;
+      s.raw([22, 38, 54, 70].map((r) => `<circle r="${r}" ${pen}/><circle cx="1000" cy="1414" r="${r}" ${pen}/>`).join(''));
+      s.text(60, 124, 'My Daily Planner', 66, { weight: 700 }); s.labelled('date', 'Date', 620, 690, 126, 870, { type: 'date', size: 26 }); s.raw(cloud(914, 74, 1.1) + smile(914, 74) + cloud(962, 120, 0.5));
+      s.rule(50, 156, 500, 156, 3, s.ink); s.rule(500, 156, 500, 1374, 3, s.ink); label(50, 172, 300, 'Task list');
+      for (const i of range(25)) s.todo(`task-${i}`, `Task ${i}`, 50, 262 + (i - 1) * 46, 430, 30);
+      label(524, 172, 260, 'Urgent'); s.rect(524, 228, 426, 190, 'none', s.ink); s.area('urgent', 'Urgent', 532, 234, 410, 178);
+      label(524, 440, 260, 'Top priorities'); s.raw(`<path d="M914 432L923 453L946 455L928 470L934 493L914 480L894 493L900 470L882 455L905 453Z" ${pen}/>` + smile(914, 466)); for (const i of range(5)) s.todo(`priority-${i}`, `Top priority ${i}`, 524, 536 + (i - 1) * 52, 426, 38, { round: true });
+      label(524, 776, 260, 'Spending'); s.raw(burst(876, 798, 28) + burst(930, 790, 16)); for (const i of range(5)) { const y = 866 + (i - 1) * 46; s.write(`spent-${i}`, `Spending ${i}`, 524, y, 290); s.write(`spent-${i}-cost`, `Spending ${i}: cost`, 830, y, 120); }
+      label(524, 1080, 260, 'Notes'); s.raw(cloud(900, 1100, 1) + smile(900, 1100) + cloud(946, 1122, 0.4)); s.ruled('notes', 'Notes', 524, 1130, 426, 5, 46);
+      return s;
+    },
+    blocks: [['h', 'Task list'], ...range(8).map(() => ['c']), ['h', 'Urgent'], ['t'], ['h', 'Top priorities'], ['c'], ['c'], ['c'], ['c'], ['c'], ['sum', 'Spending', 'What', nums(5), ['Cost']], ['h', 'Notes'], ['t']],
+  },
+  {
+    id: 'get-it-done', name: 'Get It Done', category: 'Planning & Organization', apps: ALL,
+    blurb: 'Six priorities, things to remember and a list for tomorrow',
+    draw() {
+      const s = new Sheet({ font: 'Nunito', ink: '#1F1F24', line: '#77777F', mark: '#E0633A' });
+      const box = (x, y, w, h) => s.raw(`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="none" stroke="${s.line}" stroke-width="2.500" stroke-dasharray="8 6"/>`);
+      s.text(500, 128, 'GET IT DONE', 124, { weight: 700, at: 'middle', gap: 2 });
+      s.text(330, 198, 'DATE', 27, { weight: 700, at: 'end' }); box(346, 164, 400, 50); s.field('date', 'date', 'Date', 352, 169, 388, 40);
+      s.text(500, 266, "TODAY'S BIG SIX", 30, { weight: 700, at: 'middle' });
+      for (const i of range(6)) { const x = i < 4 ? 50 : 514, y = 324 + ((i - 1) % 3) * 54; s.tick(`big-${i}-done`, `Big six ${i} done`, x, y - 38, 34); s.text(x + 44, y - 9, `${i}.`, 27, { weight: 700 }); dashed(s, `big-${i}`, `Big six ${i}`, x + 76, y, 360); }
+      for (const [x, id, t] of [[50, 'remember', "DON'T FORGET"], [514, 'tomorrow', 'SAVE IT FOR TOMORROW']]) { s.text(x, 506, t, 28, { weight: 700 }); for (const i of range(11)) dashed(s, `${id}-${i}`, `${t[0]}${t.slice(1).toLowerCase()} ${i}`, x, 562 + (i - 1) * 50, 436); }
+      box(50, 1096, 900, 278); s.text(500, 1138, 'NOTES', 28, { weight: 700, at: 'middle' }); s.area('notes', 'Notes', 62, 1150, 876, 216);
+      return s;
+    },
+    blocks: [['h', "Today's big six"], ['c'], ['c'], ['c'], ['c'], ['c'], ['c'], ['h', "Don't forget"], ['c'], ['c'], ['c'], ['c'], ['h', 'Save it for tomorrow'], ['c'], ['c'], ['c'], ['c'], ['h', 'Notes'], ['t']],
+  },
+  {
+    id: 'social-work-day', name: 'Social Work Planner', category: 'Planner Essentials', apps: ALL,
+    blurb: 'Appointments, priorities, to-dos, follow-ups and looking after myself',
+    draw() {
+      const s = new Sheet({ font: 'Playfair Display', bg: '#FFFDFB', ink: '#33262B', line: '#9C8A8E', mark: '#C05E7A' });
+      const brush = (x, y, w, t, c) => { s.raw(`<path d="M${x + 14} ${y + 6}L${x + w - 26} ${y}L${x + w} ${y + 9}L${x + w - 14} ${y + 20}L${x + w - 4} ${y + 34}L${x + w - 30} ${y + 48}L${x + 22} ${y + 50}L${x} ${y + 40}L${x + 14} ${y + 28}L${x + 2} ${y + 16}Z" fill="${c}"/>`); s.text(x + w / 2, y + 35, t, 27, { weight: 700, at: 'middle' }); };
+      s.text(500, 108, 'SOCIAL WORK PLANNER', 74, { font: 'Oswald', weight: 600, at: 'middle' });
+      for (const [x, id, t] of [[40, 'date', 'DATE:'], [510, 'day', 'DAY:']]) { s.text(x, 176, t, 26); s.rect(x + 92, 144, 358, 46, '#F9E6E6'); s.field(id === 'date' ? 'date' : 'text', id, t === 'DAY:' ? 'Day' : 'Date', x + 96, 148, 350, 38); }
+      brush(80, 212, 370, 'APPOINTMENTS', '#E79AAE');
+      for (const i of range(18)) { const y = 282 + (i - 1) * 60.7; s.rect(40, y, 128, 54, i % 2 ? '#F0D3D6' : '#F9E6E6'); s.rect(174, y, 316, 54, i % 2 ? '#FBF0EF' : '#F6E0E1'); s.field('text', `visit-${i}-time`, `Appointment ${i}: time`, 44, y + 5, 120, 44); s.field('text', `visit-${i}`, `Appointment ${i}`, 180, y + 5, 304, 44); }
+      const panel = (y, h, t, c = '#F2C27E') => { s.rect(510, y + 24, 450, h - 24, '#FCF1E4'); brush(550, y, 370, t, c); };
+      panel(212, 284, 'PRIORITY'); for (const i of range(4)) { const y = 312 + (i - 1) * 52; s.raw(`<polygon transform="translate(544 ${y - 18})" points="0,-16 4.700,-5 16,-5 7,3 10,14 0,7.500 -10,14 -7,3 -16,-5 -4.700,-5" fill="none" stroke="${s.ink}" stroke-width="2.200"/>`); s.field('tick', `priority-${i}-star`, `Priority ${i}: star`, 525, y - 37, 38, 38); s.write(`priority-${i}`, `Priority ${i}`, 572, y, 374); }
+      panel(512, 398, 'TO DO'); for (const i of range(6)) s.todo(`todo-${i}`, `To do ${i}`, 526, 616 + (i - 1) * 54, 420, 38);
+      panel(926, 252, 'FOLLOW UP WITH', '#E79AAE'); for (const i of range(3)) s.todo(`follow-${i}`, `Follow up with ${i}`, 526, 1030 + (i - 1) * 56, 420, 38, { round: true });
+      panel(1194, 180, 'CARE FOR ME TOO', '#B9CFA8'); s.area('care', 'Care for me too', 520, 1250, 430, 118);
+      return s;
+    },
+    blocks: [['text', 'Appointments', '', nums(8), ['Time', 'Who and where']], ['h', 'Priority'], ['c'], ['c'], ['c'], ['c'], ['h', 'To do'], ['c'], ['c'], ['c'], ['c'], ['c'], ['h', 'Follow up with'], ['c'], ['c'], ['c'], ['h', 'Care for me too'], ['t']],
+  },
+  {
+    id: 'garden-week', name: 'Flower Garden Week', category: 'Planner Essentials', apps: ALL,
+    blurb: 'Seven days, goals, a to-do list and notes in a flower frame',
+    draw() {
+      const s = new Sheet({ font: 'Patrick Hand', bg: '#1D2440', ink: '#2B2A3A', line: '#B08A6A', mark: '#C8433F' });
+      const WIDE = 'M0 0C-26 -14 -28 -50 -8 -60Q0 -54 8 -60C28 -50 26 -14 0 0Z', C = ['#E9963A', '#D8453F', '#3FA98C', '#F0B84A', '#E2697A'];
+      const spots = [...range(9).flatMap((i) => [[(i - 1) * 125, 26], [(i - 1) * 125 + 40, 1390]]), ...range(9).flatMap((i) => [[24, 60 + i * 135], [978, 10 + i * 140]])];
+      spots.forEach(([x, y], i) => { sprig(s, x, y, i * 67, 0.85, i % 2 ? '#4FB393' : '#7DBB72'); sprig(s, x, y, i * 67 + 150, 0.7, '#2F8A70'); });
+      spots.forEach(([x, y], i) => { flower(s, x, y, i % 3 ? 0.62 : 0.95, C[i % 5], i % 2 ? 8 : 10, i % 2 ? WIDE : undefined); });
+      s.rect(66, 66, 868, 1282, '#FFF8E4', 'none', 14);
+      s.text(500, 146, 'My Week in Bloom', 72, { font: 'Playfair Display', weight: 700, fill: '#C0392F', at: 'middle' }); s.text(100, 200, 'Week of:', 32); s.write('week', 'Week of', 206, 204, 694, 'date');
+      const cell = (id, t, x, y, h) => { s.text(x + 4, y + 26, t, 31, { fill: '#8E3B2C' }); s.rect(x, y + 34, 392, h - 34, '#FBE7B0', 'none', 6); return [x + 8, y + 40, 376, h - 46]; };
+      LONG.slice(0, 5).forEach((t, i) => s.area(t.slice(0, 3).toLowerCase(), t, ...cell(t, t, 96, 220 + i * 222, 208)));
+      LONG.slice(5).forEach((t, i) => s.area(t.slice(0, 3).toLowerCase(), t, ...cell(t, t, 512, 220 + i * 222, 208)));
+      cell('goals', 'Goals for the week', 512, 664, 208); for (const i of range(3)) s.todo(`goal-${i}`, `Goal ${i}`, 524, 746 + (i - 1) * 52, 368, 36, { round: true });
+      cell('todo', 'To do', 512, 886, 254); for (const i of range(4)) s.todo(`todo-${i}`, `To do ${i}`, 524, 968 + (i - 1) * 52, 368, 36);
+      s.area('notes', 'Notes', ...cell('notes', 'Notes', 512, 1154, 162));
+      return s;
+    },
+    blocks: [['text', 'My week', '', DAYS, ['Plans']], ['h', 'Goals for the week'], ['c'], ['c'], ['c'], ['h', 'To do'], ['c'], ['c'], ['c'], ['c'], ['h', 'Notes'], ['t']],
+  },
 ];
 
 // The same page in the block format of templates.json, for Planning 360.
@@ -1207,18 +1462,17 @@ const toBlock = ([k, text, corner, rows, cols]) => BLOCK[k]?.(text) ?? { kind: '
 const preview = process.argv[2];
 mkdirSync(join(ROOT, 'planner/pages'), { recursive: true });
 if (preview) mkdirSync(preview, { recursive: true });
-const { shot, close } = await openStudio();
-const pages = [];
-for (const { id, name, category, blurb, apps, draw } of PAGES) {
-  const s = draw();
+saveFonts();
+const { shot, printed, close } = await openStudio();
+const pages = await Promise.all(PAGES.map(async ({ id, name, category, blurb, apps, draw }) => {
+  const s = draw(), svg = s.svg.join('');
   check(id, s.fields);
-  const image = await shot(s.svg.join(''));
   const file = `planner/pages/${id}.webp`;
+  const [image, print, look] = await Promise.all([shot(svg), printed(svg, s.fields, `planner/pages/${id}-blank.webp`), preview && shot(svg + s.fields.map((f) => filled(f, s)).join(''))]);
   writeFileSync(join(ROOT, file), image);
-  if (preview) writeFileSync(join(preview, `${id}.webp`), await shot(s.svg.join('') + s.fields.map((f) => filled(f, s)).join('')));
-  const fields = s.fields.map(rounded);
-  pages.push({ id, name, category, blurb, apps, file, bytes: image.length, sha256: sha256(image), ink: s.ink, mark: s.mark, ...(s.values && { values: s.values }), fields });
-}
+  if (preview) writeFileSync(join(preview, `${id}.webp`), look);
+  return { id, name, category, blurb, apps, file, bytes: image.length, sha256: sha256(image), ink: s.ink, mark: s.mark, ...(s.values && { values: s.values }), fields: s.fields.map(rounded), ...print };
+}));
 await close();
 const one = (list) => list.map((x) => JSON.stringify(x)).join(',\n');
 writeFileSync(join(ROOT, 'planner/pages.json'), `{"version":1,"width":${W * SCALE},"height":${H * SCALE},"pages":[\n${one(pages)}\n]}\n`);

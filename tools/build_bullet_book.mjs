@@ -121,7 +121,7 @@ function opening(m) {
 function monthPage(m) {
   const s = new Page(), days = daysIn(m), off = at(utc(m, 1)).wd, rows = Math.ceil((off + days) / 7), top = 196, rh = (956 - top) / rows;
   const x = (i) => (i < 4 ? L + i * 160 : R + (i - 4) * 150), w = (i) => (i < 4 ? 160 : 150);
-  s.text(L, 116, MONTHS[m - 1], 96, { font: 'Patrick Hand', fill: LOOKS[m - 1][0] }); s.link(opener(m), `${MONTHS[m - 1]} picture`, L, 30, 480, 110);
+  s.text(L, 116, MONTHS[m - 1], 96, { font: 'Patrick Hand', fill: LOOKS[m - 1][0] });
   s.art(m, 610, 88, 0.33); s.tape(m, 930, 92, 330, -3, 60);
   LONG.forEach((t, i) => s.text(x(i) + w(i) / 2, top - 10, t.slice(0, 3).toUpperCase(), 21, { at: 'middle', weight: 600 }));
   for (const r of range(rows + 1)) { const y = top + (r - 1) * rh; s.rule(L, y, 680, y, 2); s.rule(R, y, 1180, y, 2); }
@@ -139,7 +139,7 @@ function weekPage(n) {
   s.mini(m, 166, 40, 266, 24, 15);
   s.text(680, 58, "This week's goals", 21, { at: 'end' }); s.rect(450, 70, 230, 158, '#FFFEFC', LINE); for (const i of range(4)) { s.raw(`<circle cx="465" cy="${94 + (i - 1) * 37}" r="4" fill="${LOOKS[m - 1][0]}"/>`); s.field('text', `goal-${i}`, `Goal ${i}`, 476, 76 + (i - 1) * 37, 200, 36); }
   s.tape(m, 830, 130, 190, -4, 66); s.tape(m, 1250, 136, 190, 5, 66);
-  s.raw(`<g transform="translate(1040 134) rotate(-3)"><rect x="-96" y="-98" width="192" height="196" rx="4" fill="#fff" stroke="#D8D4DC" stroke-width="2"/><rect x="-84" y="-86" width="168" height="168" fill="${LOOKS[m - 1][1]}" opacity=".45"/></g>`); s.art(m, 1040, 132, 0.36, -3); s.link(opener(m), `${MONTHS[m - 1]} picture`, 944, 40, 192, 190);
+  s.raw(`<g transform="translate(1040 134) rotate(-3)"><rect x="-96" y="-98" width="192" height="196" rx="4" fill="#fff" stroke="#D8D4DC" stroke-width="2"/><rect x="-84" y="-86" width="168" height="168" fill="${LOOKS[m - 1][1]}" opacity=".45"/></g>`); s.art(m, 1040, 132, 0.36, -3);
   LONG.forEach((name, i) => {
     const id = name.slice(0, 3).toLowerCase(), [x, y, w] = i < 3 ? [L, 254 + i * 242, 640] : i < 5 ? [R, 254 + (i - 3) * 242, PW] : [i === 5 ? R : 1050, 738, 300];
     s.rule(x, y, x + w, y, 2.2); s.text(x, y + 30, name, 25, { weight: 600 });

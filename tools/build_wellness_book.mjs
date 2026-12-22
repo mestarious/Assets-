@@ -4,7 +4,7 @@
 // Needs the same packages as build_planner_pages.mjs. Object pictures come from stickers/.
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { box, calendar, DAY, DAYS, LONG, MONTHS, range, ROOT, setPage, Sheet, two, writeBook } from './planner_sheet.mjs';
+import { box, calendar, DAY, DAYS, LONG, MONTHS, range, ROOT, setPage, Sheet, two, WATER, writeBook } from './planner_sheet.mjs';
 
 const YEAR = Number(process.argv[2] ?? 2027);
 if (!Number.isInteger(YEAR) || YEAR < 2000 || YEAR > 2100) throw new Error('The year must be a whole number, like 2027');
@@ -449,7 +449,7 @@ const day = (t) => {
   for (const g of range(8)) {
     const x = L + 28 + ((g - 1) % 4) * 60, y = 526 + Math.floor((g - 1) / 4) * 62;
     s.raw(`<path transform="translate(${x} ${y}) scale(1.7)" d="${DROP}" fill="#fff" stroke="#6C9DB5" stroke-width="1.4"/>`);
-    s.field('rate', `water-${g}`, `Glass ${g}`, x - 23, y - 27, 46, 58, { group: 'water', value: g });
+    s.field('rate', `water-${g}`, `Glass ${g}`, x - 23, y - 27, 46, 58, { group: 'water', value: g, tint: WATER });
   }
   s.frame(372, 350, 296, 276); s.h(520, 388, "Today's goal", 23, { at: 'middle' }); s.area('goal', "Today's goal", 390, 400, 260, 208);
   s.bar(L, 650, LR - L, 42, 'Notes', '#fff', { ...SERIF, stroke: LINE, r: 21, size: 22 });
