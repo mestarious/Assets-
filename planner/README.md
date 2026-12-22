@@ -1,6 +1,6 @@
 # Planning 360 template pack
 
-`templates.json` holds 44 original planner templates. The Planning 360 app downloads it
+`templates.json` holds 50 original planner templates. The Planning 360 app downloads it
 from this repo's default branch, so an edit here reaches the app without a new release.
 
 - Keep each `id` unique and never change it. The app skips repeated or broken entries.
@@ -8,7 +8,7 @@ from this repo's default branch, so an edit here reaches the app without a new r
   (adds up its columns), `month` (calendar of the page's month).
 - `paper` is optional: `dots`, `lines` or `squares`.
 
-The 14 entries at the end come from `tools/build_planner_pages.mjs`, so change them there.
+The last 14 entries come from `tools/build_planner_pages.mjs`, so change them there.
 
 # Designed pages
 
@@ -31,3 +31,20 @@ https://raw.githubusercontent.com/mestarious/Assets-/ccr-4d94eaae-mlnl01/<file>
 - Save what people write by field `id`, and never change an id once it is live.
 
 Rebuild after an edit with `node tools/build_planner_pages.mjs`.
+
+# Linked planners
+
+`books.json` lists whole-year planners. Each has a `cover` picture and a `file`, its `book.json`.
+`books/2027/` has 164 pages: a cover, the year, quarters, months, money and wellness trackers
+for every month, recipes, a watchlist, contacts and eight note papers. Tapping a tab or a button
+opens another page.
+
+- Open the page whose id is `start`. Download a page's picture (`file`) when it is first opened.
+- `links` are the tap areas of a page: go to the page whose id is `to`. `nav` holds the tabs that
+  every page with `"nav": true` also has.
+- The fields of a page are `layouts[page.layout]`, in the format above. A field with `rot` is
+  turned that many degrees clockwise around its own centre.
+- Several pages can share a picture or a layout, so save writing by page `id` and field `id`.
+- `ink` and `mark` are set once for the whole planner.
+
+Make another year with `node tools/build_planner_book.mjs 2028`.

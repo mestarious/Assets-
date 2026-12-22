@@ -2,101 +2,11 @@
 //
 // Usage: node tools/build_planner_pages.mjs [preview folder]
 // Needs playwright, and these OFL fonts installed where node can find them:
-//   npm i --no-save playwright @fontsource/{poppins,patrick-hand,oswald,nunito,playfair-display}
+//   npm i --no-save playwright @fontsource/{poppins,patrick-hand,oswald,nunito,playfair-display,great-vibes}
 // The preview folder gets each page filled in from its own fields, to check them by eye.
-import { createHash } from 'node:crypto';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { createRequire } from 'node:module';
-import { dirname, join } from 'node:path';
-import { fileURLToPath } from 'node:url';
-
-const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const require = createRequire(join(process.cwd(), 'x.js'));
-const { chromium } = require('playwright');
-
-const W = 1000, H = 1414, SCALE = 1.5; // drawn in these units, saved at 1500 x 2121
-const DAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
-const range = (n) => Array.from({ length: n }, (_, i) => i + 1);
-const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
-
-class Sheet {
-  constructor({ font, bg = '#fff', ink, line, mark }) {
-    Object.assign(this, { font, ink, line, mark, svg: [], fields: [] });
-    this.rect(0, 0, W, H, bg);
-  }
-  raw(s) { this.svg.push(s); }
-  rect(x, y, w, h, fill = 'none', stroke = 'none', r = 0, sw = 2) {
-    this.raw(`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${fill}" stroke="${stroke}" stroke-width="${sw}"/>`);
-  }
-  rule(x1, y1, x2, y2 = y1, sw = 2, color = this.line) {
-    this.raw(`<path d="M${x1} ${y1}L${x2} ${y2}" stroke="${color}" stroke-width="${sw}"/>`);
-  }
-  text(x, y, s, size = 24, { font = this.font, weight = 400, fill = this.ink, at = 'start', gap = 0, style = 'normal' } = {}) {
-    this.raw(`<text x="${x}" y="${y}" font-family="${font}" font-size="${size}" font-weight="${weight}" fill="${fill}" text-anchor="${at}" letter-spacing="${gap}" font-style="${style}">${esc(s)}</text>`);
-  }
-  // A bar with its title centred.
-  bar(x, y, w, h, s, fill, opts = {}) {
-    this.rect(x, y, w, h, fill, opts.stroke, opts.r);
-    this.text(x + w / 2, y + h / 2 + (opts.size ?? 24) * 0.35, s, opts.size ?? 24, { weight: 600, at: 'middle', ...opts });
-  }
-  field(type, id, label, x, y, w, h, extra = {}) {
-    this.fields.push({ id, type, label, x: x / W, y: y / H, w: w / W, h: h / H, ...extra });
-  }
-  // One written line resting on a rule at y.
-  write(id, label, x, y, w, type = 'text') {
-    this.rule(x, y, x + w);
-    this.field(type, id, label, x, y - 34, w, 33);
-  }
-  // "Label: ______", the rule starting at lx.
-  labelled(id, label, x, lx, y, x2, { type, size = 24, weight = 600 } = {}) {
-    this.text(x, y - 4, `${label}:`, size, { weight });
-    this.write(id, label, lx, y, x2 - lx, type);
-  }
-  // n ruled lines that are one field; lineHeight keeps the writing on the rules.
-  ruled(id, label, x, y, w, n, gap = 40) {
-    for (const i of range(n)) this.rule(x, y + i * gap, x + w);
-    this.field('area', id, label, x, y, w, n * gap, { lineHeight: gap / H });
-  }
-  area(id, label, x, y, w, h) { this.field('area', id, label, x, y, w, h); }
-  tick(id, label, x, y, s = 34, { round, type = 'tick', group, value, fill = 'none' } = {}) {
-    this.rect(x, y, s, s, fill, this.line, round ? s / 2 : 5);
-    this.field(type, id, label, x, y, s, s, group ? { group, value } : {});
-  }
-  face(id, x, y, mood, s = 54) {
-    const c = s / 2, X = x + c, Y = y + c, k = s / 54;
-    const mouth = [
-      `M${X - 13 * k} ${Y + 4 * k}Q${X} ${Y + 24 * k} ${X + 13 * k} ${Y + 4 * k}Z`,
-      `M${X - 12 * k} ${Y + 7 * k}Q${X} ${Y + 18 * k} ${X + 12 * k} ${Y + 7 * k}`,
-      `M${X - 11 * k} ${Y + 10 * k}H${X + 11 * k}`,
-      `M${X - 11 * k} ${Y + 14 * k}Q${X} ${Y + 3 * k} ${X + 11 * k} ${Y + 14 * k}`,
-      `M${X - 11 * k} ${Y + 17 * k}Q${X} ${Y - 3 * k} ${X + 11 * k} ${Y + 17 * k}Z`,
-    ][mood];
-    this.raw(`<g fill="none" stroke="${this.ink}" stroke-width="${2.4 * k}" stroke-linecap="round" stroke-linejoin="round"><circle cx="${X}" cy="${Y}" r="${c - 2}"/><path d="${mouth}"/></g><g fill="${this.ink}"><circle cx="${X - 9 * k}" cy="${Y - 6 * k}" r="${3 * k}"/><circle cx="${X + 9 * k}" cy="${Y - 6 * k}" r="${3 * k}"/></g>`);
-    const label = ['Great', 'Good', 'Okay', 'Low', 'Awful'][mood];
-    this.field('pick', `${id}-${mood + 1}`, label, x, y, s, s, { group: id, value: mood + 1 });
-  }
-  faces(id, x, y, step = 68, s = 54) { for (const m of range(5)) this.face(id, x + (m - 1) * step, y, m - 1, s); }
-  stars(id, label, x, y, step = 64, s = 50) {
-    for (const n of range(5)) {
-      const cx = x + (n - 1) * step + s / 2, cy = y + s / 2;
-      const pts = range(10).map((i) => {
-        const a = (i - 1) * Math.PI / 5 - Math.PI / 2, r = i % 2 ? s / 2 : s / 4.6;
-        return `${(cx + r * Math.cos(a)).toFixed(1)},${(cy + r * Math.sin(a)).toFixed(1)}`;
-      });
-      this.raw(`<polygon points="${pts.join(' ')}" fill="none" stroke="${this.line}" stroke-width="2" stroke-linejoin="round"/>`);
-      this.field('rate', `${id}-${n}`, `${label} ${n}`, x + (n - 1) * step, y, s, s, { group: id, value: n });
-    }
-  }
-  numbers(id, label, x, y, n, step, s) {
-    for (const i of range(n)) {
-      this.tick(`${id}-${i}`, `${label} ${i}`, x + (i - 1) * step, y, s, { round: true, type: 'pick', group: id, value: i });
-      this.text(x + (i - 1) * step + s / 2, y + s / 2 + s * 0.17, i, s * 0.46, { at: 'middle' });
-    }
-  }
-  target(x, y, r, color) {
-    this.raw(`<g fill="none" stroke="${color}" stroke-width="${r / 9}" stroke-linecap="round"><circle cx="${x}" cy="${y}" r="${r}"/><circle cx="${x}" cy="${y}" r="${r * 0.6}"/><circle cx="${x}" cy="${y}" r="${r * 0.2}" fill="${color}"/><path d="M${x} ${y}L${x + r * 1.15} ${y - r * 1.15}m0 0v${-r * 0.35}m0 ${r * 0.35}h${r * 0.35}"/></g>`);
-  }
-}
+import { join } from 'node:path';
+import { check, DAYS, filled, H, openStudio, range, ROOT, rounded, SCALE, sha256, Sheet, W } from './planner_sheet.mjs';
 
 const ALL = ['discipline360', 'mydiary', 'planning360'];
 const PAGES = [
@@ -674,18 +584,6 @@ const PAGES = [
   },
 ];
 
-function check(id, fields) {
-  const bad = (m) => { throw new Error(`${id}: ${m}`); };
-  if (new Set(fields.map((f) => f.id)).size !== fields.length) bad('repeated field id');
-  fields.forEach((a, i) => {
-    if (a.x < 0 || a.y < 0 || a.w <= 0 || a.h <= 0 || a.x + a.w > 1 || a.y + a.h > 1) bad(`${a.id} is off the page`);
-    for (const b of fields.slice(i + 1)) {
-      const dx = Math.min(a.x + a.w, b.x + b.w) - Math.max(a.x, b.x), dy = Math.min(a.y + a.h, b.y + b.h) - Math.max(a.y, b.y);
-      if (dx > 1e-6 && dy > 1e-6) bad(`${a.id} overlaps ${b.id}`);
-    }
-  });
-}
-
 // The same page in the block format of templates.json, for Planning 360.
 const BLOCK = {
   h: (text) => ({ kind: 'heading', text }),
@@ -694,42 +592,10 @@ const BLOCK = {
 };
 const toBlock = ([k, text, corner, rows, cols]) => BLOCK[k]?.(text) ?? { kind: 'grid', text, grid: { type: k, cols, rows, corner } };
 
-const FONTS = { Poppins: ['poppins', 400, 600, 700], 'Patrick Hand': ['patrick-hand', 400], Oswald: ['oswald', 400, 600, 700], Nunito: ['nunito', 400, 600, 700], 'Playfair Display': ['playfair-display', 400, 700, '400i'] };
-const css = Object.entries(FONTS).flatMap(([name, [pkg, ...weights]]) => weights.map((w) => {
-  const italic = String(w).endsWith('i'), n = parseInt(w, 10);
-  const file = require.resolve(`@fontsource/${pkg}/files/${pkg}-latin-${n}-${italic ? 'italic' : 'normal'}.woff2`);
-  return `@font-face{font-family:"${name}";font-weight:${n};font-style:${italic ? 'italic' : 'normal'};src:url(data:font/woff2;base64,${readFileSync(file).toString('base64')})}`;
-})).join('');
-
-// What a filled-in page looks like, drawn only from its fields.
-const filled = (f, s) => {
-  const x = f.x * W, y = f.y * H, w = f.w * W, h = f.h * H;
-  const box = `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${s.mark}" fill-opacity=".13"/>`;
-  if (f.type === 'text' || f.type === 'date') return `${box}<text x="${x + 4}" y="${y + h - 9}" font-family="Patrick Hand" font-size="22" fill="${s.mark}">${f.type === 'date' ? '22 Dec' : 'abc'}</text>`;
-  if (f.type === 'area') return box;
-  return f.type === 'tick' || f.value <= 2 ? `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="6" fill="${s.mark}" fill-opacity=".45"/>` : '';
-};
-
 const preview = process.argv[2];
 mkdirSync(join(ROOT, 'planner/pages'), { recursive: true });
 if (preview) mkdirSync(preview, { recursive: true });
-const browser = await chromium.launch();
-const tab = await browser.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: SCALE });
-const shot = async (body) => {
-  await tab.setContent(`<style>${css}body{margin:0}svg{display:block}</style><svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${body}</svg>`);
-  await tab.evaluate(() => document.fonts.ready);
-  const png = (await tab.screenshot()).toString('base64');
-  const url = await tab.evaluate(async (data) => {
-    const img = new Image();
-    img.src = `data:image/png;base64,${data}`;
-    await img.decode();
-    const c = Object.assign(document.createElement('canvas'), { width: img.width, height: img.height });
-    c.getContext('2d').drawImage(img, 0, 0);
-    return c.toDataURL('image/webp', 0.9);
-  }, png);
-  return Buffer.from(url.split(',')[1], 'base64');
-};
-
+const { shot, close } = await openStudio();
 const pages = [];
 for (const { id, name, category, blurb, apps, draw } of PAGES) {
   const s = draw();
@@ -738,10 +604,10 @@ for (const { id, name, category, blurb, apps, draw } of PAGES) {
   const file = `planner/pages/${id}.webp`;
   writeFileSync(join(ROOT, file), image);
   if (preview) writeFileSync(join(preview, `${id}.webp`), await shot(s.svg.join('') + s.fields.map((f) => filled(f, s)).join('')));
-  const fields = s.fields.map((f) => Object.fromEntries(Object.entries(f).map(([k, v]) => [k, typeof v === 'number' ? +v.toFixed(5) : v])));
-  pages.push({ id, name, category, blurb, apps, file, bytes: image.length, sha256: createHash('sha256').update(image).digest('hex'), ink: s.ink, mark: s.mark, fields });
+  const fields = s.fields.map(rounded);
+  pages.push({ id, name, category, blurb, apps, file, bytes: image.length, sha256: sha256(image), ink: s.ink, mark: s.mark, fields });
 }
-await browser.close();
+await close();
 const one = (list) => list.map((x) => JSON.stringify(x)).join(',\n');
 writeFileSync(join(ROOT, 'planner/pages.json'), `{"version":1,"width":${W * SCALE},"height":${H * SCALE},"pages":[\n${one(pages)}\n]}\n`);
 
