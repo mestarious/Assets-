@@ -1,6 +1,6 @@
 # Planning 360 template pack
 
-`templates.json` holds 50 original planner templates. The Planning 360 app downloads it
+`templates.json` holds 56 original planner templates. The Planning 360 app downloads it
 from this repo's default branch, so an edit here reaches the app without a new release.
 
 - Keep each `id` unique and never change it. The app skips repeated or broken entries.
@@ -12,7 +12,7 @@ The last 14 entries come from `tools/build_planner_pages.mjs`, so change them th
 
 # Designed pages
 
-`pages.json` lists 15 designed pages for Discipline360, My Diary and Planning 360. Each is a
+`pages.json` lists 21 designed pages for Discipline360, My Diary and Planning 360. Each is a
 picture in `pages/` (1500 x 2121, WebP) plus the places on it that can be filled in.
 
 ```

@@ -6,9 +6,12 @@
 // The preview folder gets each page filled in from its own fields, to check them by eye.
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { check, DAYS, filled, H, openStudio, range, ROOT, rounded, SCALE, sha256, Sheet, W } from './planner_sheet.mjs';
+import { check, DAYS, filled, H, LONG, openStudio, range, ROOT, rounded, SCALE, sha256, Sheet, two, W } from './planner_sheet.mjs';
 
 const ALL = ['discipline360', 'mydiary', 'planning360'];
+// A leafy stem growing up from (x, y).
+const sprig = (s, x, y, turn, k, color) => s.raw(`<g transform="translate(${x} ${y}) rotate(${turn}) scale(${k})" fill="${color}"><path d="M0 0V-88" stroke="${color}" stroke-width="3" fill="none"/>${[10, 32, 54].map((d) => `<path d="M0 ${-d}q-10 -26 -30 -28q2 24 30 28q10 -26 30 -28q-2 24 -30 28"/>`).join('')}<path d="M0 -76q-14 -20 0 -38q14 18 0 38"/></g>`);
+
 const PAGES = [
   {
     id: 'adhd-habit-tracker', name: 'ADHD Habit Tracker', category: 'Health & Wellness', apps: ALL,
@@ -580,6 +583,228 @@ const PAGES = [
     blocks: [
       ['sum', 'Sales', '#', range(15).map(String), ['Sale price', 'Cost', 'Fees', 'Shipping', 'Profit']],
       ['h', 'Best seller'], ['t'], ['h', 'Profit goal'], ['t'], ['h', 'What to change next month'], ['t'],
+    ],
+  },
+  {
+    id: 'balanced-day', name: 'Balanced Day Planner', category: 'Planner Essentials', apps: ALL,
+    blurb: 'Schedule, tasks, meals, water, spending and how the day went',
+    draw() {
+      const s = new Sheet({ font: 'Poppins', ink: '#33373D', line: '#A9AEB6', mark: '#5B7FA6' });
+      const [peach, sage, sky, butter] = ['#F8DCCB', '#D3E6D3', '#D2E3F1', '#F8EBC2'];
+      const panel = (tint, ...rest) => { s.tint = tint; s.panel(...rest); };
+      s.text(60, 126, 'DAILY PLANNER', 84, { font: 'Patrick Hand' });
+      s.labelled('date', 'Date', 580, 650, 74, 940, { type: 'date', size: 22 });
+      DAYS.forEach((d, i) => {
+        s.tick(`weekday-${i + 1}`, d, 580 + i * 54, 88, 36, { round: true, type: 'pick', group: 'weekday', value: i + 1 });
+        s.text(598 + i * 54, 113, d[0], 19, { at: 'middle', fill: '#6B717A' });
+      });
+      panel(sky, 60, 160, 880, 360, 'Daily schedule');
+      range(18).forEach((n, i) => {
+        const h = n + 4, x = i < 9 ? 74 : 514, y = 230 + (i % 9) * 35, name = `${h > 12 ? h - 12 : h} ${h < 12 ? 'AM' : 'PM'}`;
+        s.text(x, y - 6, name, 18, { weight: 600 });
+        s.write(`hour-${h}`, name, x + 72, y, 300);
+        s.tick(`hour-${h}-done`, `${name} done`, x + 382, y - 30, 28, { round: true });
+      });
+      panel(peach, 60, 532, 280, 175, 'Top priorities');
+      for (const i of range(3)) { const y = 568 + i * 43; s.text(76, y - 6, `${i}.`, 20, { weight: 600 }); s.write(`priority-${i}`, `Priority ${i}`, 104, y, 222); }
+      panel(peach, 60, 719, 280, 175, 'Appointments');
+      for (const i of range(3)) s.todo(`appointment-${i}`, `Appointment ${i}`, 74, 755 + i * 43, 252, 28, { round: true });
+      panel(sage, 360, 532, 280, 362, 'To-do list');
+      for (const i of range(9)) s.todo(`todo-${i}`, `To-do ${i}`, 374, 568 + i * 35, 252, 28, { round: true });
+      panel(butter, 660, 532, 280, 256, 'Personal to-do list');
+      for (const i of range(6)) s.todo(`personal-${i}`, `Personal to-do ${i}`, 674, 568 + i * 35, 252, 28, { round: true });
+      s.tint = butter; s.note('calls', 'Calls, emails, texts', 660, 800, 280, 94);
+      s.rect(60, 906, 880, 52, sky, 'none', 8);
+      s.text(80, 940, 'Water', 21, { weight: 600 });
+      for (const n of range(10)) {
+        const x = 176 + (n - 1) * 76, y = 911;
+        s.raw(`<path d="M${x + 21} ${y + 3}C${x + 27} ${y + 14} ${x + 34} ${y + 19} ${x + 34} ${y + 27}a13 13 0 0 1 -26 0C${x + 8} ${y + 19} ${x + 15} ${y + 14} ${x + 21} ${y + 3}Z" fill="#fff" stroke="#6F94B8" stroke-width="2"/>`);
+        s.field('rate', `water-${n}`, `Water ${n}`, x, y, 42, 42, { group: 'water', value: n });
+      }
+      const x4 = (i) => 60 + i * 224, w4 = 208;
+      ['Breakfast', 'Lunch', 'Dinner', 'Snacks'].forEach((t, i) => { s.tint = [peach, sage, sky, butter][i]; s.note(t.toLowerCase(), t, x4(i), 970, w4, 94); });
+      ['Health & fitness', 'Family & friends', 'Fun & creating', 'Spiritual'].forEach((t, i) => { s.tint = '#E9EBEE'; s.note(`balance-${i + 1}`, t, x4(i), 1076, w4, 106); });
+      s.tint = butter; s.note('notes', 'Notes', x4(0), 1194, w4, 196);
+      s.tint = sky; s.note('tomorrow', 'For tomorrow', x4(1), 1194, w4, 196);
+      panel(sage, x4(2), 1194, w4, 196, 'Money spent');
+      for (const i of range(3)) { s.write(`spent-${i}`, `Spent on ${i}`, x4(2) + 10, 1230 + i * 37, 118); s.write(`spent-${i}-amount`, `Amount ${i}`, x4(2) + 138, 1230 + i * 37, 60); }
+      s.text(x4(2) + 10, 1374, 'Total', 19, { weight: 600 }); s.write('spent-total', 'Total spent', x4(2) + 78, 1379, 120);
+      panel(peach, x4(3), 1194, w4, 196, 'Rate your day');
+      ['Productivity', 'Mood', 'Health'].forEach((t, i) => s.text(x4(3) + w4 / 2, 1246 + i * 52, t, 14, { at: 'middle' }));
+      s.stars('productivity', 'Productivity', x4(3) + 9, 1249, 39, 32);
+      s.faces('mood', x4(3) + 9, 1301, 39, 32);
+      for (const n of range(5)) {
+        const x = x4(3) + 9 + (n - 1) * 39, y = 1353;
+        s.raw(`<path d="M${x + 16} ${y + 28}C${x - 8} ${y + 11} ${x + 7} ${y - 3} ${x + 16} ${y + 9}C${x + 25} ${y - 3} ${x + 40} ${y + 11} ${x + 16} ${y + 28}Z" fill="none" stroke="${s.line}" stroke-width="2"/>`);
+        s.field('rate', `health-${n}`, `Health ${n}`, x, y, 32, 32, { group: 'health', value: n });
+      }
+      return s;
+    },
+    blocks: [
+      ['h', 'Top priorities'], ['c'], ['c'], ['c'],
+      ['text', 'Daily schedule', 'Time', range(18).map((n) => `${n + 4 > 12 ? n - 8 : n + 4} ${n + 4 < 12 ? 'AM' : 'PM'}`), ['Task']],
+      ['h', 'Appointments'], ['c'], ['c'], ['c'], ['h', 'To-do list'], ['c'], ['c'], ['c'], ['c'], ['c'],
+      ['h', 'Personal to-do list'], ['c'], ['c'], ['c'], ['h', 'Calls, emails, texts'], ['t'],
+      ['tick', 'Water', '', ['Today'], range(10).map(String)],
+      ['text', 'Meals', '', ['Breakfast', 'Lunch', 'Dinner', 'Snacks'], ['What I ate']],
+      ['text', 'Life balance', '', ['Health & fitness', 'Family & friends', 'Fun & creating', 'Spiritual'], ['To do']],
+      ['sum', 'Money spent', '#', ['1', '2', '3', '4', '5'], ['Amount']],
+      ['tick', 'Rate your day', '', ['Productivity', 'Mood', 'Health'], ['1', '2', '3', '4', '5']],
+      ['h', 'Notes'], ['t'], ['h', 'For tomorrow'], ['t'],
+    ],
+  },
+  {
+    id: 'productive-week', name: 'Productive Week Planner', category: 'Planner Essentials', apps: ALL,
+    blurb: 'Seven days beside your main tasks, self-care and habits',
+    draw() {
+      const s = new Sheet({ font: 'Nunito', ink: '#3A3340', line: '#A79FAE', mark: '#8A5A9E' });
+      const [lilac, sage, sand, rose] = ['#E6D9EF', '#D3E6D3', '#F6E3C0', '#F6D9D6'];
+      s.text(60, 122, 'Weekly Productivity Planner', 82, { font: 'Great Vibes' });
+      s.labelled('week-of', 'Week of', 560, 660, 176, 940, { type: 'date' });
+      s.tint = sage; s.note('intention', 'Weekly intention', 60, 200, 280, 120);
+      s.tint = sand; s.panel(60, 332, 280, 276, 'Most important tasks');
+      for (const i of range(6)) s.todo(`task-${i}`, `Important task ${i}`, 74, 368 + i * 38, 252, 28, { round: true });
+      s.tint = rose; s.note('self-care', 'Self-care commitment', 60, 620, 280, 130);
+      s.tint = sage; s.panel(60, 762, 280, 622, 'Habit tracker');
+      for (const h of range(5)) {
+        const y = 726 + h * 116;
+        s.write(`habit-${h}`, `Habit ${h}`, 74, y, 252);
+        DAYS.forEach((d, i) => {
+          s.tick(`habit-${h}-${d.toLowerCase()}`, `Habit ${h}, ${d}`, 74 + i * 37, y + 12, 30, { round: true });
+          s.text(89 + i * 37, y + 33, d[0], 16, { at: 'middle', fill: '#746C7C' });
+        });
+      }
+      s.tint = lilac;
+      [...LONG, 'Weekly overview'].forEach((t, i) => {
+        const x = 360 + (i % 2) * 300, y = 200 + Math.floor(i / 2) * 299;
+        if (i === 7) s.tint = sand;
+        s.panel(x, y, 280, 287, t);
+        s.ruled(i < 7 ? t.toLowerCase() : 'overview', t, x + 14, y + 36, 252, 7, 34);
+      });
+      return s;
+    },
+    blocks: [
+      ['h', 'Weekly intention'], ['t'], ['h', 'Most important tasks'], ['c'], ['c'], ['c'], ['c'], ['c'], ['c'],
+      ['text', 'My week', '', LONG, ['Plan']],
+      ['h', 'Self-care commitment'], ['t'],
+      ['tick', 'Habit tracker', 'Habit', ['1', '2', '3', '4', '5'], ['M', 'T', 'W', 'Th', 'F', 'Sa', 'Su']],
+      ['h', 'Weekly overview'], ['t'],
+    ],
+  },
+  {
+    id: 'task-sorter', name: 'Daily Task Sorter', category: 'Planning & Organization', apps: ALL,
+    blurb: 'Do first, plan, hand over or drop: every task in its place',
+    draw() {
+      const s = new Sheet({ font: 'Poppins', ink: '#2F3A3D', line: '#8C9A9C', mark: '#2F8580' });
+      sprig(s, 22, 150, -20, 1.3, '#E9897B'); sprig(s, 978, 160, 20, 1.3, '#2F8580');
+      sprig(s, 24, 1408, 0, 0.9, '#2F8580'); sprig(s, 976, 1408, 0, 0.9, '#E9897B');
+      s.text(500, 112, 'Daily Task Sorter', 72, { font: 'Nunito', weight: 700, at: 'middle', fill: '#2F8580' });
+      s.bar(60, 160, 320, 46, 'Most important tasks', '#BFE3DC', { r: 8 });
+      s.labelled('date', 'Date', 540, 616, 204, 940, { type: 'date', weight: 400 });
+      for (const i of range(3)) s.write(`important-${i}`, `Most important task ${i}`, 60, 206 + i * 46, 880);
+      [['first', 'Do first', 'Urgent and important', '#F9DFA6'], ['plan', 'Plan', 'Important, can wait', '#BDDCF2'],
+        ['delegate', 'Hand over', 'Who else can do it?', '#F5C3BC'], ['drop', 'Drop', 'Not urgent, not important', '#CBE5D6']].forEach(([id, t, hint, tint], i) => {
+        const x = i % 2 ? 515 : 60, y = i < 2 ? 368 : 868;
+        s.rect(x, y, 425, 46, tint, 'none', 8);
+        s.text(x + 16, y + 32, t, 25, { weight: 600 });
+        s.text(x + 411, y + 30, hint, 17, { at: 'end' });
+        for (const n of range(10)) s.todo(`${id}-${n}`, `${t} ${n}`, x, y + 48 + n * 42, 425, 28);
+      });
+      return s;
+    },
+    blocks: [
+      ['h', 'Most important tasks'], ['c'], ['c'], ['c'],
+      ...['Do first: urgent and important', 'Plan: important, can wait', 'Hand over: who else can do it?', 'Drop: not urgent, not important'].flatMap((t) => [['h', t], ['c'], ['c'], ['c'], ['c'], ['c']]),
+    ],
+  },
+  {
+    id: 'full-day-hours', name: 'Full-Day Hourly Planner', category: 'Planner Essentials', apps: ALL,
+    blurb: 'All 24 hours, from 5 in the morning round to 4 at night',
+    draw() {
+      const s = new Sheet({ font: 'Poppins', ink: '#33302E', line: '#A8A09A', mark: '#B5694E' });
+      s.raw('<path d="M770 0H1000V190C930 200 925 130 880 118C820 102 850 40 770 0Z" fill="#F3CFC2"/><g fill="none" stroke="#E3B9A8" stroke-width="3"><circle cx="165" cy="20" r="42"/><circle cx="172" cy="16" r="34"/></g>');
+      sprig(s, 62, 168, 12, 1.4, '#A9A28F'); sprig(s, 910, 158, 22, 1.2, '#5C5550');
+      s.text(500, 92, 'FULL-DAY HOURLY', 60, { weight: 700, at: 'middle' });
+      s.text(500, 148, 'PLANNER', 50, { at: 'middle' });
+      s.labelled('date', 'Date', 320, 396, 204, 680, { type: 'date' });
+      range(24).forEach((n, i) => {
+        const h = (n + 4) % 24, x = i < 12 ? 60 : 515, y = 232 + (i % 12) * 96, name = `${h % 12 || 12} ${h < 12 ? 'AM' : 'PM'}`;
+        s.rule(x, y, x + 425);
+        s.text(x + 84, y + 56, name, 22, { weight: 600, at: 'end' });
+        s.ruled(`hour-${two(h)}`, name, x + 104, y, 321, 2, 48);
+      });
+      for (const x of [60, 515]) { s.rule(x, 1384, x + 425); s.rule(x + 96, 232, x + 96, 1384); }
+      return s;
+    },
+    blocks: [['text', 'My day, hour by hour', 'Time', range(24).map((n) => `${(n + 4) % 12 || 12} ${(n + 4) % 24 < 12 ? 'AM' : 'PM'}`), ['Plan']]],
+  },
+  {
+    id: 'week-hours', name: 'Weekly Hourly Schedule', category: 'Planner Essentials', apps: ALL,
+    blurb: 'Every hour of all seven days on one page, with notes',
+    draw() {
+      const s = new Sheet({ font: 'Poppins', ink: '#302C28', line: '#A79E92', mark: '#8A7350' });
+      s.raw('<path d="M700 0H1000V130C960 150 950 90 890 84C810 76 780 40 700 0Z" fill="#E9DFCE"/><path d="M0 1414V1300C40 1310 50 1370 110 1380C170 1390 200 1400 210 1414Z" fill="#E9DFCE"/>');
+      sprig(s, 908, 120, 24, 1.05, '#A08D6C');
+      s.text(40, 92, 'WEEKLY SCHEDULE', 58, { weight: 700 });
+      s.labelled('week-of', 'Week of', 40, 150, 150, 560, { type: 'date', weight: 400 });
+      const X = 106, Y = 214, w = 122, h = 44;
+      s.raw(`<g fill="none" stroke="${s.ink}" stroke-width="2.4" stroke-linecap="round"><circle cx="70" cy="192" r="15"/><path d="M70 183V192L77 196"/></g>`);
+      s.rect(X, Y - 42, w * 7, 42, '#E9DFCE');
+      LONG.forEach((d, i) => s.text(X + i * w + w / 2, Y - 14, d, 18, { weight: 600, at: 'middle' }));
+      range(24).forEach((n, r) => {
+        const hour = (n + 4) % 24, y = Y + r * h, name = `${hour % 12 || 12} ${hour < 12 ? 'AM' : 'PM'}`;
+        if (r % 2) s.rect(X, y, w * 7, h, '#FAF7F1');
+        s.text(X - 10, y + 29, name, 18, { weight: 600, at: 'end' });
+        LONG.forEach((d, i) => s.field('text', `${d.toLowerCase()}-${two(hour)}`, `${d} ${name}`, X + i * w + 3, y + 3, w - 6, h - 6));
+      });
+      for (const r of range(25)) s.rule(X, Y + (r - 1) * h, X + w * 7);
+      for (const i of range(8)) s.rule(X + (i - 1) * w, Y - 42, X + (i - 1) * w, Y + 24 * h);
+      s.rect(40, 1284, 920, 104, '#fff', s.line, 8);
+      s.text(56, 1318, 'Notes', 22, { weight: 600 });
+      s.area('notes', 'Notes', 136, 1290, 816, 92);
+      return s;
+    },
+    blocks: [
+      ['text', 'My week, hour by hour', 'Time', range(24).map((n) => `${(n + 4) % 12 || 12} ${(n + 4) % 24 < 12 ? 'AM' : 'PM'}`), DAYS],
+      ['h', 'Notes'], ['t'],
+    ],
+  },
+  {
+    id: 'time-blocks', name: 'Floral Time Blocks', category: 'Planner Essentials', apps: ALL,
+    blurb: 'Six blocks of time, today’s priorities and notes',
+    draw() {
+      const s = new Sheet({ font: 'Nunito', bg: '#FFFCF9', ink: '#2F3136', line: '#A3AFA6', mark: '#D07A4E' });
+      const flower = (x, y, k, color) => s.raw(`<g transform="translate(${x} ${y}) scale(${k})">${range(12).map((i) => `<path d="M0 0C-17 -26 -14 -52 0 -60C14 -52 17 -26 0 0Z" fill="${color}" stroke="#fff" stroke-width="1.5" transform="rotate(${i * 30})"/>`).join('')}<circle r="15" fill="#3D3A44"/>${range(8).map((i) => `<circle cx="${(9 * Math.cos(i * Math.PI / 4)).toFixed(1)}" cy="${(9 * Math.sin(i * Math.PI / 4)).toFixed(1)}" r="1.8" fill="#F4C79B"/>`).join('')}</g>`);
+      sprig(s, 40, 60, 150, 1, '#6E8F7D'); sprig(s, 60, 34, 78, 0.9, '#9DB8A6'); flower(26, 34, 1.35, '#F6BE9A');
+      sprig(s, 975, 70, -70, 0.9, '#9DB8A6'); flower(972, 78, 0.6, '#F3CFA2');
+      s.text(505, 104, 'TIME BLOCKING PLANNER', 62, { font: 'Oswald', weight: 600, at: 'middle' });
+      s.labelled('date', 'Date', 534, 600, 172, 940, { type: 'date' });
+      const clock = (x, y) => s.raw(`<g fill="none" stroke="${s.ink}" stroke-width="2.2" stroke-linecap="round"><circle cx="${x}" cy="${y}" r="12"/><path d="M${x} ${y - 7}V${y}L${x + 5} ${y + 3}"/></g>`);
+      for (const i of range(6)) {
+        const y = 190 + (i - 1) * 200;
+        s.rect(60, y, 450, 186, i % 2 ? '#E5F0E4' : '#FBEBDD', s.line, 8);
+        s.text(76, y + 34, `Block ${i}`, 24, { weight: 700 });
+        clock(290, y + 26);
+        s.write(`block-${i}-time`, `Block ${i} time`, 312, y + 40, 184);
+        s.area(`block-${i}`, `Block ${i}`, 72, y + 48, 426, 130);
+      }
+      s.tint = '#FBEBDD'; s.panel(534, 190, 406, 244, "Today's priorities");
+      for (const i of range(4)) s.todo(`priority-${i}`, `Priority ${i}`, 550, 226 + i * 48, 374, 32);
+      s.tint = '#E5F0E4'; s.panel(534, 448, 406, 244, 'Other tasks');
+      for (const i of range(4)) s.todo(`other-${i}`, `Other task ${i}`, 550, 484 + i * 48, 374, 32);
+      s.tint = '#FBEBDD'; s.note('notes', 'Notes', 534, 706, 406, 290);
+      const cx = 737, cy = 1200, turn = (a, r) => [cx + r * Math.sin(a * Math.PI / 180), cy - r * Math.cos(a * Math.PI / 180)];
+      s.raw(`<circle cx="${cx}" cy="${cy}" r="172" fill="#E5F0E4"/>`);
+      for (const i of range(60)) { const [x1, y1] = turn(i * 6, i % 5 ? 164 : 158), [x2, y2] = turn(i * 6, 170); s.rule(x1, y1, x2, y2, i % 5 ? 2 : 5, s.ink); }
+      ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'].forEach((n, i) => { const [x, y] = turn((i + 1) * 30, 128); s.text(x, y + 12, n, 34, { font: 'Playfair Display', weight: 700, at: 'middle' }); });
+      for (const [a, r, sw] of [[305, 72, 8], [60, 104, 5]]) { const [x, y] = turn(a, r); s.raw(`<path d="M${cx} ${cy}L${x} ${y}" stroke="${s.ink}" stroke-width="${sw}" stroke-linecap="round"/>`); }
+      s.raw(`<circle cx="${cx}" cy="${cy}" r="9" fill="#D07A4E"/>`);
+      sprig(s, 920, 1370, -62, 1, '#9DB8A6'); sprig(s, 948, 1350, 8, 1, '#6E8F7D'); flower(945, 1366, 0.95, '#F6BE9A');
+      return s;
+    },
+    blocks: [
+      ['text', 'Time blocks', '', range(6).map((n) => `Block ${n}`), ['Time', 'Plan']],
+      ['h', "Today's priorities"], ['c'], ['c'], ['c'], ['c'], ['h', 'Other tasks'], ['c'], ['c'], ['c'], ['c'], ['h', 'Notes'], ['t'],
     ],
   },
 ];
