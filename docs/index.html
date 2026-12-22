@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mestarious apps</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Nineteen phone apps by mestarious: faith, habits, video, audio, documents and engineering, each shown running.">
+<meta name="theme-color" content="#ffcf24">
+<link rel="icon" href="icons/discipline.webp">
+<link rel="preload" href="fonts/instrument-sans-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#all">Skip to the full app list</a>
+<nav aria-label="Sections">
+  <a class="mark" href="#top">mestarious</a>
+  <a href="#faith">Faith</a><a href="#habits">Habits</a><a href="#create">Create</a><a href="#work">Work</a><a href="#all">All apps</a>
+  <i id="bar" aria-hidden="true"></i>
+</nav>
+
+<main>
+  <header id="top" class="hero">
+    <div class="lead">
+      <h1>Nineteen apps for the phone in your hand</h1>
+      <p>Prayer times, better habits, video, sound, paperwork and building sites. Keep scrolling and each one opens in front of you.</p>
+      <a class="btn" href="#muslim360">Open the first app</a>
+    </div>
+    <div class="wall" id="wall" aria-hidden="true"></div>
+  </header>
+
+  <div id="chapters"></div>
+  <noscript><p class="nojs">This page needs JavaScript to show the apps.</p></noscript>
+
+  <section class="library" id="library">
+    <div class="wrap">
+      <h2>One library feeds the editors</h2>
+      <p>Catcut downloads its extras from a shared collection of original artwork, motion and sound.</p>
+      <dl>
+        <div><dt>animated scenes</dt><dd>500</dd></div>
+        <div><dt>sound effects</dt><dd>500</dd></div>
+        <div><dt>video transitions</dt><dd>218</dd></div>
+      </dl>
+    </div>
+    <div class="belt" id="belt" aria-hidden="true"></div>
+  </section>
+
+  <section class="all" id="all">
+    <h2>Every app</h2>
+    <ul id="list"></ul>
+  </section>
+</main>
+
+<footer>
+  <a class="giant" href="#top" aria-label="mestarious, back to top">mestarious</a>
+  <p>Screens are the real apps, filled with sample data. <a href="https://github.com/mestarious">See mestarious on GitHub</a></p>
+</footer>
+<script src="apps.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
