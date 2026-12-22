@@ -287,8 +287,8 @@ const PAGES = [
       s.rect(36, 36, 928, 1342, '#FFFCFA', '#D9A5A9', 26, 3);
       const flower = (x, y, k, c) => s.raw(`<g transform="translate(${x} ${y}) scale(${k})">${range(5).map((i) => `<ellipse cy="-17" rx="11" ry="17" fill="${c}" transform="rotate(${i * 72})"/>`).join('')}<circle r="8" fill="#F3C96B"/></g>`);
       const leaf = (x, y, a) => s.raw(`<path d="M0 0Q18 -18 44 0Q18 18 0 0Z" fill="#A9C3A0" transform="translate(${x} ${y}) rotate(${a})"/>`);
-      leaf(118, 120, 15); leaf(98, 138, 80); flower(s, 100, 112, 1.2, '#EBA8B1'); flower(s, 152, 84, 0.7, '#F4CBB8');
-      leaf(882, 120, 165); leaf(902, 138, 100); flower(s, 900, 112, 1.2, '#EBA8B1'); flower(s, 848, 84, 0.7, '#F4CBB8');
+      leaf(118, 120, 15); leaf(98, 138, 80); flower(100, 112, 1.2, '#EBA8B1'); flower(152, 84, 0.7, '#F4CBB8');
+      leaf(882, 120, 165); leaf(902, 138, 100); flower(900, 112, 1.2, '#EBA8B1'); flower(848, 84, 0.7, '#F4CBB8');
       s.text(500, 146, 'Dear Diary', 92, { font: 'Playfair Display', style: 'italic', at: 'middle' });
       s.labelled('date', 'Date', 80, 142, 226, 480, { size: 30, weight: 400, type: 'date' });
       s.labelled('place', 'Place', 520, 592, 226, 920, { size: 30, weight: 400 });
