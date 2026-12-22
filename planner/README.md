@@ -1,6 +1,6 @@
 # Planning 360 template pack
 
-`templates.json` holds 67 original planner templates. The Planning 360 app downloads it
+`templates.json` holds 144 original planner templates. The Planning 360 app downloads it
 from this repo's default branch, so an edit here reaches the app without a new release.
 
 - Keep each `id` unique and never change it. The app skips repeated or broken entries.
@@ -8,11 +8,11 @@ from this repo's default branch, so an edit here reaches the app without a new r
   (adds up its columns), `month` (calendar of the page's month).
 - `paper` is optional: `dots`, `lines` or `squares`.
 
-The last 31 entries come from `tools/build_planner_pages.mjs`, so change them there.
+The last 108 entries come from `tools/build_planner_pages.mjs`, so change them there.
 
 # Designed pages
 
-`pages.json` lists 32 designed pages for Discipline360, My Diary and Planning 360. Each is a
+`pages.json` lists 109 designed pages for Discipline360, My Diary and Planning 360. Each is a
 picture in `pages/` (1500 x 2121, WebP) plus the places on it that can be filled in.
 
 ```
@@ -27,11 +27,21 @@ https://raw.githubusercontent.com/mestarious/Assets-/ccr-4d94eaae-mlnl01/<file>
 - Field types:
   - `text`, `date`: one line. `area`: many lines; `lineHeight` matches the printed rules.
   - `tick`: on or off.
+  - A tapped field with `tint` turns that colour. One with `emoji` is printed grey: lay `emoji/<emoji>.webp`
+    over it in the same box.
   - `pick`: choose one of its `group`. `rate`: fill every one up to the chosen `value`.
 - `values`, when a page has it, is writing shown from the start that people can change, by field `id`.
+- `category` is where the page belongs and `vip` marks the luxury ones. `thumb` is a small picture for a list.
+- To change what is printed: `words` are the printed words (place, size, font and colour) and `pictures` the
+  drawings. `blank` is the same page without them; show it behind a word or picture that has been changed.
+  A picture with `over` has a word printed across it and is still in `blank`. A word with `hint`
+  ("Tap to add a picture") goes once there is a picture. `room` is how much wider a word may grow.
+- `looks` are the outlines of what is tapped in a group, for colouring in just the star or the face.
+- `fonts.json` lists the fonts of the printed words and `emoji.json` the stickers by group (`emoji/<code>.webp`).
 - Save what people write by field `id`, and never change an id once it is live.
 
-Rebuild after an edit with `node tools/build_planner_pages.mjs`.
+Rebuild after an edit with `node tools/build_planner_pages.mjs`. The first 44 pages are drawn in that file. The other
+65 are lists of sections in `tools/studio_pages.mjs`, drawn by `tools/studio.mjs` (backgrounds, 34 looks, sections).
 
 # Linked planners
 
@@ -50,6 +60,13 @@ opens another page.
 - `values`, when a page has it, is writing to show in its fields from the start, by field `id`: the
   date on a day page, for example. Pages that differ only by date share a picture this way.
 - `ink` and `mark` are set once for the whole planner.
+- `prints[page.print]` holds the page's `blank`, `words`, `pictures` and `looks`. `category`, `vip` and `thumb` are in `books.json`.
+- A link over a tenth of the page or more lies under the words and pictures, so give it its own button.
+
+The 32 books whose folder has no year and ends in `-diary`, and `one-line`, are the premium diaries (1500 x 2121, 39 to 91
+pages). Each has a cover, About me, contents, a page for every day (or week, book, party…), four special sections and
+notes, with an emoji menu along the bottom. They are described in `tools/studio_diaries.mjs`; rebuild all of them with
+`node tools/build_studio_books.mjs`, or some by adding their ids.
 
 `books/2027-wellness/` is an open book, two pages side by side (2121 x 1500, so use each planner's own
 `width` and `height`). Its 535 pages are a cover, index, goals, self-care, wellness, a 75-day

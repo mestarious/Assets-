@@ -180,7 +180,7 @@ const note = (kind, n) => {
 
 await writeBook({
   folder: `${YEAR}-everyday`, nav: NAV, ink: INK, mark: MARK, preview: process.argv[3],
-  info: { id: `everyday-${YEAR}`, name: `Everyday Planner ${YEAR}`, year: YEAR, apps: ['discipline360', 'mydiary', 'planning360'] },
+  info: { id: `everyday-${YEAR}`, name: `Everyday Planner ${YEAR}`, category: 'Planner Essentials', year: YEAR, apps: ['discipline360', 'mydiary', 'planning360'] },
   plan: [
     ['cover', `Everyday Planner ${YEAR}`, cover], ['index', 'Index', index], ['year', `${YEAR} overview`, year],
     ...range(12).map((m) => [`month-${two(m)}`, `${MONTHS[m - 1]} ${YEAR}`, () => month(m)]),

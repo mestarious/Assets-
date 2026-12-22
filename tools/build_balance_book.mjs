@@ -269,7 +269,7 @@ function dayPage(m, d) {
 const months = range(12);
 await writeBook({
   folder: 'balance', nav: NAV, ink: INK, mark: MARK, preview: process.argv[2],
-  info: { id: 'balance', name: 'Finding My Balance', apps: ['discipline360', 'mydiary', 'planning360'] },
+  info: { id: 'balance', name: 'Finding My Balance', category: 'Well-Being', apps: ['discipline360', 'mydiary', 'planning360'] },
   plan: [
     ['cover', 'Finding My Balance', cover], ['contents', 'Contents', contents], ['balance', 'Life in balance', balance], ['goals', 'Goals and timeline', goals],
     ['lists', 'My lists', lists], ['me', 'Knowing myself', me], ['happy', 'Little happy things', happy], ['people', 'My people', people],

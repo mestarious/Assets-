@@ -6,6 +6,8 @@
 // The preview folder gets each page filled in from its own fields, to check them by eye.
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { Page, THEMES, toBlocks } from './studio.mjs';
+import { PAGES as PREMIUM } from './studio_pages.mjs';
 import { check, DAYS, filled, GOLD, H, LONG, LOVE, openStudio, range, ROOT, rounded, saveFonts, SCALE, sha256, Sheet, two, W, WATER } from './planner_sheet.mjs';
 
 const ALL = ['discipline360', 'mydiary', 'planning360'];
@@ -1449,6 +1451,11 @@ const PAGES = [
     },
     blocks: [['text', 'My week', '', DAYS, ['Plans']], ['h', 'Goals for the week'], ['c'], ['c'], ['c'], ['h', 'To do'], ['c'], ['c'], ['c'], ['c'], ['h', 'Notes'], ['t']],
   },
+  // The premium pages, drawn by the studio.
+  ...PREMIUM.map((p) => ({
+    id: p.id, name: p.name ?? p.title.replace(/[a-z]?[A-Z]{2,}/g, (w) => (/[a-z]/.test(p.title) ? w : w[0] + w.slice(1).toLowerCase())), category: p.category, apps: ALL, blurb: p.blurb, premium: true, vip: THEMES[p.theme].foil || THEMES[p.theme].dark,
+    draw() { const s = new Page(p.theme); s.backdrop(); s.fill(p.rows, s.header({ title: p.title, sub: p.sub, ...p.head })); return s; }, blocks: toBlocks(p.rows),
+  })),
 ];
 
 // The same page in the block format of templates.json, for Planning 360.
@@ -1464,14 +1471,15 @@ mkdirSync(join(ROOT, 'planner/pages'), { recursive: true });
 if (preview) mkdirSync(preview, { recursive: true });
 saveFonts();
 const { shot, printed, close } = await openStudio();
-const pages = await Promise.all(PAGES.map(async ({ id, name, category, blurb, apps, draw }) => {
+const pages = await Promise.all(PAGES.map(async ({ id, name, category, blurb, apps, draw, premium, vip }) => {
   const s = draw(), svg = s.svg.join('');
   check(id, s.fields);
+  const quality = premium ? 0.82 : 0.9;
   const file = `planner/pages/${id}.webp`;
-  const [image, print, look] = await Promise.all([shot(svg), printed(svg, s.fields, `planner/pages/${id}-blank.webp`), preview && shot(svg + s.fields.map((f) => filled(f, s)).join(''))]);
+  const [image, print, look] = await Promise.all([shot(svg, { quality, thumb: `planner/pages/${id}-thumb.webp` }), printed(svg, s.fields, `planner/pages/${id}-blank.webp`, quality), preview && shot(svg + s.fields.map((f) => filled(f, s)).join(''))]);
   writeFileSync(join(ROOT, file), image);
   if (preview) writeFileSync(join(preview, `${id}.webp`), look);
-  return { id, name, category, blurb, apps, file, bytes: image.length, sha256: sha256(image), ink: s.ink, mark: s.mark, ...(s.values && { values: s.values }), fields: s.fields.map(rounded), ...print };
+  return { id, name, category, blurb, apps, ...(vip && { vip: true }), file, thumb: `planner/pages/${id}-thumb.webp`, bytes: image.length, sha256: sha256(image), ink: s.ink, mark: s.mark, ...(s.values && { values: s.values }), fields: s.fields.map(rounded), ...print };
 }));
 await close();
 const one = (list) => list.map((x) => JSON.stringify(x)).join(',\n');
@@ -1480,7 +1488,7 @@ writeFileSync(join(ROOT, 'planner/pages.json'), `{"version":1,"width":${W * SCAL
 // Refresh this script's own entries in templates.json and leave every other line alone.
 const listFile = join(ROOT, 'planner/templates.json');
 const mine = PAGES.filter((p) => p.apps.includes('planning360'))
-  .map(({ id, name, category, blurb, blocks }) => ({ id: `x-${id}`, name, category, blurb, blocks: blocks.map(toBlock) }));
+  .map(({ id, name, category, blurb, blocks }) => ({ id: `x-${id}`, name, category, blurb, blocks: blocks.map((b) => (Array.isArray(b) ? toBlock(b) : b)) }));
 const ids = new Set(mine.map((t) => t.id));
 const [head, ...rest] = readFileSync(listFile, 'utf8').trimEnd().split('\n');
 const others = rest.slice(0, -1).map((l) => l.replace(/,$/, '')).filter((l) => !ids.has(JSON.parse(l).id));

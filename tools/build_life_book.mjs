@@ -300,7 +300,7 @@ const note = (n) => {
 
 await writeBook({
   folder: `${YEAR}-life`, nav: NAV, ink: INK, mark: MARK, preview: process.argv[3],
-  info: { id: `life-${YEAR}`, name: `Life Planner ${YEAR}`, year: YEAR, apps: ['discipline360', 'mydiary', 'planning360'] },
+  info: { id: `life-${YEAR}`, name: `Life Planner ${YEAR}`, category: 'Planner Essentials', year: YEAR, apps: ['discipline360', 'mydiary', 'planning360'] },
   plan: [
     ['cover', `Life Planner ${YEAR}`, cover], ['index', 'Index', index], ['year-plan', 'Yearly plan', yearPlan], ['year-goals', 'Yearly goals', yearGoals],
     ...range(12).flatMap((m) => [[`month-${two(m)}`, `${MONTHS[m - 1]} ${YEAR}`, () => month(m)], [`budget-${two(m)}`, `${MONTHS[m - 1]} budget`, () => budget(m)]]),

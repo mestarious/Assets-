@@ -514,7 +514,7 @@ const note = (id, n) => {
 
 await writeBook({
   folder: `${YEAR}-wellness`, nav: NAV, ink: INK, mark: '#A94F68', preview: process.argv[3],
-  info: { id: `wellness-${YEAR}`, name: `Life & Wellness ${YEAR}`, year: YEAR, apps: ['discipline360', 'mydiary', 'planning360'] },
+  info: { id: `wellness-${YEAR}`, name: `Life & Wellness ${YEAR}`, category: 'Health & Wellness', year: YEAR, apps: ['discipline360', 'mydiary', 'planning360'] },
   plan: [
     ['cover', `Life & Wellness ${YEAR}`, cover], ['index', 'Index', index],
     ['goals', 'My goals', goals], ...range(4).map((i) => [`goal-${i}`, `Goal ${i}`, () => goal(i), 'goal']),

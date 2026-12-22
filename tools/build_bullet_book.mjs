@@ -151,7 +151,7 @@ function weekPage(n) {
 
 await writeBook({
   folder: `${YEAR}-bullet`, nav: NAV, ink: INK, mark: MARK, preview: process.argv[3],
-  info: { id: `bullet-${YEAR}`, name: `Bullet Journal ${YEAR}`, year: YEAR, apps: ['discipline360', 'mydiary', 'planning360'] },
+  info: { id: `bullet-${YEAR}`, name: `Bullet Journal ${YEAR}`, category: 'Planner Essentials', year: YEAR, apps: ['discipline360', 'mydiary', 'planning360'] },
   plan: [
     ['cover', `Bullet Journal ${YEAR}`, cover], ['owner', 'This journal belongs to', owner], ['start', `Begin ${YEAR}`, start], ['year', `The year ${YEAR}`, year],
     ...range(12).flatMap((m) => [

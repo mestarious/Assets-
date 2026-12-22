@@ -106,6 +106,6 @@ function question(n, q) {
 
 await writeBook({
   folder: 'evening', nav: [], ink: INK, mark: MARK, preview: process.argv[2],
-  info: { id: 'evening', name: 'Questions for the End of the Day', apps: ['discipline360', 'mydiary', 'planning360'] },
+  info: { id: 'evening', name: 'Questions for the End of the Day', category: 'Diary & Journaling', apps: ['discipline360', 'mydiary', 'planning360'] },
   plan: [['cover', 'Questions for the End of the Day', cover], ['index', 'My evenings', index], ...PAGES],
 });

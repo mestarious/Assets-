@@ -109,7 +109,7 @@ function index() {
 
 await writeBook({
   folder: 'daily-reflection', nav: [], ink: INK, mark: MARK, preview: process.argv[2],
-  info: { id: 'daily-reflection', name: 'Daily Reflection Journal', apps: ['discipline360', 'mydiary', 'planning360'] },
+  info: { id: 'daily-reflection', name: 'Daily Reflection Journal', category: 'Diary & Journaling', apps: ['discipline360', 'mydiary', 'planning360'] },
   plan: [
     ['cover', 'Daily Reflection Journal', cover], ['index', 'All days', index],
     ...PAGES.map(([id, title, part]) => [id, title, () => {

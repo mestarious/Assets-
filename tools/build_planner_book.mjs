@@ -407,5 +407,5 @@ const plan = [
 
 await writeBook({
   folder: String(YEAR), nav: NAV, plan, preview, ink: INK, mark: GREEN,
-  info: { id: `planner-${YEAR}`, name: `My Planner ${YEAR}`, year: YEAR, apps: ['discipline360', 'mydiary', 'planning360'] },
+  info: { id: `planner-${YEAR}`, name: `My Planner ${YEAR}`, category: 'Planner Essentials', year: YEAR, apps: ['discipline360', 'mydiary', 'planning360'] },
 });

@@ -104,7 +104,7 @@ function free(n) {
 
 await writeBook({
   folder: 'reflection', nav: [], ink: INK, mark: MARK, preview: process.argv[2],
-  info: { id: 'reflection', name: 'Wellbeing Reflection Journal', apps: ['discipline360', 'mydiary', 'planning360'] },
+  info: { id: 'reflection', name: 'Wellbeing Reflection Journal', category: 'Well-Being', apps: ['discipline360', 'mydiary', 'planning360'] },
   plan: [
     ['cover', 'Wellbeing Reflection Journal', cover],
     ...range(PROMPTS.length).map((n) => [`reflect-${two(n)}`, `Reflection ${n}`, () => reflect(n)]),
