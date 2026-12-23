@@ -2,7 +2,7 @@
 //
 // Usage: node tools/build_life_book.mjs [year] [preview folder]
 // Needs the same packages as build_planner_pages.mjs.
-import { box, calendar, DAY, DAYS, LONG, MONTHS, range, setPage, Sheet, two, writeBook } from './planner_sheet.mjs';
+import { box, calendar, DAY, DAYS, GOLD, LONG, MONTHS, range, setPage, Sheet, two, WATER, writeBook } from './planner_sheet.mjs';
 
 const YEAR = Number(process.argv[2] ?? 2027);
 if (!Number.isInteger(YEAR) || YEAR < 2000 || YEAR > 2100) throw new Error('The year must be a whole number, like 2027');
@@ -61,11 +61,11 @@ class Page extends Sheet {
   }
   when(id, label, text, x = 1010) { this.field('text', id, label, x, 14, R - x, 36); this.values = { ...this.values, [id]: text }; }
   // Eight or so little shapes to colour in.
-  row(id, label, d, n, x, y, step) {
+  row(id, label, d, n, x, y, step, tint) {
     for (const i of range(n)) {
       const cx = x + (i - 1) * step + 19;
       this.raw(`<path transform="translate(${cx} ${y + 19})" d="${d}" fill="none" stroke="${LINE}" stroke-width="2" stroke-linejoin="round"/>`);
-      this.field('rate', `${id}-${i}`, `${label} ${i}`, cx - 19, y, 38, 38, { group: id, value: i });
+      this.field('rate', `${id}-${i}`, `${label} ${i}`, cx - 19, y, 38, 38, { group: id, value: i, tint });
     }
   }
   // A money table: cols [id, name, width]; the last row adds up the columns marked with sum.
@@ -272,9 +272,9 @@ const day = (t) => {
   s.note('focus', "Today's focus", M, T, mw, 160);
   s.panel(M, 304, mw, 166, 'Kind words to myself'); s.ruled('words', 'Kind words to myself', M + 10, 341, mw - 20, 3, 40);
   const say = (y, label) => s.text(M, y - 5, label, 18, { weight: 600 });
-  say(497, 'Water'); s.row('water', 'Glass', DROP, 8, M, 502, 43);
+  say(497, 'Water'); s.row('water', 'Glass', DROP, 8, M, 502, 43, WATER);
   say(571, 'Mood'); s.faces('mood', M, 576, 43, 38);
-  say(645, 'Hours of sleep'); s.row('sleep', 'Hours of sleep', MOON, 8, M, 650, 43);
+  say(645, 'Hours of sleep'); s.row('sleep', 'Hours of sleep', MOON, 8, M, 650, 43, GOLD);
   say(719, 'My day was'); s.stars('rating', 'Day rating', M, 724, 43, 38);
   s.note('notes', 'Notes', M, 790, mw, B - 790);
   s.panel(N, T, nw, 238, 'Self-care today'); for (const i of range(5)) s.todo(`care-${i}`, `Self-care ${i}`, N + 12, T + 38 + i * 38, nw - 24);
@@ -300,7 +300,7 @@ const note = (n) => {
 
 await writeBook({
   folder: `${YEAR}-life`, nav: NAV, ink: INK, mark: MARK, preview: process.argv[3],
-  info: { id: `life-${YEAR}`, name: `Life Planner ${YEAR}`, year: YEAR, apps: ['discipline360', 'mydiary', 'planning360'] },
+  info: { id: `life-${YEAR}`, name: `Life Planner ${YEAR}`, category: 'Planner Essentials', year: YEAR, apps: ['discipline360', 'mydiary', 'planning360'] },
   plan: [
     ['cover', `Life Planner ${YEAR}`, cover], ['index', 'Index', index], ['year-plan', 'Yearly plan', yearPlan], ['year-goals', 'Yearly goals', yearGoals],
     ...range(12).flatMap((m) => [[`month-${two(m)}`, `${MONTHS[m - 1]} ${YEAR}`, () => month(m)], [`budget-${two(m)}`, `${MONTHS[m - 1]} budget`, () => budget(m)]]),
