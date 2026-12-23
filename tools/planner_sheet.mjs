@@ -226,13 +226,6 @@ function findPrinted({ taps, W, H }) {
       ...(base.fontStyle === 'italic' && { italic: true }), ...(gap && { gap: gap * k }), ...(rot && { rot }), ...('hint' in el.dataset && { hint: true }),
     }];
   });
-  // How much wider a word may grow before it meets something else.
-  for (const a of words) {
-    const near = [...taps, ...words.filter((b) => b !== a)].filter((b) => b.y < a.y + a.h * 0.8 && b.y + b.h > a.y + a.h * 0.2);
-    const left = a.x - Math.max(12, ...near.filter((b) => b.x < a.x).map((b) => b.x + b.w)), right = Math.min(W - 12, ...near.filter((b) => b.x > a.x).map((b) => b.x)) - a.x - a.w;
-    const free = a.align === 'middle' ? 2 * Math.min(left, right) : a.align === 'end' ? left : right;
-    a.room = a.rot ? 0 : Math.max(0, Math.min(free - 6, a.w * 3));
-  }
 
   // Separate drawings: shapes with curves, but not a face or star to tap, nor the shape behind a title.
   // A group spread over the page, or over places to write, is only a list of drawings.
@@ -271,6 +264,14 @@ function findPrinted({ taps, W, H }) {
       if (!over) for (const el of b.els) el.style.visibility = 'hidden';
       pictures.push({ x: b.x, y: b.y, w: b.w, h: b.h, id: `picture:${Math.round(b.x)}-${Math.round(b.y)}`, ...(over && { over }) });
     }
+  }
+
+  // How much wider a word may grow before it meets something else.
+  for (const a of words) {
+    const near = [...taps, ...words.filter((b) => b !== a), ...pictures.filter((b) => !holds(a, b) && !holds(b, a))].filter((b) => b.y < a.y + a.h * 0.8 && b.y + b.h > a.y + a.h * 0.2);
+    const left = a.x - Math.max(12, ...near.filter((b) => b.x < a.x).map((b) => b.x + b.w)), right = Math.min(W - 12, ...near.filter((b) => b.x > a.x).map((b) => b.x)) - a.x - a.w;
+    const free = a.align === 'middle' ? 2 * Math.min(left, right) : a.align === 'end' ? left : right;
+    a.room = a.rot ? 0 : Math.max(0, Math.min(free - 6, a.w * 3));
   }
 
   // The outline of what is tapped in each group of faces, stars or circles, in percent of its box.
