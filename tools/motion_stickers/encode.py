@@ -52,6 +52,7 @@ def write_manifest(listing):
         for s in c['stickers']:
             for key in ('file', 'preview'):
                 assert key not in s or (STICKERS / s[key]).is_file(), s[key]
+                assert key not in s or (STICKERS / s[key]).stat().st_size <= 2 << 20, f'{s[key]}: the app refuses files over 2 MB'
     text = json.dumps(manifest, indent=1, ensure_ascii=False) + '\n'
     assert len(text.encode()) < 256 * 1024, 'the app refuses a manifest over 256 KB'
     path.write_text(text)

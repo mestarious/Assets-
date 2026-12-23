@@ -17,6 +17,9 @@ import objects from './objects.mjs';
 import summer from './summer.mjs';
 import christmas from './christmas.mjs';
 import labels from './labels.mjs';
+import festivals from './festivals.mjs';
+import events from './events.mjs';
+import icons from './icons.mjs';
 import { at } from './lib.mjs';
 
 /** Wide art shrunk a little, so its movement stays inside the picture. */
@@ -25,14 +28,18 @@ const shrink = {
   heart_arrow: .84, heart_burning: .86, heart_wings: .92, label_thank_you: .92, object_clapper: .9, social_like_sub_bell: .92,
   social_tap: .92, summer_popsicle: .92, bubble_bam: .92, bubble_boom: .92, bubble_omg: .92, bubble_pow: .92, bubble_wow: .92,
   bubble_shout: .92, bubble_thanks: .94, butterfly_blue: .88, butterfly_gold: .88, butterfly_monarch: .88, butterfly_neon_blue: .88,
+  event_stage_lights: .9, event_cake_slice: .9, event_happy_birthday: .9, event_just_married: .9, event_pram: .92,
+  fest_trick_treat: .92, fest_eid_mubarak: .94, fest_midnight: .94, icon_bell: .9, icon_camera: .92, icon_magnet: .92, icon_pencil: .92, icon_target: .92, icon_unlock: .92,
+  social_bell_toggle: .92, social_combo: .9, social_double_tap: .94, social_gift_rose: .86, social_paper_plane: .86, fest_bats: .88, fest_happy_holi: .9, fest_holi: .74, icon_pin: .84, icon_trash: .82, icon_bulb: .92, social_phone_feed: .94, social_phone_live: .94,
   butterfly_neon_pink: .88, butterfly_purple: .88, butterfly_vintage: .88, butterfly_white: .88,
 };
 const fit = ([pack, label, list]) => [pack, label, list.map(([id, name, art]) =>
   [id, name, shrink[id] ? t => at(256, 256, { s: shrink[id] }, at(-256, -256, {}, art(t))) : art])];
 
-export const packs = [hearts, flowers, ribbons, sparkles, glow, brush, music, buttons, social, arrows, frames, covers, emojis, animals, bubbles, labels, objects, summer, christmas].map(fit);
+export const packs = [social, icons, events, festivals, hearts, flowers, ribbons, sparkles, glow, brush, music, buttons, arrows, frames, covers, emojis, animals, bubbles, labels, objects, summer, christmas].map(fit);
 /** Shown first in the app; points at files of the packs above. */
 export const trending = `glow_soft_round flower_white_hibiscus heart_glossy_red music_wave_white brush_bar bow_black_satin
 butterfly_blue spark_flare_cross spark_crescent object_film_countdown cover_mosaic_square cat_orange_shy emoji_blue_king_shush
 arrow_red_hand frame_heart_string social_like_sub_bell button_phone social_comment_dots social_live social_love_mail heart_neon_duo
-glow_smoke_white music_player_glass summer_palm_island xmas_tree object_fire bubble_wow emoji_heart_eyes`.split(/\s+/);
+glow_smoke_white music_player_glass summer_palm_island xmas_tree object_fire bubble_wow emoji_heart_eyes
+fest_new_year_2027 event_happy_birthday social_followers icon_camera fest_eid_mubarak event_party_time social_phone_feed icon_bell`.split(/\s+/);

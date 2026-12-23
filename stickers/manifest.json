@@ -173,6 +173,1209 @@
      "file": "emojis/emoji_heart_eyes.webp",
      "preview": "emojis/emoji_heart_eyes_s.webp",
      "label": "Heart eyes"
+    },
+    {
+     "id": "fest_new_year_2027",
+     "file": "festivals/fest_new_year_2027.webp",
+     "preview": "festivals/fest_new_year_2027_s.webp",
+     "label": "Happy new year 2027"
+    },
+    {
+     "id": "event_happy_birthday",
+     "file": "events/event_happy_birthday.webp",
+     "preview": "events/event_happy_birthday_s.webp",
+     "label": "Happy birthday"
+    },
+    {
+     "id": "social_followers",
+     "file": "social/social_followers.webp",
+     "preview": "social/social_followers_s.webp",
+     "label": "Follower counter"
+    },
+    {
+     "id": "icon_camera",
+     "file": "icons/icon_camera.webp",
+     "preview": "icons/icon_camera_s.webp",
+     "label": "Camera"
+    },
+    {
+     "id": "fest_eid_mubarak",
+     "file": "festivals/fest_eid_mubarak.webp",
+     "preview": "festivals/fest_eid_mubarak_s.webp",
+     "label": "Eid Mubarak"
+    },
+    {
+     "id": "event_party_time",
+     "file": "events/event_party_time.webp",
+     "preview": "events/event_party_time_s.webp",
+     "label": "Party time neon"
+    },
+    {
+     "id": "social_phone_feed",
+     "file": "social/social_phone_feed.webp",
+     "preview": "social/social_phone_feed_s.webp",
+     "label": "Phone feed"
+    },
+    {
+     "id": "icon_bell",
+     "file": "icons/icon_bell.webp",
+     "preview": "icons/icon_bell_s.webp",
+     "label": "Golden bell"
+    }
+   ]
+  },
+  {
+   "id": "social",
+   "label": "Social",
+   "stickers": [
+    {
+     "id": "social_like_bubble",
+     "file": "social/social_like_bubble.webp",
+     "preview": "social/social_like_bubble_s.webp",
+     "label": "Like notification"
+    },
+    {
+     "id": "social_like_count",
+     "file": "social/social_like_count.webp",
+     "preview": "social/social_like_count_s.webp",
+     "label": "Like counter"
+    },
+    {
+     "id": "social_comment_dots",
+     "file": "social/social_comment_dots.webp",
+     "preview": "social/social_comment_dots_s.webp",
+     "label": "Typing bubble"
+    },
+    {
+     "id": "social_comment_pop",
+     "file": "social/social_comment_pop.webp",
+     "preview": "social/social_comment_pop_s.webp",
+     "label": "Comment label"
+    },
+    {
+     "id": "social_question_chat",
+     "file": "social/social_question_chat.webp",
+     "preview": "social/social_question_chat_s.webp",
+     "label": "Question and answer"
+    },
+    {
+     "id": "social_subscribe",
+     "file": "social/social_subscribe.webp",
+     "preview": "social/social_subscribe_s.webp",
+     "label": "Subscribe click"
+    },
+    {
+     "id": "social_like_sub_bell",
+     "file": "social/social_like_sub_bell.webp",
+     "preview": "social/social_like_sub_bell_s.webp",
+     "label": "Like, subscribe, bell"
+    },
+    {
+     "id": "social_live",
+     "file": "social/social_live.webp",
+     "preview": "social/social_live_s.webp",
+     "label": "Live badge"
+    },
+    {
+     "id": "social_rec",
+     "file": "social/social_rec.webp",
+     "preview": "social/social_rec_s.webp",
+     "label": "Recording"
+    },
+    {
+     "id": "social_follow_avatar",
+     "file": "social/social_follow_avatar.webp",
+     "preview": "social/social_follow_avatar_s.webp",
+     "label": "Follow profile"
+    },
+    {
+     "id": "social_follow_button",
+     "file": "social/social_follow_button.webp",
+     "preview": "social/social_follow_button_s.webp",
+     "label": "Follow button"
+    },
+    {
+     "id": "social_love_mail",
+     "file": "social/social_love_mail.webp",
+     "preview": "social/social_love_mail_s.webp",
+     "label": "Sending love"
+    },
+    {
+     "id": "social_share",
+     "file": "social/social_share.webp",
+     "preview": "social/social_share_s.webp",
+     "label": "Share button"
+    },
+    {
+     "id": "social_like_share",
+     "file": "social/social_like_share.webp",
+     "preview": "social/social_like_share_s.webp",
+     "label": "Like and share"
+    },
+    {
+     "id": "social_link_bio",
+     "file": "social/social_link_bio.webp",
+     "preview": "social/social_link_bio_s.webp",
+     "label": "Link in bio"
+    },
+    {
+     "id": "social_swipe_up",
+     "file": "social/social_swipe_up.webp",
+     "preview": "social/social_swipe_up_s.webp",
+     "label": "Swipe up"
+    },
+    {
+     "id": "social_tap",
+     "file": "social/social_tap.webp",
+     "preview": "social/social_tap_s.webp",
+     "label": "Tap here"
+    },
+    {
+     "id": "social_notification",
+     "file": "social/social_notification.webp",
+     "preview": "social/social_notification_s.webp",
+     "label": "Bell alert"
+    },
+    {
+     "id": "social_views",
+     "file": "social/social_views.webp",
+     "preview": "social/social_views_s.webp",
+     "label": "View counter"
+    },
+    {
+     "id": "social_verified",
+     "file": "social/social_verified.webp",
+     "preview": "social/social_verified_s.webp",
+     "label": "Verified tick"
+    },
+    {
+     "id": "social_new_post",
+     "file": "social/social_new_post.webp",
+     "preview": "social/social_new_post_s.webp",
+     "label": "New post"
+    },
+    {
+     "id": "social_story_ring",
+     "file": "social/social_story_ring.webp",
+     "preview": "social/social_story_ring_s.webp",
+     "label": "Story ring"
+    },
+    {
+     "id": "social_poll",
+     "file": "social/social_poll.webp",
+     "preview": "social/social_poll_s.webp",
+     "label": "Poll"
+    },
+    {
+     "id": "social_tile_heart",
+     "file": "social/social_tile_heart.webp",
+     "preview": "social/social_tile_heart_s.webp",
+     "label": "3D like"
+    },
+    {
+     "id": "social_tile_thumb",
+     "file": "social/social_tile_thumb.webp",
+     "preview": "social/social_tile_thumb_s.webp",
+     "label": "3D thumbs up"
+    },
+    {
+     "id": "social_tile_comment",
+     "file": "social/social_tile_comment.webp",
+     "preview": "social/social_tile_comment_s.webp",
+     "label": "3D comment"
+    },
+    {
+     "id": "social_tile_share",
+     "file": "social/social_tile_share.webp",
+     "preview": "social/social_tile_share_s.webp",
+     "label": "3D share"
+    },
+    {
+     "id": "social_tile_save",
+     "file": "social/social_tile_save.webp",
+     "preview": "social/social_tile_save_s.webp",
+     "label": "3D save"
+    },
+    {
+     "id": "social_tile_bell",
+     "file": "social/social_tile_bell.webp",
+     "preview": "social/social_tile_bell_s.webp",
+     "label": "3D notification"
+    },
+    {
+     "id": "social_tile_video",
+     "file": "social/social_tile_video.webp",
+     "preview": "social/social_tile_video_s.webp",
+     "label": "3D video"
+    },
+    {
+     "id": "social_tile_camera",
+     "file": "social/social_tile_camera.webp",
+     "preview": "social/social_tile_camera_s.webp",
+     "label": "3D photo"
+    },
+    {
+     "id": "social_tile_repost",
+     "file": "social/social_tile_repost.webp",
+     "preview": "social/social_tile_repost_s.webp",
+     "label": "3D repost"
+    },
+    {
+     "id": "social_tile_hashtag",
+     "file": "social/social_tile_hashtag.webp",
+     "preview": "social/social_tile_hashtag_s.webp",
+     "label": "3D hashtag"
+    },
+    {
+     "id": "social_tile_mention",
+     "file": "social/social_tile_mention.webp",
+     "preview": "social/social_tile_mention_s.webp",
+     "label": "3D mention"
+    },
+    {
+     "id": "social_tile_follow",
+     "file": "social/social_tile_follow.webp",
+     "preview": "social/social_tile_follow_s.webp",
+     "label": "3D follow"
+    },
+    {
+     "id": "social_hearts_stream",
+     "file": "social/social_hearts_stream.webp",
+     "preview": "social/social_hearts_stream_s.webp",
+     "label": "Live hearts"
+    },
+    {
+     "id": "social_emoji_stream",
+     "file": "social/social_emoji_stream.webp",
+     "preview": "social/social_emoji_stream_s.webp",
+     "label": "Emoji reactions"
+    },
+    {
+     "id": "social_reaction_bar",
+     "file": "social/social_reaction_bar.webp",
+     "preview": "social/social_reaction_bar_s.webp",
+     "label": "Reaction bar"
+    },
+    {
+     "id": "social_double_tap",
+     "file": "social/social_double_tap.webp",
+     "preview": "social/social_double_tap_s.webp",
+     "label": "Double tap heart"
+    },
+    {
+     "id": "social_phone_feed",
+     "file": "social/social_phone_feed.webp",
+     "preview": "social/social_phone_feed_s.webp",
+     "label": "Phone feed"
+    },
+    {
+     "id": "social_phone_live",
+     "file": "social/social_phone_live.webp",
+     "preview": "social/social_phone_live_s.webp",
+     "label": "Live on phone"
+    },
+    {
+     "id": "social_notes_stack",
+     "file": "social/social_notes_stack.webp",
+     "preview": "social/social_notes_stack_s.webp",
+     "label": "Notification stack"
+    },
+    {
+     "id": "social_followers",
+     "file": "social/social_followers.webp",
+     "preview": "social/social_followers_s.webp",
+     "label": "Follower counter"
+    },
+    {
+     "id": "social_progress_post",
+     "file": "social/social_progress_post.webp",
+     "preview": "social/social_progress_post_s.webp",
+     "label": "Uploading post"
+    },
+    {
+     "id": "social_video_bar",
+     "file": "social/social_video_bar.webp",
+     "preview": "social/social_video_bar_s.webp",
+     "label": "Video player"
+    },
+    {
+     "id": "social_bell_toggle",
+     "file": "social/social_bell_toggle.webp",
+     "preview": "social/social_bell_toggle_s.webp",
+     "label": "Turn on alerts"
+    },
+    {
+     "id": "social_paper_plane",
+     "file": "social/social_paper_plane.webp",
+     "preview": "social/social_paper_plane_s.webp",
+     "label": "Message sent"
+    },
+    {
+     "id": "social_gift_rose",
+     "file": "social/social_gift_rose.webp",
+     "preview": "social/social_gift_rose_s.webp",
+     "label": "Live gift"
+    },
+    {
+     "id": "social_ring_light",
+     "file": "social/social_ring_light.webp",
+     "preview": "social/social_ring_light_s.webp",
+     "label": "Creator setup"
+    },
+    {
+     "id": "social_award",
+     "file": "social/social_award.webp",
+     "preview": "social/social_award_s.webp",
+     "label": "Creator award"
+    },
+    {
+     "id": "social_analytics",
+     "file": "social/social_analytics.webp",
+     "preview": "social/social_analytics_s.webp",
+     "label": "Growing views"
+    },
+    {
+     "id": "social_combo",
+     "file": "social/social_combo.webp",
+     "preview": "social/social_combo_s.webp",
+     "label": "Like combo"
+    },
+    {
+     "id": "social_follow_more",
+     "file": "social/social_follow_more.webp",
+     "preview": "social/social_follow_more_s.webp",
+     "label": "Follow for more"
+    },
+    {
+     "id": "social_save_this",
+     "file": "social/social_save_this.webp",
+     "preview": "social/social_save_this_s.webp",
+     "label": "Save this post"
+    },
+    {
+     "id": "social_share_friend",
+     "file": "social/social_share_friend.webp",
+     "preview": "social/social_share_friend_s.webp",
+     "label": "Send to a friend"
+    },
+    {
+     "id": "social_comment_below",
+     "file": "social/social_comment_below.webp",
+     "preview": "social/social_comment_below_s.webp",
+     "label": "Comment below"
+    },
+    {
+     "id": "social_tag_friend",
+     "file": "social/social_tag_friend.webp",
+     "preview": "social/social_tag_friend_s.webp",
+     "label": "Tag a friend"
+    },
+    {
+     "id": "social_viral",
+     "file": "social/social_viral.webp",
+     "preview": "social/social_viral_s.webp",
+     "label": "Going viral"
+    },
+    {
+     "id": "social_go_live_count",
+     "file": "social/social_go_live_count.webp",
+     "preview": "social/social_go_live_count_s.webp",
+     "label": "Live countdown"
+    }
+   ]
+  },
+  {
+   "id": "icons",
+   "label": "Icons",
+   "stickers": [
+    {
+     "id": "icon_camera",
+     "file": "icons/icon_camera.webp",
+     "preview": "icons/icon_camera_s.webp",
+     "label": "Camera"
+    },
+    {
+     "id": "icon_studio_mic",
+     "file": "icons/icon_studio_mic.webp",
+     "preview": "icons/icon_studio_mic_s.webp",
+     "label": "Studio mic"
+    },
+    {
+     "id": "icon_bell",
+     "file": "icons/icon_bell.webp",
+     "preview": "icons/icon_bell_s.webp",
+     "label": "Golden bell"
+    },
+    {
+     "id": "icon_unlock",
+     "file": "icons/icon_unlock.webp",
+     "preview": "icons/icon_unlock_s.webp",
+     "label": "Unlock"
+    },
+    {
+     "id": "icon_key",
+     "file": "icons/icon_key.webp",
+     "preview": "icons/icon_key_s.webp",
+     "label": "Golden key"
+    },
+    {
+     "id": "icon_search",
+     "file": "icons/icon_search.webp",
+     "preview": "icons/icon_search_s.webp",
+     "label": "Magnifier"
+    },
+    {
+     "id": "icon_gears",
+     "file": "icons/icon_gears.webp",
+     "preview": "icons/icon_gears_s.webp",
+     "label": "Gears"
+    },
+    {
+     "id": "icon_battery",
+     "file": "icons/icon_battery.webp",
+     "preview": "icons/icon_battery_s.webp",
+     "label": "Charging"
+    },
+    {
+     "id": "icon_wifi",
+     "file": "icons/icon_wifi.webp",
+     "preview": "icons/icon_wifi_s.webp",
+     "label": "Wi-Fi signal"
+    },
+    {
+     "id": "icon_pin",
+     "file": "icons/icon_pin.webp",
+     "preview": "icons/icon_pin_s.webp",
+     "label": "Map pin"
+    },
+    {
+     "id": "icon_calendar",
+     "file": "icons/icon_calendar.webp",
+     "preview": "icons/icon_calendar_s.webp",
+     "label": "Calendar"
+    },
+    {
+     "id": "icon_folder",
+     "file": "icons/icon_folder.webp",
+     "preview": "icons/icon_folder_s.webp",
+     "label": "Folder"
+    },
+    {
+     "id": "icon_trash",
+     "file": "icons/icon_trash.webp",
+     "preview": "icons/icon_trash_s.webp",
+     "label": "Delete"
+    },
+    {
+     "id": "icon_pencil",
+     "file": "icons/icon_pencil.webp",
+     "preview": "icons/icon_pencil_s.webp",
+     "label": "Writing"
+    },
+    {
+     "id": "icon_palette",
+     "file": "icons/icon_palette.webp",
+     "preview": "icons/icon_palette_s.webp",
+     "label": "Paint palette"
+    },
+    {
+     "id": "icon_bulb",
+     "file": "icons/icon_bulb.webp",
+     "preview": "icons/icon_bulb_s.webp",
+     "label": "Bright idea"
+    },
+    {
+     "id": "icon_shopping_bag",
+     "file": "icons/icon_shopping_bag.webp",
+     "preview": "icons/icon_shopping_bag_s.webp",
+     "label": "Shopping bag"
+    },
+    {
+     "id": "icon_cart",
+     "file": "icons/icon_cart.webp",
+     "preview": "icons/icon_cart_s.webp",
+     "label": "Full cart"
+    },
+    {
+     "id": "icon_card",
+     "file": "icons/icon_card.webp",
+     "preview": "icons/icon_card_s.webp",
+     "label": "Pay by card"
+    },
+    {
+     "id": "icon_wallet",
+     "file": "icons/icon_wallet.webp",
+     "preview": "icons/icon_wallet_s.webp",
+     "label": "Wallet"
+    },
+    {
+     "id": "icon_chart",
+     "file": "icons/icon_chart.webp",
+     "preview": "icons/icon_chart_s.webp",
+     "label": "Growth chart"
+    },
+    {
+     "id": "icon_target",
+     "file": "icons/icon_target.webp",
+     "preview": "icons/icon_target_s.webp",
+     "label": "Bullseye"
+    },
+    {
+     "id": "icon_shield",
+     "file": "icons/icon_shield.webp",
+     "preview": "icons/icon_shield_s.webp",
+     "label": "Protected"
+    },
+    {
+     "id": "icon_globe",
+     "file": "icons/icon_globe.webp",
+     "preview": "icons/icon_globe_s.webp",
+     "label": "Spinning globe"
+    },
+    {
+     "id": "icon_plane",
+     "file": "icons/icon_plane.webp",
+     "preview": "icons/icon_plane_s.webp",
+     "label": "Travel by plane"
+    },
+    {
+     "id": "icon_car",
+     "file": "icons/icon_car.webp",
+     "preview": "icons/icon_car_s.webp",
+     "label": "Driving car"
+    },
+    {
+     "id": "icon_headphones",
+     "file": "icons/icon_headphones.webp",
+     "preview": "icons/icon_headphones_s.webp",
+     "label": "Headphones"
+    },
+    {
+     "id": "icon_gamepad",
+     "file": "icons/icon_gamepad.webp",
+     "preview": "icons/icon_gamepad_s.webp",
+     "label": "Game controller"
+    },
+    {
+     "id": "icon_laptop",
+     "file": "icons/icon_laptop.webp",
+     "preview": "icons/icon_laptop_s.webp",
+     "label": "Laptop"
+    },
+    {
+     "id": "icon_cloud_sync",
+     "file": "icons/icon_cloud_sync.webp",
+     "preview": "icons/icon_cloud_sync_s.webp",
+     "label": "Cloud upload"
+    },
+    {
+     "id": "icon_coffee",
+     "file": "icons/icon_coffee.webp",
+     "preview": "icons/icon_coffee_s.webp",
+     "label": "Coffee break"
+    },
+    {
+     "id": "icon_book",
+     "file": "icons/icon_book.webp",
+     "preview": "icons/icon_book_s.webp",
+     "label": "Open book"
+    },
+    {
+     "id": "icon_stopwatch",
+     "file": "icons/icon_stopwatch.webp",
+     "preview": "icons/icon_stopwatch_s.webp",
+     "label": "Stopwatch"
+    },
+    {
+     "id": "icon_medal",
+     "file": "icons/icon_medal.webp",
+     "preview": "icons/icon_medal_s.webp",
+     "label": "Gold medal"
+    },
+    {
+     "id": "icon_magnet",
+     "file": "icons/icon_magnet.webp",
+     "preview": "icons/icon_magnet_s.webp",
+     "label": "Attention magnet"
+    },
+    {
+     "id": "icon_megaphone",
+     "file": "icons/icon_megaphone.webp",
+     "preview": "icons/icon_megaphone_s.webp",
+     "label": "Megaphone"
+    },
+    {
+     "id": "waveform_white",
+     "file": "icons/waveform_white.png",
+     "label": "Waveform"
+    },
+    {
+     "id": "waveform_gray",
+     "file": "icons/waveform_gray.png",
+     "label": "Waveform 2"
+    },
+    {
+     "id": "social_cta_v2",
+     "file": "icons/social_cta_v2.png",
+     "label": "Like · Comment · Share"
+    },
+    {
+     "id": "loading_spinner",
+     "file": "icons/loading_spinner.png",
+     "label": "Loading"
+    },
+    {
+     "id": "music_player_v2",
+     "file": "icons/music_player_v2.png",
+     "label": "Music player"
+    },
+    {
+     "id": "subscribe_red_v2",
+     "file": "icons/subscribe_red_v2.png",
+     "label": "Subscribe"
+    },
+    {
+     "id": "like_circle_v2",
+     "file": "icons/like_circle_v2.png",
+     "label": "Like"
+    },
+    {
+     "id": "subscribe_simple",
+     "file": "icons/subscribe_simple.png",
+     "label": "Subscribe"
+    },
+    {
+     "id": "subscribed_pill",
+     "file": "icons/subscribed_pill.png",
+     "label": "Subscribed"
+    },
+    {
+     "id": "subscribe_yt",
+     "file": "icons/subscribe_yt.png",
+     "label": "Subscribe (logo)"
+    },
+    {
+     "id": "like_pink_v2",
+     "file": "icons/like_pink_v2.png",
+     "label": "Like 2"
+    },
+    {
+     "id": "bar_chart",
+     "file": "icons/bar_chart.png",
+     "label": "Equalizer"
+    },
+    {
+     "id": "share_comment_v2",
+     "file": "icons/share_comment_v2.png",
+     "label": "Share + Comment"
+    },
+    {
+     "id": "countdown_3",
+     "file": "icons/countdown_3.png",
+     "label": "Countdown"
+    },
+    {
+     "id": "music_card_v2",
+     "file": "icons/music_card_v2.png",
+     "label": "Now playing"
+    },
+    {
+     "id": "bell_notify",
+     "file": "icons/bell_notify.png",
+     "label": "Notification bell"
+    },
+    {
+     "id": "follow_pink",
+     "file": "icons/follow_pink.png",
+     "label": "Follow"
+    },
+    {
+     "id": "heart_count",
+     "file": "icons/heart_count.png",
+     "label": "Heart"
+    },
+    {
+     "id": "comment_bubble",
+     "file": "icons/comment_bubble.png",
+     "label": "Comment"
+    },
+    {
+     "id": "verified_badge",
+     "file": "icons/verified_badge.png",
+     "label": "Verified"
+    },
+    {
+     "id": "location_pin",
+     "file": "icons/location_pin.png",
+     "label": "Location"
+    },
+    {
+     "id": "link_in_bio",
+     "file": "icons/link_in_bio.png",
+     "label": "Link in bio"
+    },
+    {
+     "id": "swipe_up",
+     "file": "icons/swipe_up.png",
+     "label": "Swipe up"
+    },
+    {
+     "id": "play_button",
+     "file": "icons/play_button.png",
+     "label": "Play"
+    },
+    {
+     "id": "rec_dot",
+     "file": "icons/rec_dot.png",
+     "label": "REC"
+    },
+    {
+     "id": "live_badge",
+     "file": "icons/live_badge.png",
+     "label": "LIVE"
+    },
+    {
+     "id": "save_bookmark",
+     "file": "icons/save_bookmark.png",
+     "label": "Save"
+    }
+   ]
+  },
+  {
+   "id": "events",
+   "label": "Parties & events",
+   "stickers": [
+    {
+     "id": "event_happy_birthday",
+     "file": "events/event_happy_birthday.webp",
+     "preview": "events/event_happy_birthday_s.webp",
+     "label": "Happy birthday"
+    },
+    {
+     "id": "event_cake_slice",
+     "file": "events/event_cake_slice.webp",
+     "preview": "events/event_cake_slice_s.webp",
+     "label": "Cake slice"
+    },
+    {
+     "id": "event_party_hat",
+     "file": "events/event_party_hat.webp",
+     "preview": "events/event_party_hat_s.webp",
+     "label": "Party hat"
+    },
+    {
+     "id": "event_bunting",
+     "file": "events/event_bunting.webp",
+     "preview": "events/event_bunting_s.webp",
+     "label": "Party flags"
+    },
+    {
+     "id": "event_balloons_bunch",
+     "file": "events/event_balloons_bunch.webp",
+     "preview": "events/event_balloons_bunch_s.webp",
+     "label": "Balloon bunch"
+    },
+    {
+     "id": "event_foil_heart",
+     "file": "events/event_foil_heart.webp",
+     "preview": "events/event_foil_heart_s.webp",
+     "label": "Heart balloon"
+    },
+    {
+     "id": "event_foil_one",
+     "file": "events/event_foil_one.webp",
+     "preview": "events/event_foil_one_s.webp",
+     "label": "Number one balloon"
+    },
+    {
+     "id": "event_eighteen",
+     "file": "events/event_eighteen.webp",
+     "preview": "events/event_eighteen_s.webp",
+     "label": "Eighteen balloons"
+    },
+    {
+     "id": "event_gift_stack",
+     "file": "events/event_gift_stack.webp",
+     "preview": "events/event_gift_stack_s.webp",
+     "label": "Gift stack"
+    },
+    {
+     "id": "event_party_blower",
+     "file": "events/event_party_blower.webp",
+     "preview": "events/event_party_blower_s.webp",
+     "label": "Party blower"
+    },
+    {
+     "id": "event_party_time",
+     "file": "events/event_party_time.webp",
+     "preview": "events/event_party_time_s.webp",
+     "label": "Party time neon"
+    },
+    {
+     "id": "event_champagne",
+     "file": "events/event_champagne.webp",
+     "preview": "events/event_champagne_s.webp",
+     "label": "Champagne toast"
+    },
+    {
+     "id": "event_bottle_pop",
+     "file": "events/event_bottle_pop.webp",
+     "preview": "events/event_bottle_pop_s.webp",
+     "label": "Champagne pop"
+    },
+    {
+     "id": "event_congrats",
+     "file": "events/event_congrats.webp",
+     "preview": "events/event_congrats_s.webp",
+     "label": "Congratulations"
+    },
+    {
+     "id": "event_well_done",
+     "file": "events/event_well_done.webp",
+     "preview": "events/event_well_done_s.webp",
+     "label": "Well done stamp"
+    },
+    {
+     "id": "event_grad_cap",
+     "file": "events/event_grad_cap.webp",
+     "preview": "events/event_grad_cap_s.webp",
+     "label": "Graduation cap"
+    },
+    {
+     "id": "event_diploma",
+     "file": "events/event_diploma.webp",
+     "preview": "events/event_diploma_s.webp",
+     "label": "Diploma"
+    },
+    {
+     "id": "event_class_of",
+     "file": "events/event_class_of.webp",
+     "preview": "events/event_class_of_s.webp",
+     "label": "Class of 2027"
+    },
+    {
+     "id": "event_wedding_rings",
+     "file": "events/event_wedding_rings.webp",
+     "preview": "events/event_wedding_rings_s.webp",
+     "label": "Wedding rings"
+    },
+    {
+     "id": "event_just_married",
+     "file": "events/event_just_married.webp",
+     "preview": "events/event_just_married_s.webp",
+     "label": "Just married"
+    },
+    {
+     "id": "event_wedding_cake",
+     "file": "events/event_wedding_cake.webp",
+     "preview": "events/event_wedding_cake_s.webp",
+     "label": "Wedding cake"
+    },
+    {
+     "id": "event_bouquet",
+     "file": "events/event_bouquet.webp",
+     "preview": "events/event_bouquet_s.webp",
+     "label": "Bridal bouquet"
+    },
+    {
+     "id": "event_save_date",
+     "file": "events/event_save_date.webp",
+     "preview": "events/event_save_date_s.webp",
+     "label": "Save the date"
+    },
+    {
+     "id": "event_invite",
+     "file": "events/event_invite.webp",
+     "preview": "events/event_invite_s.webp",
+     "label": "You are invited"
+    },
+    {
+     "id": "event_baby_bottle",
+     "file": "events/event_baby_bottle.webp",
+     "preview": "events/event_baby_bottle_s.webp",
+     "label": "Baby bottle"
+    },
+    {
+     "id": "event_pram",
+     "file": "events/event_pram.webp",
+     "preview": "events/event_pram_s.webp",
+     "label": "Baby pram"
+    },
+    {
+     "id": "event_its_a_girl",
+     "file": "events/event_its_a_girl.webp",
+     "preview": "events/event_its_a_girl_s.webp",
+     "label": "It's a girl"
+    },
+    {
+     "id": "event_its_a_boy",
+     "file": "events/event_its_a_boy.webp",
+     "preview": "events/event_its_a_boy_s.webp",
+     "label": "It's a boy"
+    },
+    {
+     "id": "event_ticket",
+     "file": "events/event_ticket.webp",
+     "preview": "events/event_ticket_s.webp",
+     "label": "Admit one"
+    },
+    {
+     "id": "event_popcorn",
+     "file": "events/event_popcorn.webp",
+     "preview": "events/event_popcorn_s.webp",
+     "label": "Popcorn"
+    },
+    {
+     "id": "event_stage_lights",
+     "file": "events/event_stage_lights.webp",
+     "preview": "events/event_stage_lights_s.webp",
+     "label": "Stage lights"
+    },
+    {
+     "id": "event_live_music",
+     "file": "events/event_live_music.webp",
+     "preview": "events/event_live_music_s.webp",
+     "label": "Electric guitar"
+    },
+    {
+     "id": "event_football",
+     "file": "events/event_football.webp",
+     "preview": "events/event_football_s.webp",
+     "label": "Football match"
+    },
+    {
+     "id": "event_countdown_ten",
+     "file": "events/event_countdown_ten.webp",
+     "preview": "events/event_countdown_ten_s.webp",
+     "label": "Flip countdown"
+    },
+    {
+     "id": "event_fireworks",
+     "file": "events/event_fireworks.webp",
+     "preview": "events/event_fireworks_s.webp",
+     "label": "Fireworks show"
+    }
+   ]
+  },
+  {
+   "id": "festivals",
+   "label": "Festivals",
+   "stickers": [
+    {
+     "id": "fest_eid_moon",
+     "file": "festivals/fest_eid_moon.webp",
+     "preview": "festivals/fest_eid_moon_s.webp",
+     "label": "Eid moon"
+    },
+    {
+     "id": "fest_eid_mubarak",
+     "file": "festivals/fest_eid_mubarak.webp",
+     "preview": "festivals/fest_eid_mubarak_s.webp",
+     "label": "Eid Mubarak"
+    },
+    {
+     "id": "fest_ramadan_kareem",
+     "file": "festivals/fest_ramadan_kareem.webp",
+     "preview": "festivals/fest_ramadan_kareem_s.webp",
+     "label": "Ramadan Kareem"
+    },
+    {
+     "id": "fest_lantern_gold",
+     "file": "festivals/fest_lantern_gold.webp",
+     "preview": "festivals/fest_lantern_gold_s.webp",
+     "label": "Golden lantern"
+    },
+    {
+     "id": "fest_lantern_trio",
+     "file": "festivals/fest_lantern_trio.webp",
+     "preview": "festivals/fest_lantern_trio_s.webp",
+     "label": "Three lanterns"
+    },
+    {
+     "id": "fest_mosque",
+     "file": "festivals/fest_mosque.webp",
+     "preview": "festivals/fest_mosque_s.webp",
+     "label": "Mosque at night"
+    },
+    {
+     "id": "fest_dates_bowl",
+     "file": "festivals/fest_dates_bowl.webp",
+     "preview": "festivals/fest_dates_bowl_s.webp",
+     "label": "Bowl of dates"
+    },
+    {
+     "id": "fest_eid_sheep",
+     "file": "festivals/fest_eid_sheep.webp",
+     "preview": "festivals/fest_eid_sheep_s.webp",
+     "label": "Eid sheep"
+    },
+    {
+     "id": "fest_ketupat",
+     "file": "festivals/fest_ketupat.webp",
+     "preview": "festivals/fest_ketupat_s.webp",
+     "label": "Ketupat"
+    },
+    {
+     "id": "fest_diya",
+     "file": "festivals/fest_diya.webp",
+     "preview": "festivals/fest_diya_s.webp",
+     "label": "Diwali diya"
+    },
+    {
+     "id": "fest_happy_diwali",
+     "file": "festivals/fest_happy_diwali.webp",
+     "preview": "festivals/fest_happy_diwali_s.webp",
+     "label": "Happy Diwali"
+    },
+    {
+     "id": "fest_rangoli",
+     "file": "festivals/fest_rangoli.webp",
+     "preview": "festivals/fest_rangoli_s.webp",
+     "label": "Rangoli"
+    },
+    {
+     "id": "fest_sparkler",
+     "file": "festivals/fest_sparkler.webp",
+     "preview": "festivals/fest_sparkler_s.webp",
+     "label": "Sparkler"
+    },
+    {
+     "id": "fest_holi",
+     "file": "festivals/fest_holi.webp",
+     "preview": "festivals/fest_holi_s.webp",
+     "label": "Holi colours"
+    },
+    {
+     "id": "fest_happy_holi",
+     "file": "festivals/fest_happy_holi.webp",
+     "preview": "festivals/fest_happy_holi_s.webp",
+     "label": "Happy Holi"
+    },
+    {
+     "id": "fest_pumpkin",
+     "file": "festivals/fest_pumpkin.webp",
+     "preview": "festivals/fest_pumpkin_s.webp",
+     "label": "Halloween pumpkin"
+    },
+    {
+     "id": "fest_ghost",
+     "file": "festivals/fest_ghost.webp",
+     "preview": "festivals/fest_ghost_s.webp",
+     "label": "Cute ghost"
+    },
+    {
+     "id": "fest_bats",
+     "file": "festivals/fest_bats.webp",
+     "preview": "festivals/fest_bats_s.webp",
+     "label": "Flying bats"
+    },
+    {
+     "id": "fest_witch_hat",
+     "file": "festivals/fest_witch_hat.webp",
+     "preview": "festivals/fest_witch_hat_s.webp",
+     "label": "Witch hat"
+    },
+    {
+     "id": "fest_cauldron",
+     "file": "festivals/fest_cauldron.webp",
+     "preview": "festivals/fest_cauldron_s.webp",
+     "label": "Bubbling cauldron"
+    },
+    {
+     "id": "fest_trick_treat",
+     "file": "festivals/fest_trick_treat.webp",
+     "preview": "festivals/fest_trick_treat_s.webp",
+     "label": "Trick or treat"
+    },
+    {
+     "id": "fest_rose_valentine",
+     "file": "festivals/fest_rose_valentine.webp",
+     "preview": "festivals/fest_rose_valentine_s.webp",
+     "label": "Valentine rose"
+    },
+    {
+     "id": "fest_choco_box",
+     "file": "festivals/fest_choco_box.webp",
+     "preview": "festivals/fest_choco_box_s.webp",
+     "label": "Chocolate box"
+    },
+    {
+     "id": "fest_be_mine",
+     "file": "festivals/fest_be_mine.webp",
+     "preview": "festivals/fest_be_mine_s.webp",
+     "label": "Candy heart"
+    },
+    {
+     "id": "fest_teddy_heart",
+     "file": "festivals/fest_teddy_heart.webp",
+     "preview": "festivals/fest_teddy_heart_s.webp",
+     "label": "Teddy with heart"
+    },
+    {
+     "id": "fest_new_year_2027",
+     "file": "festivals/fest_new_year_2027.webp",
+     "preview": "festivals/fest_new_year_2027_s.webp",
+     "label": "Happy new year 2027"
+    },
+    {
+     "id": "fest_midnight",
+     "file": "festivals/fest_midnight.webp",
+     "preview": "festivals/fest_midnight_s.webp",
+     "label": "Midnight clock"
+    },
+    {
+     "id": "fest_easter_eggs",
+     "file": "festivals/fest_easter_eggs.webp",
+     "preview": "festivals/fest_easter_eggs_s.webp",
+     "label": "Easter eggs"
+    },
+    {
+     "id": "fest_easter_bunny",
+     "file": "festivals/fest_easter_bunny.webp",
+     "preview": "festivals/fest_easter_bunny_s.webp",
+     "label": "Bunny in an egg"
+    },
+    {
+     "id": "fest_red_lantern",
+     "file": "festivals/fest_red_lantern.webp",
+     "preview": "festivals/fest_red_lantern_s.webp",
+     "label": "Lunar lantern"
+    },
+    {
+     "id": "fest_red_envelope",
+     "file": "festivals/fest_red_envelope.webp",
+     "preview": "festivals/fest_red_envelope_s.webp",
+     "label": "Lucky envelope"
+    },
+    {
+     "id": "fest_firecrackers",
+     "file": "festivals/fest_firecrackers.webp",
+     "preview": "festivals/fest_firecrackers_s.webp",
+     "label": "Firecrackers"
+    },
+    {
+     "id": "fest_turkey",
+     "file": "festivals/fest_turkey.webp",
+     "preview": "festivals/fest_turkey_s.webp",
+     "label": "Thanksgiving turkey"
+    },
+    {
+     "id": "fest_shamrock",
+     "file": "festivals/fest_shamrock.webp",
+     "preview": "festivals/fest_shamrock_s.webp",
+     "label": "Lucky clover"
+    },
+    {
+     "id": "fest_best_mom",
+     "file": "festivals/fest_best_mom.webp",
+     "preview": "festivals/fest_best_mom_s.webp",
+     "label": "Best mom"
+    },
+    {
+     "id": "fest_best_dad",
+     "file": "festivals/fest_best_dad.webp",
+     "preview": "festivals/fest_best_dad_s.webp",
+     "label": "Best dad"
     }
    ]
   },
@@ -1301,150 +2504,6 @@
      "file": "buttons/button_send.webp",
      "preview": "buttons/button_send_s.webp",
      "label": "Send"
-    }
-   ]
-  },
-  {
-   "id": "social",
-   "label": "Social",
-   "stickers": [
-    {
-     "id": "social_like_bubble",
-     "file": "social/social_like_bubble.webp",
-     "preview": "social/social_like_bubble_s.webp",
-     "label": "Like notification"
-    },
-    {
-     "id": "social_like_count",
-     "file": "social/social_like_count.webp",
-     "preview": "social/social_like_count_s.webp",
-     "label": "Like counter"
-    },
-    {
-     "id": "social_comment_dots",
-     "file": "social/social_comment_dots.webp",
-     "preview": "social/social_comment_dots_s.webp",
-     "label": "Typing bubble"
-    },
-    {
-     "id": "social_comment_pop",
-     "file": "social/social_comment_pop.webp",
-     "preview": "social/social_comment_pop_s.webp",
-     "label": "Comment label"
-    },
-    {
-     "id": "social_question_chat",
-     "file": "social/social_question_chat.webp",
-     "preview": "social/social_question_chat_s.webp",
-     "label": "Question and answer"
-    },
-    {
-     "id": "social_subscribe",
-     "file": "social/social_subscribe.webp",
-     "preview": "social/social_subscribe_s.webp",
-     "label": "Subscribe click"
-    },
-    {
-     "id": "social_like_sub_bell",
-     "file": "social/social_like_sub_bell.webp",
-     "preview": "social/social_like_sub_bell_s.webp",
-     "label": "Like, subscribe, bell"
-    },
-    {
-     "id": "social_live",
-     "file": "social/social_live.webp",
-     "preview": "social/social_live_s.webp",
-     "label": "Live badge"
-    },
-    {
-     "id": "social_rec",
-     "file": "social/social_rec.webp",
-     "preview": "social/social_rec_s.webp",
-     "label": "Recording"
-    },
-    {
-     "id": "social_follow_avatar",
-     "file": "social/social_follow_avatar.webp",
-     "preview": "social/social_follow_avatar_s.webp",
-     "label": "Follow profile"
-    },
-    {
-     "id": "social_follow_button",
-     "file": "social/social_follow_button.webp",
-     "preview": "social/social_follow_button_s.webp",
-     "label": "Follow button"
-    },
-    {
-     "id": "social_love_mail",
-     "file": "social/social_love_mail.webp",
-     "preview": "social/social_love_mail_s.webp",
-     "label": "Sending love"
-    },
-    {
-     "id": "social_share",
-     "file": "social/social_share.webp",
-     "preview": "social/social_share_s.webp",
-     "label": "Share button"
-    },
-    {
-     "id": "social_like_share",
-     "file": "social/social_like_share.webp",
-     "preview": "social/social_like_share_s.webp",
-     "label": "Like and share"
-    },
-    {
-     "id": "social_link_bio",
-     "file": "social/social_link_bio.webp",
-     "preview": "social/social_link_bio_s.webp",
-     "label": "Link in bio"
-    },
-    {
-     "id": "social_swipe_up",
-     "file": "social/social_swipe_up.webp",
-     "preview": "social/social_swipe_up_s.webp",
-     "label": "Swipe up"
-    },
-    {
-     "id": "social_tap",
-     "file": "social/social_tap.webp",
-     "preview": "social/social_tap_s.webp",
-     "label": "Tap here"
-    },
-    {
-     "id": "social_notification",
-     "file": "social/social_notification.webp",
-     "preview": "social/social_notification_s.webp",
-     "label": "Bell alert"
-    },
-    {
-     "id": "social_views",
-     "file": "social/social_views.webp",
-     "preview": "social/social_views_s.webp",
-     "label": "View counter"
-    },
-    {
-     "id": "social_verified",
-     "file": "social/social_verified.webp",
-     "preview": "social/social_verified_s.webp",
-     "label": "Verified tick"
-    },
-    {
-     "id": "social_new_post",
-     "file": "social/social_new_post.webp",
-     "preview": "social/social_new_post_s.webp",
-     "label": "New post"
-    },
-    {
-     "id": "social_story_ring",
-     "file": "social/social_story_ring.webp",
-     "preview": "social/social_story_ring_s.webp",
-     "label": "Story ring"
-    },
-    {
-     "id": "social_poll",
-     "file": "social/social_poll.webp",
-     "preview": "social/social_poll_s.webp",
-     "label": "Poll"
     }
    ]
   },
@@ -2885,147 +3944,6 @@
      "file": "christmas/xmas_merry.webp",
      "preview": "christmas/xmas_merry_s.webp",
      "label": "Merry Christmas"
-    }
-   ]
-  },
-  {
-   "id": "icons",
-   "label": "Icons",
-   "stickers": [
-    {
-     "id": "waveform_white",
-     "file": "icons/waveform_white.png",
-     "label": "Waveform"
-    },
-    {
-     "id": "waveform_gray",
-     "file": "icons/waveform_gray.png",
-     "label": "Waveform 2"
-    },
-    {
-     "id": "social_cta_v2",
-     "file": "icons/social_cta_v2.png",
-     "label": "Like · Comment · Share"
-    },
-    {
-     "id": "loading_spinner",
-     "file": "icons/loading_spinner.png",
-     "label": "Loading"
-    },
-    {
-     "id": "music_player_v2",
-     "file": "icons/music_player_v2.png",
-     "label": "Music player"
-    },
-    {
-     "id": "subscribe_red_v2",
-     "file": "icons/subscribe_red_v2.png",
-     "label": "Subscribe"
-    },
-    {
-     "id": "like_circle_v2",
-     "file": "icons/like_circle_v2.png",
-     "label": "Like"
-    },
-    {
-     "id": "subscribe_simple",
-     "file": "icons/subscribe_simple.png",
-     "label": "Subscribe"
-    },
-    {
-     "id": "subscribed_pill",
-     "file": "icons/subscribed_pill.png",
-     "label": "Subscribed"
-    },
-    {
-     "id": "subscribe_yt",
-     "file": "icons/subscribe_yt.png",
-     "label": "Subscribe (logo)"
-    },
-    {
-     "id": "like_pink_v2",
-     "file": "icons/like_pink_v2.png",
-     "label": "Like 2"
-    },
-    {
-     "id": "bar_chart",
-     "file": "icons/bar_chart.png",
-     "label": "Equalizer"
-    },
-    {
-     "id": "share_comment_v2",
-     "file": "icons/share_comment_v2.png",
-     "label": "Share + Comment"
-    },
-    {
-     "id": "countdown_3",
-     "file": "icons/countdown_3.png",
-     "label": "Countdown"
-    },
-    {
-     "id": "music_card_v2",
-     "file": "icons/music_card_v2.png",
-     "label": "Now playing"
-    },
-    {
-     "id": "bell_notify",
-     "file": "icons/bell_notify.png",
-     "label": "Notification bell"
-    },
-    {
-     "id": "follow_pink",
-     "file": "icons/follow_pink.png",
-     "label": "Follow"
-    },
-    {
-     "id": "heart_count",
-     "file": "icons/heart_count.png",
-     "label": "Heart"
-    },
-    {
-     "id": "comment_bubble",
-     "file": "icons/comment_bubble.png",
-     "label": "Comment"
-    },
-    {
-     "id": "verified_badge",
-     "file": "icons/verified_badge.png",
-     "label": "Verified"
-    },
-    {
-     "id": "location_pin",
-     "file": "icons/location_pin.png",
-     "label": "Location"
-    },
-    {
-     "id": "link_in_bio",
-     "file": "icons/link_in_bio.png",
-     "label": "Link in bio"
-    },
-    {
-     "id": "swipe_up",
-     "file": "icons/swipe_up.png",
-     "label": "Swipe up"
-    },
-    {
-     "id": "play_button",
-     "file": "icons/play_button.png",
-     "label": "Play"
-    },
-    {
-     "id": "rec_dot",
-     "file": "icons/rec_dot.png",
-     "label": "REC"
-    },
-    {
-     "id": "live_badge",
-     "file": "icons/live_badge.png",
-     "label": "LIVE"
-    },
-    {
-     "id": "save_bookmark",
-     "file": "icons/save_bookmark.png",
-     "label": "Save"
     }
    ]
   },

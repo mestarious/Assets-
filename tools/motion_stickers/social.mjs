@@ -1,5 +1,6 @@
 import { F, TAU, at, ci, clip, el, fx, frac, g, heart, lg, life, ln, map, max, mix, p, rg, rr, seg, show, spring, twinkle, tx, w, star, floor, beat } from './lib.mjs';
 import { glyph } from './glyphs.mjs';
+import more from './social_more.mjs';
 
 const RED = () => lg(['#ff5a66', '#f0142f', '#c4001d']), c = (...x) => at(256, 256, {}, x), sh = () => F.shadow(10, 10, .38);
 export const bubble = (W, H, r, side = -1) => { const x = W / 2, y = H / 2, a = side * x * .42; return `M${-x + r} ${-y}H${x - r}Q${x} ${-y} ${x} ${-y + r}V${y - r}Q${x} ${y} ${x - r} ${y}H${side < 0 ? a + 62 : a + 14}L${a + side * 26} ${y + 58}L${side < 0 ? a - 14 : a - 62} ${y}H${-x + r}Q${-x} ${y} ${-x} ${y - r}V${-y + r}Q${-x} ${-y} ${-x + r} ${-y}Z`; };
@@ -35,5 +36,6 @@ export default ['social', 'Social', [
   ['social_new_post', 'New post', t => at(256, 256, { r: -6 + 3 * w(t) }, fx(sh(), rr(0, 0, 440, 170, 24, lg(['#ff9b3d', '#ff3d77', '#9b3dff'], 0, 0, 1, 1))), tx(0, 4, 'NEW POST', 82)) + twinkle(80, 130, 40, t, 0) + twinkle(440, 380, 36, t, .5)],
   ['social_story_ring', 'Story ring', t => fx(sh(), c(at(0, 0, { r: 360 * t }, ci(0, 0, 200, 'none', `stroke="${lg(['#ffc53a', '#ff3d77', '#a03dff'], 0, 1, 1, 0)}" stroke-width="20" stroke-dasharray="${70 + 34 * w(t)} 22" stroke-linecap="round"`)), ci(0, 0, 178, '#fff'), face(166, '#e8b48a')))],
   ['social_poll', 'Poll', t => { const u = seg(t, .1, .6) - seg(t, .92, 1), row = (y, s, v, a, b) => at(0, y, {}, rr(0, 0, 400, 84, 24, '#edf0f6'), g(`clip-path="${clip(rr(0, 0, 400, 84, 24))}"`, `<rect x="-200" y="-42" width="${400 * v * u}" height="84" fill="${lg([a, b], 0, 0, 1, 0)}"/>`), tx(-130, 3, s, 44, '#17181f'), tx(134, 3, Math.round(v * 100 * u) + '%', 40, '#17181f')); return c(fx(sh(), rr(0, 0, 460, 300, 40, '#fff')), tx(0, -108, 'VOTE NOW', 42, '#17181f'), row(-26, 'YES', .72, '#7ef0b2', '#2fcf7f'), row(76, 'NO', .28, '#ffb0bd', '#ff6b84')); }],
+  ...more,
 ]];
 function wavy(r, n, d) { const pts = []; for (let i = 0; i <= 180; i++) { const a = i / 180 * TAU, q = r + d * Math.cos(a * n); pts.push(`${(Math.cos(a) * q).toFixed(1)} ${(Math.sin(a) * q).toFixed(1)}`); } return 'M' + pts.join('L') + 'Z'; }

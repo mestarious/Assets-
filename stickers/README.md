@@ -19,6 +19,7 @@ The older files stay so older app versions keep working.
 The `.webp` files are looping, transparent, 2 second animations: 480 px for
 the video, plus a small `_s.webp` for the picker grid. All artwork is original
 and drawn by the code in `tools/motion_stickers/`, one file per category.
+Lettering uses the SIL Open Font License faces in `planner/fonts/`.
 To redraw them (needs Node with Playwright, and Python with Pillow):
 
     node tools/motion_stickers/build.mjs /tmp/frames
