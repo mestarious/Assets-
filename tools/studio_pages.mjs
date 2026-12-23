@@ -1,6 +1,7 @@
 // The premium single pages: [category, theme, id, title, small line, blurb, rows, header options].
 // Sections and their options are explained in studio.mjs.
 import { range } from './planner_sheet.mjs';
+import { ask, L, month, mood, pic, rate, say, table, todo, track } from './studio.mjs';
 
 const ESS = 'Planner Essentials', ORG = 'Planning & Organization', FIT = 'Health & Wellness', WELL = 'Well-Being', DIARY = 'Diary & Journaling', MONEY = 'Finance & Budget', STUDY = 'Academic', HOME = 'Home & Event', FAITH = 'Faith & Spirit', LOVE = 'Love & Family', FUN = 'Travel & Hobbies', WORK = 'Work & Business';
 
@@ -297,4 +298,244 @@ export const PAGES = [
     [6.4, [1, 'table', 'Orders', { cols: [['Who', 1.6], ['What', 2], ['Price', 0.9], ['Sent', 0.8], ['📦', 0.6]], n: 7 }]],
     [3.4, [1, 'ask', 'Money', { q: ['In', 'Out', 'Mine to keep'], side: 0.42 }], [1, 'todo', 'To buy or make', { n: 3 }]],
     [2.8, [1, 'lines', 'What sold best', { icon: '🏆' }], [1, 'lines', 'New idea', { icon: '💡' }]]], { date: 'Month' }],
+  // ── More looks: newspapers, comics, tiles, blueprints and more ──
+  [ESS, 'bauhaus', 'round-clock', 'ROUND THE CLOCK', 'Twelve hours, twelve boxes', 'See the whole day around one big clock', [
+    [7, [1, 'clock', 'My day around the clock', {}]],
+    [4, todo('Must happen', 4, '⏰'), L('If there is time', '🎨')],
+    [1.9, rate('Coffee or water', '☕', 6), rate('Focus', '💡')]], { days: true, stickers: '⏰ 🎨 🖌️ 💡' }],
+  [ESS, 'minimal', 'quiet-day', 'A Quiet Day', 'Less, but better', 'A soft, simple page with lots of air', [
+    [2, L('One thing that matters', '🤍')],
+    [6, [1, 'hours', 'The hours', { from: 8, to: 20, step: 2 }], todo('Small things', 5, '🪴')],
+    [3.2, L('Something I noticed', '🕯️'), L('Something to let go', '🍃')]], {}],
+  [ESS, 'comic', 'hero-day', 'HERO OF THE DAY', 'Every hero needs a plan', 'A loud comic book plan with missions and powers', [
+    [4.6, todo('Missions', 5, '⚡', 1.3), pic('My hero face', '😎')],
+    [4.4, [1, 'hours', 'Action time', { from: 8, to: 20, step: 3 }], L('The villain of today', '😈')],
+    [2, rate('Super power', '🔥'), rate('Courage', '🛡️')], [2, L('How it ended', '🚀')]], { days: true, stickers: '😎 ⚡ 🛡️ 🚀' }],
+  [ESS, 'stitch', 'any-month', 'My Month', 'Stitch by stitch', 'A month calendar for any month: type the dates yourself', [
+    [8.6, [1, 'dates', '', {}]], [2.6, todo('Do not forget', 2, '🧵'), L('Birthdays', '🎂')]], { date: 'Month', stickers: '🌷 🧵 🏡 🎂' }],
+  [ESS, 'news', 'daily-news', 'The Daily Me', 'All the news that is about me', 'Plan the day like the front page of a newspaper', [
+    [2, L('Headline of the day', '📰')],
+    [6, [1, 'hours', 'Schedule', { from: 7, to: 19, step: 2 }], todo('Breaking news: to do', 6, '🖋️'), pic('Picture of the day', '📷', 0.9)],
+    [2.6, L('Weather, in and out', '☁️'), L('Food column', '🍲'), L('Small ads: I need', '🛒')]], {}],
+  [ESS, 'delft', 'blue-week', 'Blue China Week', 'A calm week, painted in blue', 'A week on hand-painted tiles', [
+    [8, [1, 'week', 'Seven days', { icon: '🕊️' }]], [3, todo('This week I will', 3, '💙'), L('Next week', '🐚')]], { date: 'Week of' }],
+  [ESS, 'winter', 'snowy-day', 'A Snowy Day', 'Warm socks and a warm plan', 'A cosy winter day with hot drinks and small joys', [
+    [2.2, mood('Outside it is', [['❄️', 'Snowy'], ['☀️', 'Bright'], ['🌧️', 'Rainy'], ['💨', 'Windy'], ['☁️', 'Grey']])],
+    [6, todo('To do before dark', 6, '⛄'), [1, 'hours', 'Hours', { from: 8, to: 20, step: 2 }]],
+    [3, rate('Hot drinks', '☕'), L('Something cosy', '🧦')]], { days: true }],
+  [ORG, 'blueprint', 'project-blueprint', 'PROJECT BLUEPRINT', 'Measure twice, start once', 'Draw the plan of any project before you build it', [
+    [2, L('What I am building', '🧱'), L('Ready by', '📅', 0.6)],
+    [4.4, [1, 'dotted', 'Sketch of the plan', { icon: '📐' }]],
+    [4, table('Parts', [['Part', 2.4], ['Who', 1.2], ['By', 1], ['🔨', 0.5]], 4)],
+    [2.4, L('Tools I need', '🔨'), L('Risks', '🔥')]], {}],
+  [ORG, 'poly', 'brain-dump', 'Brain Dump', 'Get it out of your head', 'Empty your head first, sort it after', [
+    [5, [1, 'dotted', 'Everything in my head', { icon: '🧠' }]],
+    [5.6, [1, 'notes', 'Now sort it', { cols: [['🔥', 'Now'], ['📅', 'Later'], ['🤝', 'Ask for help'], ['🗑️', 'Forget it']], n: 3 }]]], {}],
+  [ORG, 'terrazzo', 'year-glance', 'Twelve Months', 'A whole year on one page', 'One box for every month of the year', [
+    [11, ask('First half', ['January', 'February', 'March', 'April', 'May', 'June']), ask('Second half', ['July', 'August', 'September', 'October', 'November', 'December'])],
+    [2, L('My word for the year', '🌷')]], { date: 'Year' }],
+  [ORG, 'bauhaus', 'todo-doing-done', 'TO DO, DOING, DONE', 'Move it along', 'Three columns of sticky notes', [
+    [10, [1, 'notes', 'Board', { cols: [['📌', 'To do'], ['🔨', 'Doing'], ['✅', 'Done']], n: 4 }]], [1.8, L('Stuck on', '🖌️'), rate('How fast?', '🚀')]], { date: 'Week of', stickers: '📌 🎨 🔨 ✅' }],
+  [ORG, 'aurora', 'twelve-weeks', 'TWELVE WEEKS', 'One season can change it all', 'A twelve-week road to one big goal', [
+    [2, L('The goal', '🔭')],
+    [5.4, [1, 'path', 'Week by week', { n: 12, per: 4, c: '🪐', prize: '🏆', every: 4, ends: ['Go', 'Done'] }]],
+    [3.6, L('Weeks 1 to 4', '🌙'), L('Weeks 5 to 8', '⭐'), L('Weeks 9 to 12', '☀️')],
+    [2, L('My prize', '🎁'), L('Who keeps me going', '🤝')]], { date: 'Start', stickers: '🚀 🪐 🔭 💫' }],
+  [ORG, 'henna', 'help-decide', 'Help Me Decide', 'Head, heart and gut', 'Weigh up a big choice in a calm way', [
+    [1.8, L('The question', '🌙')],
+    [5, L('If I say yes', '✅'), L('If I say no', '🕯️')],
+    [4, [1, 'rates', 'How it feels', { items: [['🧠', 'My head says yes'], ['💖', 'My heart says yes'], ['🌿', 'My gut says yes']], n: 6 }]],
+    [2.2, L('So I choose', '👑')]], { stickers: '🌙 👑 🧠 💖' }],
+  [ORG, 'cabin', 'weekend-jobs', 'Weekend Jobs', 'Boots on, radio up', 'Two days, a few jobs and a proper rest', [
+    [6, todo('Saturday', 6, '🔨'), todo('Sunday', 6, '🪵')], [3, L('To buy or borrow', '🛒'), L('Rest looks like', '🔥')],
+    [2, rate('Tired but happy', '🌲')]], { date: 'Weekend', stickers: '🔨 🌲 🪵 🔥' }],
+  [FIT, 'tropic', 'drink-up', 'Drink Up!', 'Thirty days of happy water', 'Colour a drop for every day you drink enough', [
+    [7.4, [1, 'colour', 'One drop a day', { shape: 'drop', n: 30, per: 6, tints: ['#7CC4F2', '#5FB3E8', '#8AD8E8'] }]],
+    [2, rate('Glasses today', '🥤', 8)],
+    [2.6, L('Fruit to add', '🍍'), L('When I forget', '⏰')]], { date: 'Month', stickers: '💧 🍍 🥤 🍉' }],
+  [FIT, 'delft', 'my-medicine', 'My Medicine', 'Taken, ticked, taken care of', 'Medicines, times and a tick for every day', [
+    [4.6, table('What I take', [['Name', 2.4], ['How much', 1.2], ['When', 1.2]], 5)],
+    [4.6, track('Taken this week', [['🌅', 'Morning'], ['☀️', 'Noon'], ['🌙', 'Evening'], ['🛏️', 'Bedtime']])],
+    [2.8, L('How I feel on it', '💙'), L('Ask the doctor', '🩺')]], { date: 'Week of', stickers: '💊 💙 🩺 🕊️' }],
+  [FIT, 'comic', 'move-bingo', 'MOVE BINGO', 'Get a line. Get loud.', 'Sixteen ways to move, tap to colour them in', [
+    [9, [1, 'colour', 'Tap when done', { shape: ['star', 'circle'], per: 4, names: ['20 squats', 'Dance party', '10 push-ups', 'Take the stairs', 'Walk outside', 'Plank', 'Stretch', 'Skip rope', 'Bike ride', 'Star jumps', 'Swim', 'Lunges', 'Ball game', 'Yoga', 'Run a bit', 'Rest day'] }]],
+    [2.2, L('My prize for a line', '🏆'), rate('Sweat level', '🔥')]], { date: 'Week of', stickers: '🔥 💪 ⚡ 🏆' }],
+  [FIT, 'aurora', 'five-k', 'FIRST FIVE K', 'From the sofa to the finish line', 'Twenty runs on the road to your first five kilometres', [
+    [6, [1, 'path', 'Twenty runs', { n: 20, per: 5, c: '👟', every: 5, prize: '🏅' }]],
+    [5, table('Best runs', [['Date', 1], ['How far', 1.2], ['Time', 1], ['How it felt', 2]], 5)],
+    [2, L('My race day', '📅'), L('Running songs', '🎧')]], { date: 'Start', stickers: '👟 🏅 ⚡ 🎧' }],
+  [FIT, 'stitch', 'little-bump', 'Little Bump', 'Growing someone wonderful', 'One tender page for every week of waiting', [
+    [4, pic('Bump photo', '🤰'), ask('This week', ['Week', 'Baby is as big as', 'My weight'], undefined, 1.2)],
+    [2.2, mood('I feel', [['😍', 'Glowing'], ['😴', 'Tired'], ['🤢', 'Sick'], ['🥺', 'Teary'], ['😋', 'Hungry']])],
+    [4, L('Little kicks and big feelings', '💕'), todo('To do for baby', 4, '🍼')],
+    [2, L('Ask at the next visit', '🩺')]], { date: 'Date', stickers: '🤰 🍼 💕 🌷' }],
+  [FIT, 'terrazzo', 'stretch-breathe', 'Stretch & Breathe', 'Ten slow minutes', 'Yoga and stretching, one soft move at a time', [
+    [4.4, todo('My moves', ['Child pose', 'Cat and cow', 'Downward dog', 'Bridge', 'Lie still'], '🧘', 1.2), pic('Favourite pose', '🧘')],
+    [2.2, rate('Before', '🌧️'), rate('After', '☀️')],
+    [3, [1, 'month', 'Days on the mat', { c: '🌷', per: 16 }]],
+    [2.4, L('Where I felt tight', '🍃'), L('What felt good', '🤍')]], { stickers: '🧘 🌷 🪴 🤍' }],
+  [FIT, 'minimal', 'body-check', 'How My Body Feels', 'Listen before it shouts', 'Colour in a week of pain, energy, sleep and mood', [
+    [4, [1, 'bars', 'Energy', { cols: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'], n: 5, ends: ['Low', 'High'] }]],
+    [4, [1, 'bars', 'Pain', { cols: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'], n: 5, ends: ['None', 'A lot'] }]],
+    [3, L('What made it better', '🪴'), L('What made it worse', '☕'), L('Tell the doctor', '🩺')]], { date: 'Week of', stickers: '🩺 🤍 🪴 ☕' }],
+  [WELL, 'poly', 'wheel-of-life', 'Wheel of Life', 'Is my wheel round?', 'Colour eight parts of life and see where it wobbles', [
+    [8, [1, 'wheel', 'Fill from the middle', { items: [['💪', 'Health'], ['👪', 'Family'], ['💖', 'Love'], ['🤝', 'Friends'], ['💼', 'Work'], ['💰', 'Money'], ['🎉', 'Fun'], ['🌱', 'Growth']] }]],
+    [3, L('The flat part', '🐘'), L('One small fix', '🦊')]], {}],
+  [WELL, 'crayon', 'colour-mood', 'Colour My Month', 'One flower, one day', 'A garden of 31 flowers and butterflies to colour', [
+    [8.4, [1, 'colour', 'Colour one a day', { shape: ['flower', 'butterfly'], n: 31, per: 7 }]], [2.6, L('My happiest day', '☀️'), L('My hardest day', '🌧️')]], { date: 'Month', stickers: '🖍️ 🦋 🌸 ☀️' }],
+  [WELL, 'aurora', 'five-senses', 'BACK TO NOW', 'Five, four, three, two, one', 'A calm-down page for anxious moments', [
+    [7.6, [1, 'pyramid', 'Look around you', { items: [['🍋', '1 thing I taste'], ['🌸', '2 things I smell'], ['🎧', '3 things I hear'], ['🤲', '4 things I touch'], ['👀', '5 things I see']] }]],
+    [2, rate('Worry before', '⛈️'), rate('Worry now', '🌙')], [2, L('It started when', '💫')]], { stickers: '🌙 ⭐ 💫 🪐' }],
+  [WELL, 'minimal', 'my-boundaries', 'My Boundaries', 'No is a full sentence', 'What is yours, what is mine, what we share', [
+    [6, [1, 'venn', 'Who carries what', { items: ['Mine', 'Not mine'], mid: 'Shared' }]],
+    [4, todo('I am allowed to', ['Say no', 'Rest', 'Change my mind', 'Leave early'], '🤍'), L('Words I can use', '🕯️')],
+    [2, L('A line I will hold this week', '🪴')]], {}],
+  [WELL, 'terrazzo', 'after-session', 'After My Session', 'Notes from the therapy room', 'Keep what you learned before it fades', [
+    [3.4, L('We talked about', '🛋️'), L('It made me feel', '🌷')],
+    [3.4, L('Something new I saw', '💡')],
+    [3.4, todo('Try before next time', 3, '🪴'), L('Next time I want to say', '💬')],
+    [2, rate('How heavy I came in', '🪨'), rate('How light I leave', '🕊️')]], {}],
+  [WELL, 'bauhaus', 'my-battery', 'MY BATTERY', 'What charges me, what drains me', 'Fill the bars and keep an eye on your energy', [
+    [4.6, [1, 'progress', 'Charged by', { items: ['Sleep', 'Good food', 'Friends', 'Time alone'] }]],
+    [4.6, [1, 'progress', 'Drained by', { items: ['Work', 'Screens', 'Noise', 'Worry'] }]],
+    [2.4, L('Plug in tonight with', '🔋'), L('Unplug from', '🔌')]], { stickers: '🔋 🎨 🔌 💡' }],
+  [DIARY, 'news', 'front-page', 'Front Page', 'Extra! Extra! Read all about it', 'Write today like it made the news', [
+    [1.8, L('HEADLINE', '📰')],
+    [5.6, pic('Photo of the day', '📷', 1.2), L('The full story', '🖋️')],
+    [3.4, L('What people said', '💬'), L('Good news', '☀️'), L('In other news', '☕')]], {}],
+  [DIARY, 'comic', 'my-comic', 'MY COMIC', 'Today in five panels', 'Turn the day into a comic strip', [
+    [12, [1, 'comic', '', { panels: [2, 1, 2] }]]], {}],
+  [DIARY, 'spooky', 'spooky-diary', 'Spooky Diary', 'Things that go bump in the night', 'Scary dreams, silly fears and ghost stories', [
+    [2.2, mood('Fear level', [['😄', 'Giggles'], ['😮', 'Hmm'], ['😬', 'Nervous'], ['😱', 'Scream'], ['👻', 'Ghost']])],
+    [5, L('What happened in the dark', '🦇')],
+    [3.4, pic('Draw the monster', '👻'), L('How I beat it', '🔦')], [1.8, L('Good night because', '🕯️')]], {}],
+  [DIARY, 'cabin', 'fireside', 'Fireside Story', 'Sit down, I will tell you', 'A warm page for a story worth keeping', [
+    [2, L('Who was there', '🪵'), L('Where', '🏕️')], [6, L('The story', '🔥')],
+    [3, L('The part we laughed at', '😄'), pic('One picture', '🌲')]], {}],
+  [DIARY, 'delft', 'time-capsule', 'Time Capsule', 'Dear me, in ten years', 'Freeze this very moment in blue and white', [
+    [5, ask('Right now', ['I live in', 'My best friend', 'I listen to', 'A thing costs'], 0.42), pic('Me today', '🕊️', 0.8)],
+    [3.4, L('What I hope for', '💙'), L('What I worry about', '🌧️')],
+    [2.6, L('A message to open later', '✉️')]], { date: 'Closed on' }],
+  [DIARY, 'tropic', 'holiday-diary', 'Holiday Diary', 'Sand in the shoes', 'One sunny page for every day away', [
+    [4.6, pic('View of the day', '🏖️', 1.2), L('We went to', '🌺')],
+    [2.2, rate('Sun', '☀️'), rate('Food', '🍍')],
+    [3.4, L('Best bite', '🥥'), L('Funniest moment', '🦜'), L('Do again', '🌊')], [2, L('Tomorrow', '🚁')]], { days: true }],
+  [MONEY, 'stitch', 'envelope-money', 'Envelope Money', 'A little in every pocket', 'Share your money over eight envelopes', [
+    [9.6, [1, 'envelopes', '', { items: [['🏠', 'Rent'], ['🛒', 'Food'], ['🚌', 'Getting around'], ['💡', 'Bills'], ['👗', 'Clothes'], ['🎉', 'Fun'], ['🎁', 'Gifts'], ['🐷', 'Savings']] }]],
+    [1.9, ask('All together', ['Money I start with'], 0.4), rate('Went well?', '🌷')]], { date: 'Month', stickers: '💌 💰 🌷 🏡' }],
+  [MONEY, 'bauhaus', 'subscriptions', 'SUBSCRIPTIONS', 'Do I still want this?', 'Every monthly payment in one place, keep it or stop it', [
+    [7, table('I pay for', [['What', 2.2], ['Price', 1], ['Pay day', 1.1], ['Used?', 1], ['✅', 0.6]], 8)],
+    [3.2, L('Stop these', '✂️'), ask('Sum', ['Each month', 'Each year'], 0.5)], [1.8, L('With that money I could', '💡')]], { date: 'Checked on', stickers: '📺 🎨 🎧 💡' }],
+  [MONEY, 'aurora', 'grow-money', 'GROW MY MONEY', 'Slow, steady, shining', 'Watch five savings goals fill up', [
+    [5.4, [1, 'progress', 'My goals', { items: ['Safety money', 'Travel', 'New phone', 'Home', 'Later in life'] }]],
+    [4.6, table('What I put in', [['Date', 1], ['Where', 2], ['Amount', 1.2], ['🪐', 0.5]], 5)],
+    [2.2, L('What I learned', '🔭'), L('Next step', '🚀')]], { date: 'Year', stickers: '💰 🪐 📈 🚀' }],
+  [MONEY, 'crayon', 'saver-52', 'The 52-Week Saver', 'One balloon, one week', 'Colour a balloon every time you save', [
+    [8.6, [1, 'colour', 'Fifty-two weeks', { shape: 'balloon', n: 52, per: 9 }]], [2.4, L('Saving for', '🎈'), ask('Each week', ['Amount', 'In the end'], 0.45)]], { date: 'Start', stickers: '🎈 🐷 🪙 ☀️' }],
+  [STUDY, 'crayon', 'flash-cards', 'Flash Cards', 'Cover, guess, check', 'Eight cards with a question and an answer', [
+    [10.4, [1, 'cards', '', { n: 8 }]], [1.6, rate('How many did I know?', '⭐', 8)]], { date: 'Subject', stickers: '🖍️ 🧠 ⭐ 🐸' }],
+  [STUDY, 'blueprint', 'lab-report', 'LAB REPORT', 'Guess, test, learn', 'A neat page for any science experiment', [
+    [2.2, L('Question', '🔭'), L('My guess', '💡')],
+    [3.6, L('What I used', '🧲'), [1.4, 'num', 'What I did', { n: 3, icon: '🔬' }]],
+    [3.6, table('What I measured', [['Try', 1], ['Number', 1.2], ['What I saw', 2.4]], 3), [0.8, 'dotted', 'Drawing', { icon: '📐' }]],
+    [2.2, L('So I learned', '🧬')]], { stickers: '🔬 📐 🧬 🧲' }],
+  [STUDY, 'news', 'history-line', 'History Line', 'First this, then that', 'Put seven events in order on one line', [
+    [1.6, L('About', '📜')], [9, [1, 'timeline', 'Events', { n: 7, when: 'Year' }]], [2, L('Why it still matters', '🖋️')]], { date: null, stickers: '📜 🏛️ 🖋️ 👓' }],
+  [STUDY, 'poly', 'group-project', 'Group Project', 'Nobody does it all alone', 'Who does what, and when we meet', [
+    [2, L('Our topic', '🐘'), L('Hand in on', '📅', 0.6)],
+    [4.4, table('Team', [['Name', 1.4], ['Job', 2.4], ['By', 0.9], ['✅', 0.5]], 5)],
+    [4.4, [1, 'notes', 'Board', { cols: [['💡', 'Ideas'], ['🔨', 'Doing'], ['✅', 'Finished']], n: 2 }]],
+    [1.8, L('We meet', '⏰')]], {}],
+  [STUDY, 'cabin', 'my-bookshelf', 'My Bookshelf', 'Read one, colour one', 'Two shelves of books to colour when you finish them', [
+    [6, [1, 'shelf', 'Books I finished', { n: 28 }]],
+    [4.4, table('The best ones', [['Title', 2.4], ['Writer', 1.6], ['Stars', 0.8], ['📚', 0.5]], 5)],
+    [1.8, L('Next on the pile', '🔖')]], { date: 'Year', stickers: '📚 🦉 🔖 ☕' }],
+  [STUDY, 'delft', 'essay-map', 'Essay Map', 'From idea to last line', 'Build an essay piece by piece', [
+    [1.8, L('The question', '❓')], [6.4, [1, 'pyramid', 'From top to bottom', { items: ['Opening line', 'My main point', 'First reason', 'Second reason', 'Last words'] }]],
+    [3, todo('Before I hand it in', ['Read it out loud', 'Check spelling', 'List my sources'], '🖋️'), L('Good quotes', '📖')]], { date: 'Due', stickers: '🖋️ 💙 📖 🕊️' }],
+  [HOME, 'winter', 'christmas-list', 'Christmas List', 'Who is on the nice list?', 'Gifts, food and jobs for a merry Christmas', [
+    [5.4, table('Gifts', [['For', 1.4], ['Gift', 2.4], ['Price', 0.9], ['🎁', 0.5]], 6)],
+    [3.6, todo('Before the big day', ['Tree up', 'Write cards', 'Wrap gifts'], '🎄'), L('Christmas dinner', '🍗')],
+    [3, [1, 'month', 'Days to go', { c: '🎅', n: 24, per: 12, every: 24, prize: '🎄' }]]], { date: 'Year' }],
+  [HOME, 'henna', 'eid-day', 'Eid Mubarak', 'New clothes, open doors, full hearts', 'Everything for a joyful Eid, in henna and gold', [
+    [4.4, todo('Before Eid', ['New clothes', 'Henna night', 'Clean the house', 'Give fitrana'], '🌙'), todo('Eid morning', ['Bath and perfume', 'Eid prayer', 'Something sweet', 'Call the family'], '🕌')],
+    [4, table('Eidi and gifts', [['For', 2], ['What', 2], ['🎁', 0.5]], 4), L('On the table', '🍚', 0.8)],
+    [2.6, L('Who we will visit', '🚪'), L('A dua for today', '🤲')]], { date: 'Date', stickers: '🌙 🕌 🎁 🤲' }],
+  [HOME, 'minimal', 'table-seating', 'Who Sits Where', 'Good company, good places', 'Six round tables for a wedding or a big dinner', [
+    [10, [1, 'seats', '', {}]], [1.8, L('Keep apart', '🤍'), L('Special food', '🌿')]], { date: 'Event', stickers: '💍 🪴 🤍 🕯️' }],
+  [HOME, 'blueprint', 'fix-the-house', 'FIX THE HOUSE', 'One screw at a time', 'Repairs, paint and who to call', [
+    [5.4, table('What is broken', [['Room', 1.2], ['What', 2.4], ['Cost', 0.9], ['🔨', 0.5]], 6)],
+    [3.4, todo('Every season', ['Clean gutters', 'Test smoke alarm', 'Check the taps'], '🔦'), [1, 'dotted', 'Sizes and sketch', { icon: '📐' }]],
+    [2.6, ask('Who to call', ['Water', 'Power'], 0.3), L('Paint colours', '🖌️')]], { stickers: '🔨 📐 🔦 🪜' }],
+  [HOME, 'stitch', 'baking-day', 'Baking Day', 'Flour on the nose', 'Plan a bake from shopping to first slice', [
+    [4.8, table('I need', [['What', 2.4], ['How much', 1.2], ['🥚', 0.5]], 6, 1.2), pic('How it came out', '🧁')],
+    [4, [1, 'num', 'Steps', { n: 4, icon: '🥄' }], [0.8, 'ask', 'Oven', { q: ['Heat', 'Minutes', 'Makes'], side: 0.5 }]],
+    [2, rate('Yum', '🍪'), rate('Mess', '🧽')], [1.6, L('Next time', '🌷')]], { stickers: '🧁 🍪 🥚 🥄' }],
+  [HOME, 'delft', 'dear-guest', 'Dear Guest', 'Make yourself at home', 'A lovely note for visitors or a house-sitter', [
+    [4, ask('Good to know', ['Wi-Fi name', 'Password', 'Door code'], 0.42), L('How things work', '🗝️')],
+    [3.6, todo('Please', ['Water the plants', 'Feed the cat', 'Lock the back door'], '🪴'), ask('Call if', ['Us', 'Neighbour', 'Doctor'], 0.36)],
+    [3, L('Our favourite places nearby', '☕'), L('Help yourself to', '🍓')]], { date: null, stickers: '🏡 🗝️ 🐚 🕊️' }],
+  [FAITH, 'henna', 'umrah-journey', 'Umrah Journey', 'Labbayk Allahumma labbayk', 'Step by step through Umrah, with room for duas', [
+    [6.4, [1, 'stamps', 'The steps', { per: 3, items: [['👕', 'Ihram'], ['🤲', 'Niyyah'], ['🕋', 'Tawaf'], ['💧', 'Zamzam'], ['🏃', "Sa'i"], ['✂️', 'Hair cut']] }]],
+    [3.6, L('People I will pray for', '🤲'), L('My duas', '🌙')], [2.4, L('What my heart felt', '🕌')]], { date: 'Date', stickers: '🕋 🤲 🌙 🕌' }],
+  [FAITH, 'emerald', 'zakat-giving', 'ZAKAT & GIVING', 'What we give never gets less', 'Work out your zakat and keep track of your giving', [
+    [4.4, table('What I own', [['What', 2.6], ['Worth', 1.4]], ['Money', 'Gold and silver', 'Savings', 'Goods to sell']), ask('My zakat', ['Total', 'Zakat, 2.5%', 'Paid on'], 0.5, 0.8)],
+    [4.6, table('Given away', [['Date', 1], ['To', 2.2], ['Amount', 1.2], ['🤲', 0.5]], 5)],
+    [2, L('Next I want to help', '🌙')]], { date: 'Year' }],
+  [FAITH, 'delft', 'dhikr-beads', 'Dhikr Beads', 'A quiet heart, bead by bead', 'Tap the beads, thirty-three at a time', [
+    [3.8, [1, 'colour', 'SubhanAllah', { shape: 'circle', n: 33, per: 11, tints: ['#7CA6E0'] }]], [3.8, [1, 'colour', 'Alhamdulillah', { shape: 'circle', n: 33, per: 11, tints: ['#8CC7A1'] }]], [3.8, [1, 'colour', 'Allahu Akbar', { shape: 'circle', n: 34, per: 12, tints: ['#E3BC62'] }]],
+    [1.7, L('My dua', '🤲')]], { stickers: '📿 🌙 🕊️ 💙' }],
+  [FAITH, 'terrazzo', 'verse-week', 'Verse of the Week', 'Read it slowly', 'Sit with one verse for seven days', [
+    [3, L('The verse', '📖')], [4, L('What it says', '🕊️'), L('What it says to me', '🌷')],
+    [3, track('I read it', [['🌅', 'Morning'], ['🌙', 'Night']])], [2.4, L('I will live it by', '🌱'), L('A prayer', '🙏')]], { date: 'Week of', stickers: '📖 🕊️ 🌷 🙏' }],
+  [LOVE, 'cabin', 'family-tree', 'Our Family Tree', 'Deep roots, wide branches', 'Photos and names of three generations', [
+    [9, [1, 'tree', 'Family', {}]], [2.4, L('Brothers, sisters, cousins', '🌳'), L('Where we come from', '🏡')]], { date: null, stickers: '🌳 🏡 🌲 🪵' }],
+  [LOVE, 'crayon', 'coupons-for-you', 'Coupons for You', 'Good for one hug, or ten', 'Eight little gifts that cost nothing', [
+    [10.6, [1, 'coupons', '', { items: [['🤗', 'One very long hug'], ['🥞', 'Breakfast in bed'], ['🧹', 'I do your chores'], ['🎬', 'You pick the film'], ['🍪', 'Cookies for two'], ['🛁', 'One quiet hour'], ['🎮', 'A game together'], ['❤️', 'Anything you want']] }]],
+    [1.5, ask('From me to you', ['For'], 0.2)]], { date: null, stickers: '🎟️ ❤️ 🍪 🌈' }],
+  [LOVE, 'winter', 'dear-santa', 'Dear Santa', 'I have been good, mostly', 'A letter to Santa for little and big children', [
+    [2.4, ask('About me', ['My name', 'I am this old'], 0.35), rate('How good was I?', '⭐')],
+    [4.4, [1, 'num', 'I wish for', { n: 4, icon: '🎁' }], pic('A drawing for you', '🎅')],
+    [3, L('A good thing I did', '❤️'), L('A wish for someone else', '🦌')],
+    [2, todo('I leave out for you', ['Cookies', 'Milk', 'A carrot'], '🍪')]], { date: 'Year', stickers: '🎅 🎄 🦌 🎁' }],
+  [LOVE, 'poly', 'all-about-you', 'All About You', 'Pass it on to a friend', 'A page for friends to fill in about themselves', [
+    [4.4, pic('Your best photo', '🦊'), ask('You are', ['Name', 'Birthday', 'Nickname'], 0.42, 1.3)],
+    [4.4, ask('Favourites', ['Food', 'Song', 'Animal', 'Film'], 0.36), ask('Quick', ['Afraid of', 'Good at', 'Dream job', 'Laughs at'], 0.42)],
+    [2.6, L('How we met', '🐳'), L('Write me something', '💌')], [1.8, rate('Our friendship', '💖', 10)]], { date: null }],
+  [FUN, 'aurora', 'star-gazing', 'STAR GAZING', 'Look up more often', 'What you saw in the sky tonight', [
+    [2.2, mood('The sky is', [['✨', 'Clear'], ['☁️', 'Cloudy'], ['🌕', 'Moonlit'], ['💫', 'Falling stars'], ['🌑', 'Very dark']])],
+    [4, [1.3, 'dotted', 'Draw what you see', { icon: '🔭' }], todo('Did I spot', ['The Moon', 'Venus', 'Orion', 'Jupiter', 'A satellite'], '🪐')],
+    [3, L('Where I was', '🏕️'), L('Who was with me', '🤝')], [2, L('It made me think', '🌙')]], {}],
+  [FUN, 'cabin', 'camping-trip', 'Camping Trip', 'Leave only footprints', 'Pack, pitch and sleep under the trees', [
+    [5.4, todo('Sleep and shelter', ['Tent', 'Sleeping bag', 'Pillow', 'Torch', 'Warm jumper'], '🏕️'), todo('Eat and cook', ['Stove', 'Matches', 'Water', 'Pan', 'Marshmallows'], '🔥')],
+    [3, L('Where we camp', '🗺️'), L('Walks nearby', '🥾')],
+    [3.4, pic('Camp photo', '🌲'), L('Animals we saw', '🦌')], [1.6, rate('Night sleep', '🌙')]], { date: 'Date', stickers: '🏕️ 🌲 🔥 🪵' }],
+  [FUN, 'tropic', 'passport-stamps', 'Passport Stamps', 'Collect them all', 'A stamp for every place you have been', [
+    [10, [1, 'stamps', '', { n: 9 }]], [2, L('Next stamp', '🌺')]], { date: null, stickers: '✈️ 🌺 🦜 🧳' }],
+  [FUN, 'stitch', 'yarn-project', 'Stitch & Yarn', 'One more row', 'Keep knitting, crochet and sewing projects in order', [
+    [4.4, pic('What I am making', '🧶'), ask('The details', ['Pattern', 'Yarn', 'Needle size'], 0.42, 1.2)],
+    [3.4, [1, 'path', 'Rows done', { n: 14, per: 7, c: '🧵', prize: '🧦' }]],
+    [2.6, L('Notes on the pattern', '🪡'), L('Who it is for', '🎁')], [1.6, rate('Love it', '🌷')]], { date: 'Started', stickers: '🧶 🪡 🧵 🌷' }],
+  [FUN, 'comic', 'match-day', 'MATCH DAY', 'Ninety minutes, one heart', 'Score, stars and shouts from every match', [
+    [2.4, ask('The teams', ['Home', 'Away'], 0.3), ask('The score', ['Half', 'Full'], 0.35, 0.7)],
+    [4, table('Goals', [['Minute', 0.9], ['Who', 2], ['⚽', 0.5]], 4), L('Best moment', '🔥')],
+    [2, rate('Excitement', '⚡'), rate('Referee', '😬')], [2.6, L('Player of the match', '🏆'), L('What I shouted', '📣')]], { stickers: '⚽ 🏆 🔥 📣' }],
+  [FUN, 'bauhaus', 'draw-today', 'DRAW TODAY', 'No rubber, no rules', 'A big space to draw plus a prompt to start', [
+    [2.4, [1, 'chips', 'Pick a prompt', { set: [['🌳', 'A tree'], ['🐙', 'Sea animal'], ['🏠', 'My street'], ['👓', 'Old thing'], ['🚀', 'The future']] }]],
+    [7.4, [1, 'dotted', 'Draw here', { icon: '🖌️' }]], [2, L('Its name', '🎨'), rate('Fun', '🖍️')]], { stickers: '🎨 🖍️ 🖌️ 💡' }],
+  [FUN, 'news', 'song-writer', 'Song Writer', 'Three chords and the truth', 'Music lines with room for your words', [
+    [1.6, L('Title', '🎼'), L('Key and speed', '🎻', 0.6)], [7, [1, 'staves', 'Verse and chorus', { n: 4 }]], [2.8, L('What it is about', '🎷'), L('Chords', '🎹')]], { stickers: '🎼 🎷 🎹 🎻' }],
+  [WORK, 'bauhaus', 'swot', 'THE SWOT', 'Know where you stand', 'Strong, weak, chances and dangers on one board', [
+    [4.4, L('Strong at', '💪'), L('Weak at', '🧱')], [4.4, L('Chances', '🚀'), L('Dangers', '🔥')], [2.6, todo('So we will', 2, '💡')]], { stickers: '💪 🚀 🧱 💡' }],
+  [WORK, 'poly', 'why-i-work', 'My Reason Why', 'Where the four circles meet', 'Find work you love that the world needs', [
+    [8.6, [1, 'venn', '', { items: ['I love it', 'I do it well', 'It pays', 'World needs it'], mid: 'My why' }]], [2.6, L('What I see now', '🐘'), L('One step closer', '🦊')]], { stickers: '💖 🌱 🦊 🐳' }],
+  [WORK, 'minimal', 'invoice-page', 'Invoice', 'Thank you for your trust', 'A clean invoice to fill in and send', [
+    [2.8, ask('From', ['Name', 'Contact'], 0.3), ask('To', ['Name', 'Contact'], 0.3)],
+    [5, table('Work done', [['What', 3], ['How many', 1], ['Price', 1], ['Sum', 1]], 6)],
+    [2.8, L('How to pay', '☕'), ask('Total', ['Sum', 'Tax', 'To pay'], 0.4)]], { date: 'Invoice date', stickers: '💼 🪴 ☕ 🤍' }],
+  [WORK, 'news', 'newsletter-plan', 'The Newsletter', 'Fresh off the press', 'Plan an email people want to open', [
+    [2, L('Subject line', '📰'), L('Goes out on', '📅', 0.6)],
+    [5, L('Main story', '🖋️', 1.3), pic('Main picture', '📷'), L('Short news', '☕')],
+    [2.8, todo('Before I press send', ['Links work', 'Names are right', 'Test mail sent'], '✅'), L('One thing to click', '📣')],
+    [1.8, ask('How it did', ['Opened', 'Clicked'], 0.4)]], { date: null }],
 ].map(([category, theme, id, title, sub, blurb, rows, head]) => ({ category, theme, id, title, sub, blurb, rows, head }));

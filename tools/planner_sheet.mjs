@@ -151,7 +151,11 @@ const FONTS = { Poppins: ['poppins', 400, 600, 700], 'Patrick Hand': ['patrick-h
   Fredoka: ['fredoka', 400, 600], 'Baloo 2': ['baloo-2', 500, 700], Comfortaa: ['comfortaa', 400, 700], 'Permanent Marker': ['permanent-marker', 400], Sacramento: ['sacramento', 400], Righteous: ['righteous', 400],
   'Press Start 2P': ['press-start-2p', 400], 'Special Elite': ['special-elite', 400], 'Indie Flower': ['indie-flower', 400], 'Gochi Hand': ['gochi-hand', 400], 'Architects Daughter': ['architects-daughter', 400],
   Orbitron: ['orbitron', 500, 700], Chewy: ['chewy', 400], Quicksand: ['quicksand', 500, 700], 'Josefin Sans': ['josefin-sans', 400, 600], 'DM Serif Display': ['dm-serif-display', 400], 'Marck Script': ['marck-script', 400],
-  Caveat: ['caveat', 600], Monoton: ['monoton', 400], Limelight: ['limelight', 400], Rye: ['rye', 400] };
+  Caveat: ['caveat', 600], Monoton: ['monoton', 400], Limelight: ['limelight', 400], Rye: ['rye', 400],
+  Bangers: ['bangers', 400], 'Comic Neue': ['comic-neue', 400, 700], 'Bowlby One': ['bowlby-one', 400], 'Work Sans': ['work-sans', 400, 600], 'Yeseva One': ['yeseva-one', 400], Lora: ['lora', 400, 700], 'Poiret One': ['poiret-one', 400], Raleway: ['raleway', 400, 700],
+  'Share Tech Mono': ['share-tech-mono', 400], 'Kaushan Script': ['kaushan-script', 400], 'Mountains of Christmas': ['mountains-of-christmas', 700], Creepster: ['creepster', 400], UnifrakturCook: ['unifrakturcook', 700], 'Old Standard TT': ['old-standard-tt', 400, 700],
+  'Caveat Brush': ['caveat-brush', 400], Karla: ['karla', 400, 700], 'Berkshire Swash': ['berkshire-swash', 400], Philosopher: ['philosopher', 400, 700], Audiowide: ['audiowide', 400], 'Exo 2': ['exo-2', 400, 700], Italiana: ['italiana', 400],
+  'Bubblegum Sans': ['bubblegum-sans', 400], Sniglet: ['sniglet', 400], 'Cabin Sketch': ['cabin-sketch', 700], 'Emilys Candy': ['emilys-candy', 400] };
 const FILES = Object.entries(FONTS).flatMap(([family, [pkg, ...weights]]) => weights.map((w) => {
   const style = String(w).endsWith('i') ? 'italic' : 'normal', weight = parseInt(w, 10);
   return { family, weight, style, pkg, from: require.resolve(`@fontsource/${pkg}/files/${pkg}-latin-${weight}-${style}.woff2`) };
@@ -233,10 +237,9 @@ function findPrinted({ taps, W, H }) {
   // Separate drawings: shapes with curves, but not a face or star to tap, nor the shape behind a title.
   // A group spread over the page, or over places to write, is only a list of drawings.
   const spread = (el) => { const b = boxOf(el); return area(b) > W * H / 5 || taps.some((t) => cross(t, b)); };
-  const parts = (el) => (el.tagName === 'g' && !el.hasAttribute('transform') && spread(el) ? [...el.children].flatMap(parts) : [el]);
+  const parts = (el) => (el.classList.contains('bg') ? [] : el.tagName === 'g' && !el.hasAttribute('transform') && spread(el) ? [...el.children].flatMap(parts) : [el]);
   let pics = [...svg.children].flatMap(parts).flatMap((el) => {
     const whole = ['g', 'image', 'use'].includes(el.tagName);
-    if (el.classList.contains('bg')) return [];
     if ('picture' in el.dataset) return [{ ...boxOf(el), els: [el], alone: true }];
     const drawn = whole ? !el.querySelector('text') : ['circle', 'ellipse', 'polygon'].includes(el.tagName) || (el.tagName === 'path' && /[cqasz]/i.test(el.getAttribute('d')));
     if (!drawn) return [];

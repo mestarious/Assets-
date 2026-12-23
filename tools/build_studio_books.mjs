@@ -72,7 +72,7 @@ function book(d) {
     const s = sheet('contents', 'me', entryId(1)), top = s.header({ title: 'Inside', sub: 'Tap anything to open it', date: null }), end = H - BAR - 28;
     const rows = tabs.slice(2), per = 3, bh = 74;
     rows.forEach(([to, e, label], i) => { const x = 62 + (i % per) * 296, y = top + Math.floor(i / per) * (bh + 14); s.bg(`<rect x="${x}" y="${y}" width="284" height="${bh}" rx="18" fill="${s.C[i % 3]}" fill-opacity="${s.t.dark ? 1 : 0.7}" stroke="${s.line}" stroke-width="1.600"/>`); s.emo(e, x + 12, y + 11, 52); s.say(x + 76, y + 47, label, 26 * (s.t.body === 'Orbitron' ? 0.76 : 1), { weight: s.bold, max: 196 }); s.link(to, `Open ${label}`, x, y, 284, bh); });
-    const y0 = top + Math.ceil(rows.length / per) * (bh + 14) + 10, [x, y, w, h] = s.frame(62, y0, W - 124, end - y0, unit === 'Party' ? 'Parties' : `${unit}s`, look[0]);
+    const y0 = top + Math.ceil(rows.length / per) * (bh + 14) + 10, [x, y, w, h] = s.frame(62, y0, W - 124, end - y0, `${unit.replace(/([^aeiou])y$/, '$1ie').replace(/ch$/, 'che')}s`, look[0]);
     const cols = n > 53 ? 10 : n > 40 ? 9 : n > 30 ? 8 : 6, lines = Math.ceil(n / cols), cw = w / cols, rh = h / lines, z = Math.min(cw - 10, rh - 10);
     for (const i of range(n)) { const cx = x + cw * ((i - 1) % cols + 0.5), cy = y + rh * (Math.floor((i - 1) / cols) + 0.5); s.bg(`<rect x="${cx - cw / 2 + 5}" y="${cy - z / 2}" width="${cw - 10}" height="${z}" rx="${z / 3}" fill="${s.t.dark ? s.t.b : '#fff'}" stroke="${s.line}" stroke-width="1.800"/>`); s.say(cx, cy + 10, i, 28 * (s.t.body === 'Orbitron' ? 0.76 : 1), { at: 'middle', weight: s.bold }); s.link(entryId(i), `Open ${unit.toLowerCase()} ${i}`, cx - cw / 2 + 5, cy - z / 2, cw - 10, z); }
     return s;
