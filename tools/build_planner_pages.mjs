@@ -8,6 +8,7 @@ import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { Page, THEMES, toBlocks } from './studio.mjs';
 import { PAGES as PREMIUM } from './studio_pages.mjs';
+import { MORE } from './studio_pages_more.mjs';
 import { check, DAYS, filled, GOLD, H, LONG, LOVE, openStudio, range, ROOT, rounded, saveFonts, SCALE, sha256, Sheet, two, W, WATER } from './planner_sheet.mjs';
 
 const ALL = ['discipline360', 'mydiary', 'planning360'];
@@ -1452,9 +1453,9 @@ const PAGES = [
     blocks: [['text', 'My week', '', DAYS, ['Plans']], ['h', 'Goals for the week'], ['c'], ['c'], ['c'], ['h', 'To do'], ['c'], ['c'], ['c'], ['c'], ['h', 'Notes'], ['t']],
   },
   // The premium pages, drawn by the studio.
-  ...PREMIUM.map((p) => ({
+  ...[...PREMIUM, ...MORE].map((p) => ({
     id: p.id, name: p.name ?? p.title.replace(/[a-z]?[A-Z]{2,}/g, (w) => (/[a-z]/.test(p.title) ? w : w[0] + w.slice(1).toLowerCase())), category: p.category, apps: ALL, blurb: p.blurb, premium: true, vip: THEMES[p.theme].foil || THEMES[p.theme].dark,
-    draw() { const s = new Page(p.theme); s.backdrop(); s.fill(p.rows, s.header({ title: p.title, sub: p.sub, ...p.head })); return s; }, blocks: toBlocks(p.rows),
+    draw() { const s = new Page(p.theme, p.few); s.backdrop(); s.fill(p.rows, s.header({ title: p.title, sub: p.sub, ...p.head })); return s; }, blocks: toBlocks(p.rows),
   })),
 ];
 

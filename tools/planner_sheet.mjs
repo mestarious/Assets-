@@ -155,7 +155,10 @@ const FONTS = { Poppins: ['poppins', 400, 600, 700], 'Patrick Hand': ['patrick-h
   Bangers: ['bangers', 400], 'Comic Neue': ['comic-neue', 400, 700], 'Bowlby One': ['bowlby-one', 400], 'Work Sans': ['work-sans', 400, 600], 'Yeseva One': ['yeseva-one', 400], Lora: ['lora', 400, 700], 'Poiret One': ['poiret-one', 400], Raleway: ['raleway', 400, 700],
   'Share Tech Mono': ['share-tech-mono', 400], 'Kaushan Script': ['kaushan-script', 400], 'Mountains of Christmas': ['mountains-of-christmas', 700], Creepster: ['creepster', 400], UnifrakturCook: ['unifrakturcook', 700], 'Old Standard TT': ['old-standard-tt', 400, 700],
   'Caveat Brush': ['caveat-brush', 400], Karla: ['karla', 400, 700], 'Berkshire Swash': ['berkshire-swash', 400], Philosopher: ['philosopher', 400, 700], Audiowide: ['audiowide', 400], 'Exo 2': ['exo-2', 400, 700], Italiana: ['italiana', 400],
-  'Bubblegum Sans': ['bubblegum-sans', 400], Sniglet: ['sniglet', 400], 'Cabin Sketch': ['cabin-sketch', 700], 'Emilys Candy': ['emilys-candy', 400] };
+  'Bubblegum Sans': ['bubblegum-sans', 400], Sniglet: ['sniglet', 400], 'Cabin Sketch': ['cabin-sketch', 700], 'Emilys Candy': ['emilys-candy', 400],
+  'Titan One': ['titan-one', 400], 'Zen Antique': ['zen-antique', 400], Boogaloo: ['boogaloo', 400], 'Sansita Swashed': ['sansita-swashed', 700], 'Luckiest Guy': ['luckiest-guy', 400], 'Alfa Slab One': ['alfa-slab-one', 400], Playball: ['playball', 400], Metamorphous: ['metamorphous', 400],
+  'Tenor Sans': ['tenor-sans', 400], Chango: ['chango', 400], Schoolbell: ['schoolbell', 400], Syncopate: ['syncopate', 700], 'IM Fell English SC': ['im-fell-english-sc', 400], Galindo: ['galindo', 400], 'Pirata One': ['pirata-one', 400], 'Lilita One': ['lilita-one', 400],
+  'Varela Round': ['varela-round', 400], Mulish: ['mulish', 400, 700], Cabin: ['cabin', 400, 700], Signika: ['signika', 400, 600], Andika: ['andika', 400, 700], Rubik: ['rubik', 400, 600], Alegreya: ['alegreya', 400, 700], Neucha: ['neucha', 400] };
 const FILES = Object.entries(FONTS).flatMap(([family, [pkg, ...weights]]) => weights.map((w) => {
   const style = String(w).endsWith('i') ? 'italic' : 'normal', weight = parseInt(w, 10);
   return { family, weight, style, pkg, from: require.resolve(`@fontsource/${pkg}/files/${pkg}-latin-${weight}-${style}.woff2`) };
@@ -204,18 +207,20 @@ export const rounded = (f) => Object.fromEntries(Object.entries(f).map(([k, v]) 
 // Runs in the browser: finds the printed words and pictures people can change, then hides them.
 // An element (or group) of class bg is background; one with data-picture is a photo frame.
 // taps are the boxes of the page's fields and links, in page units.
+// On a page with data-few only titles (data-key) and photo frames can be changed; all else stays printed.
 function findPrinted({ taps, W, H }) {
   const svg = document.querySelector('svg');
   const cross = (a, b) => Math.max(0, Math.min(a.x + a.w, b.x + b.w) - Math.max(a.x, b.x)) * Math.max(0, Math.min(a.y + a.h, b.y + b.h) - Math.max(a.y, b.y));
   const holds = (a, b) => b.x + b.w / 2 > a.x && b.x + b.w / 2 < a.x + a.w && b.y + b.h / 2 > a.y && b.y + b.h / 2 < a.y + a.h;
   const boxOf = (el) => { const r = el.getBoundingClientRect(); const x = Math.max(0, r.x - 3), y = Math.max(0, r.y - 3); return { x, y, w: Math.min(W, r.right + 3) - x, h: Math.min(H, r.bottom + 3) - y }; };
   const area = (b) => Math.max(0, b.w) * Math.max(0, b.h);
-  const seen = {};
+  const seen = {}, few = !!svg.querySelector('[data-few]'), stays = [];
 
   const words = [...svg.querySelectorAll('text')].flatMap((el) => {
     const upright = boxOf(el), text = el.textContent.trim();
     // Words inside a circle, a writing box or a link belong to it.
     if (!text || el.closest('.bg') || area(upright) < 20 || taps.some((t) => holds(t, upright))) return [];
+    if (few && !('key' in el.dataset) && !('hint' in el.dataset)) { stays.push(upright); return []; }
     const b = el.getBBox(), m = el.getScreenCTM(), k = Math.hypot(m.a, m.b), look = getComputedStyle(el.querySelector('tspan') ?? el), base = getComputedStyle(el);
     const w = b.width * k, h = b.height * k, cx = m.a * (b.x + b.width / 2) + m.c * (b.y + b.height / 2) + m.e, cy = m.b * (b.x + b.width / 2) + m.d * (b.y + b.height / 2) + m.f;
     const rot = Math.round(Math.atan2(m.b, m.a) * 180 / Math.PI), n = seen[text] = (seen[text] ?? 0) + 1, gap = parseFloat(base.letterSpacing) || 0;
@@ -234,6 +239,7 @@ function findPrinted({ taps, W, H }) {
   let pics = [...svg.children].flatMap(parts).flatMap((el) => {
     const whole = ['g', 'image', 'use'].includes(el.tagName);
     if ('picture' in el.dataset) return [{ ...boxOf(el), els: [el], alone: true }];
+    if (few) { if (el.tagName === 'use') stays.push(boxOf(el)); return []; }
     const drawn = whole ? !el.querySelector('text') : ['circle', 'ellipse', 'polygon'].includes(el.tagName) || (el.tagName === 'path' && /[cqasz]/i.test(el.getAttribute('d')));
     if (!drawn) return [];
     const b = boxOf(el);
@@ -268,7 +274,7 @@ function findPrinted({ taps, W, H }) {
 
   // How much wider a word may grow before it meets something else.
   for (const a of words) {
-    const near = [...taps, ...words.filter((b) => b !== a), ...pictures.filter((b) => !holds(a, b) && !holds(b, a))].filter((b) => b.y < a.y + a.h * 0.8 && b.y + b.h > a.y + a.h * 0.2);
+    const near = [...taps, ...stays, ...words.filter((b) => b !== a), ...pictures.filter((b) => !holds(a, b) && !holds(b, a))].filter((b) => b.y < a.y + a.h * 0.8 && b.y + b.h > a.y + a.h * 0.2);
     const left = a.x - Math.max(12, ...near.filter((b) => b.x < a.x).map((b) => b.x + b.w)), right = Math.min(W - 12, ...near.filter((b) => b.x > a.x).map((b) => b.x)) - a.x - a.w;
     const free = a.align === 'middle' ? 2 * Math.min(left, right) : a.align === 'end' ? left : right;
     a.room = a.rot ? 0 : Math.max(0, Math.min(free - 6, a.w * 3));
@@ -301,7 +307,11 @@ export async function openStudio(tabs = 4) {
   const waiting = [];
   const shot = async (body, { prepare, thumb, quality = 0.9 } = {}) => {
     const tab = free.pop() ?? await new Promise((give) => waiting.push(give));
-    await tab.evaluate((svg) => { document.querySelector('svg').innerHTML = svg; }, body);
+    // The browser can leave patches of the page before on a new one, so it gets an empty page in between.
+    await tab.evaluate(async (svg) => {
+      const page = document.querySelector('svg'), next = () => new Promise((go) => requestAnimationFrame(() => requestAnimationFrame(go)));
+      page.innerHTML = ''; await next(); page.innerHTML = svg; await next();
+    }, body);
     await tab.evaluate(() => Promise.all([...document.querySelector('svg').querySelectorAll('image')].map((i) => i.decode())));
     // Titles made to fit a width get smaller until they do.
     await tab.evaluate(() => { for (const el of document.querySelectorAll('text[data-fit]')) { const k = el.dataset.fit / el.getComputedTextLength(); if (k < 1) el.setAttribute('font-size', el.getAttribute('font-size') * k); } });
