@@ -211,6 +211,54 @@
      "label": "Party time neon"
     },
     {
+     "id": "word_slay",
+     "file": "words/word_slay.webp",
+     "preview": "words/word_slay_s.webp",
+     "label": "Slay"
+    },
+    {
+     "id": "food_burger",
+     "file": "food/food_burger.webp",
+     "preview": "food/food_burger_s.webp",
+     "label": "Cheeseburger"
+    },
+    {
+     "id": "hand_heart_hands",
+     "file": "hands/hand_heart_hands.webp",
+     "preview": "hands/hand_heart_hands_s.webp",
+     "label": "Heart hands"
+    },
+    {
+     "id": "sweet_boba",
+     "file": "sweets/sweet_boba.webp",
+     "preview": "sweets/sweet_boba_s.webp",
+     "label": "Bubble tea"
+    },
+    {
+     "id": "wild_unicorn",
+     "file": "sea/wild_unicorn.webp",
+     "preview": "sea/wild_unicorn_s.webp",
+     "label": "Unicorn"
+    },
+    {
+     "id": "sport_goal",
+     "file": "sports/sport_goal.webp",
+     "preview": "sports/sport_goal_s.webp",
+     "label": "Goal!"
+    },
+    {
+     "id": "travel_lets_travel",
+     "file": "travel/travel_lets_travel.webp",
+     "preview": "travel/travel_lets_travel_s.webp",
+     "label": "Let's travel"
+    },
+    {
+     "id": "beauty_lips_gloss",
+     "file": "beauty/beauty_lips_gloss.webp",
+     "preview": "beauty/beauty_lips_gloss_s.webp",
+     "label": "Glossy lips"
+    },
+    {
      "id": "social_phone_feed",
      "file": "social/social_phone_feed.webp",
      "preview": "social/social_phone_feed_s.webp",
@@ -1376,6 +1424,1956 @@
      "file": "festivals/fest_best_dad.webp",
      "preview": "festivals/fest_best_dad_s.webp",
      "label": "Best dad"
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "label": "Word art",
+   "stickers": [
+    {
+     "id": "word_slay",
+     "file": "words/word_slay.webp",
+     "preview": "words/word_slay_s.webp",
+     "label": "Slay"
+    },
+    {
+     "id": "word_vibes",
+     "file": "words/word_vibes.webp",
+     "preview": "words/word_vibes_s.webp",
+     "label": "Vibes"
+    },
+    {
+     "id": "word_good_vibes",
+     "file": "words/word_good_vibes.webp",
+     "preview": "words/word_good_vibes_s.webp",
+     "label": "Good vibes only"
+    },
+    {
+     "id": "word_mood",
+     "file": "words/word_mood.webp",
+     "preview": "words/word_mood_s.webp",
+     "label": "Mood"
+    },
+    {
+     "id": "word_lets_go",
+     "file": "words/word_lets_go.webp",
+     "preview": "words/word_lets_go_s.webp",
+     "label": "Let's go"
+    },
+    {
+     "id": "word_no_way",
+     "file": "words/word_no_way.webp",
+     "preview": "words/word_no_way_s.webp",
+     "label": "No way"
+    },
+    {
+     "id": "word_nope",
+     "file": "words/word_nope.webp",
+     "preview": "words/word_nope_s.webp",
+     "label": "Nope"
+    },
+    {
+     "id": "word_yasss",
+     "file": "words/word_yasss.webp",
+     "preview": "words/word_yasss_s.webp",
+     "label": "Yasss"
+    },
+    {
+     "id": "word_so_cute",
+     "file": "words/word_so_cute.webp",
+     "preview": "words/word_so_cute_s.webp",
+     "label": "So cute"
+    },
+    {
+     "id": "word_love_it",
+     "file": "words/word_love_it.webp",
+     "preview": "words/word_love_it_s.webp",
+     "label": "Love it"
+    },
+    {
+     "id": "word_iconic",
+     "file": "words/word_iconic.webp",
+     "preview": "words/word_iconic_s.webp",
+     "label": "Iconic"
+    },
+    {
+     "id": "word_oops",
+     "file": "words/word_oops.webp",
+     "preview": "words/word_oops_s.webp",
+     "label": "Oops"
+    },
+    {
+     "id": "word_epic",
+     "file": "words/word_epic.webp",
+     "preview": "words/word_epic_s.webp",
+     "label": "Epic"
+    },
+    {
+     "id": "word_chill",
+     "file": "words/word_chill.webp",
+     "preview": "words/word_chill_s.webp",
+     "label": "Chill"
+    },
+    {
+     "id": "word_good_morning",
+     "file": "words/word_good_morning.webp",
+     "preview": "words/word_good_morning_s.webp",
+     "label": "Good morning"
+    },
+    {
+     "id": "word_good_night",
+     "file": "words/word_good_night.webp",
+     "preview": "words/word_good_night_s.webp",
+     "label": "Good night"
+    },
+    {
+     "id": "word_weekend",
+     "file": "words/word_weekend.webp",
+     "preview": "words/word_weekend_s.webp",
+     "label": "Weekend"
+    },
+    {
+     "id": "word_happy_days",
+     "file": "words/word_happy_days.webp",
+     "preview": "words/word_happy_days_s.webp",
+     "label": "Happy days"
+    },
+    {
+     "id": "word_dream_big",
+     "file": "words/word_dream_big.webp",
+     "preview": "words/word_dream_big_s.webp",
+     "label": "Dream big"
+    },
+    {
+     "id": "word_girl_power",
+     "file": "words/word_girl_power.webp",
+     "preview": "words/word_girl_power_s.webp",
+     "label": "Girl power"
+    },
+    {
+     "id": "word_boss_mode",
+     "file": "words/word_boss_mode.webp",
+     "preview": "words/word_boss_mode_s.webp",
+     "label": "Boss mode"
+    },
+    {
+     "id": "word_relax",
+     "file": "words/word_relax.webp",
+     "preview": "words/word_relax_s.webp",
+     "label": "Relax"
+    },
+    {
+     "id": "word_glow_up",
+     "file": "words/word_glow_up.webp",
+     "preview": "words/word_glow_up_s.webp",
+     "label": "Glow up"
+    },
+    {
+     "id": "word_main_character",
+     "file": "words/word_main_character.webp",
+     "preview": "words/word_main_character_s.webp",
+     "label": "Main character"
+    },
+    {
+     "id": "word_no_cap",
+     "file": "words/word_no_cap.webp",
+     "preview": "words/word_no_cap_s.webp",
+     "label": "No cap"
+    },
+    {
+     "id": "word_real_talk",
+     "file": "words/word_real_talk.webp",
+     "preview": "words/word_real_talk_s.webp",
+     "label": "Real talk"
+    },
+    {
+     "id": "word_plot_twist",
+     "file": "words/word_plot_twist.webp",
+     "preview": "words/word_plot_twist_s.webp",
+     "label": "Plot twist"
+    },
+    {
+     "id": "word_miss_you",
+     "file": "words/word_miss_you.webp",
+     "preview": "words/word_miss_you_s.webp",
+     "label": "Miss you"
+    },
+    {
+     "id": "word_sorry",
+     "file": "words/word_sorry.webp",
+     "preview": "words/word_sorry_s.webp",
+     "label": "Sorry"
+    },
+    {
+     "id": "word_be_happy",
+     "file": "words/word_be_happy.webp",
+     "preview": "words/word_be_happy_s.webp",
+     "label": "Be happy"
+    },
+    {
+     "id": "word_bestie",
+     "file": "words/word_bestie.webp",
+     "preview": "words/word_bestie_s.webp",
+     "label": "Bestie"
+    },
+    {
+     "id": "word_you_got_this",
+     "file": "words/word_you_got_this.webp",
+     "preview": "words/word_you_got_this_s.webp",
+     "label": "You got this"
+    },
+    {
+     "id": "word_self_love",
+     "file": "words/word_self_love.webp",
+     "preview": "words/word_self_love_s.webp",
+     "label": "Self love"
+    },
+    {
+     "id": "word_never_give_up",
+     "file": "words/word_never_give_up.webp",
+     "preview": "words/word_never_give_up_s.webp",
+     "label": "Never give up"
+    },
+    {
+     "id": "word_stay_wild",
+     "file": "words/word_stay_wild.webp",
+     "preview": "words/word_stay_wild_s.webp",
+     "label": "Stay wild"
+    },
+    {
+     "id": "word_on_fire",
+     "file": "words/word_on_fire.webp",
+     "preview": "words/word_on_fire_s.webp",
+     "label": "On fire"
+    },
+    {
+     "id": "word_wait_what",
+     "file": "words/word_wait_what.webp",
+     "preview": "words/word_wait_what_s.webp",
+     "label": "Wait, what"
+    },
+    {
+     "id": "word_big_news",
+     "file": "words/word_big_news.webp",
+     "preview": "words/word_big_news_s.webp",
+     "label": "Big news"
+    },
+    {
+     "id": "word_dont_care",
+     "file": "words/word_dont_care.webp",
+     "preview": "words/word_dont_care_s.webp",
+     "label": "Don't care"
+    },
+    {
+     "id": "word_so_good",
+     "file": "words/word_so_good.webp",
+     "preview": "words/word_so_good_s.webp",
+     "label": "So good"
+    }
+   ]
+  },
+  {
+   "id": "titles",
+   "label": "Vlog titles",
+   "stickers": [
+    {
+     "id": "title_day_1",
+     "file": "titles/title_day_1.webp",
+     "preview": "titles/title_day_1_s.webp",
+     "label": "Day 1"
+    },
+    {
+     "id": "title_day_2",
+     "file": "titles/title_day_2.webp",
+     "preview": "titles/title_day_2_s.webp",
+     "label": "Day 2"
+    },
+    {
+     "id": "title_grwm",
+     "file": "titles/title_grwm.webp",
+     "preview": "titles/title_grwm_s.webp",
+     "label": "Get ready with me"
+    },
+    {
+     "id": "title_what_i_eat",
+     "file": "titles/title_what_i_eat.webp",
+     "preview": "titles/title_what_i_eat_s.webp",
+     "label": "What I eat"
+    },
+    {
+     "id": "title_storytime",
+     "file": "titles/title_storytime.webp",
+     "preview": "titles/title_storytime_s.webp",
+     "label": "Story time"
+    },
+    {
+     "id": "title_qna",
+     "file": "titles/title_qna.webp",
+     "preview": "titles/title_qna_s.webp",
+     "label": "Q and A"
+    },
+    {
+     "id": "title_haul",
+     "file": "titles/title_haul.webp",
+     "preview": "titles/title_haul_s.webp",
+     "label": "Haul"
+    },
+    {
+     "id": "title_unboxing",
+     "file": "titles/title_unboxing.webp",
+     "preview": "titles/title_unboxing_s.webp",
+     "label": "Unboxing"
+    },
+    {
+     "id": "title_recipe",
+     "file": "titles/title_recipe.webp",
+     "preview": "titles/title_recipe_s.webp",
+     "label": "Recipe"
+    },
+    {
+     "id": "title_travel_vlog",
+     "file": "titles/title_travel_vlog.webp",
+     "preview": "titles/title_travel_vlog_s.webp",
+     "label": "Travel vlog"
+    },
+    {
+     "id": "title_room_tour",
+     "file": "titles/title_room_tour.webp",
+     "preview": "titles/title_room_tour_s.webp",
+     "label": "Room tour"
+    },
+    {
+     "id": "title_ootd",
+     "file": "titles/title_ootd.webp",
+     "preview": "titles/title_ootd_s.webp",
+     "label": "Outfit of the day"
+    },
+    {
+     "id": "title_study_with_me",
+     "file": "titles/title_study_with_me.webp",
+     "preview": "titles/title_study_with_me_s.webp",
+     "label": "Study with me"
+    },
+    {
+     "id": "title_morning_routine",
+     "file": "titles/title_morning_routine.webp",
+     "preview": "titles/title_morning_routine_s.webp",
+     "label": "Morning routine"
+    },
+    {
+     "id": "title_night_routine",
+     "file": "titles/title_night_routine.webp",
+     "preview": "titles/title_night_routine_s.webp",
+     "label": "Night routine"
+    },
+    {
+     "id": "title_the_end",
+     "file": "titles/title_the_end.webp",
+     "preview": "titles/title_the_end_s.webp",
+     "label": "The end"
+    },
+    {
+     "id": "title_to_be_continued",
+     "file": "titles/title_to_be_continued.webp",
+     "preview": "titles/title_to_be_continued_s.webp",
+     "label": "To be continued"
+    },
+    {
+     "id": "title_five_min_later",
+     "file": "titles/title_five_min_later.webp",
+     "preview": "titles/title_five_min_later_s.webp",
+     "label": "5 minutes later"
+    },
+    {
+     "id": "title_meanwhile",
+     "file": "titles/title_meanwhile.webp",
+     "preview": "titles/title_meanwhile_s.webp",
+     "label": "Meanwhile"
+    },
+    {
+     "id": "title_chapter_1",
+     "file": "titles/title_chapter_1.webp",
+     "preview": "titles/title_chapter_1_s.webp",
+     "label": "Chapter 1"
+    },
+    {
+     "id": "title_new_video",
+     "file": "titles/title_new_video.webp",
+     "preview": "titles/title_new_video_s.webp",
+     "label": "New video"
+    },
+    {
+     "id": "title_watch_end",
+     "file": "titles/title_watch_end.webp",
+     "preview": "titles/title_watch_end_s.webp",
+     "label": "Watch till the end"
+    },
+    {
+     "id": "title_behind_scenes",
+     "file": "titles/title_behind_scenes.webp",
+     "preview": "titles/title_behind_scenes_s.webp",
+     "label": "Behind the scenes"
+    },
+    {
+     "id": "title_before_after",
+     "file": "titles/title_before_after.webp",
+     "preview": "titles/title_before_after_s.webp",
+     "label": "Before and after bar"
+    },
+    {
+     "id": "title_lower_blue",
+     "file": "titles/title_lower_blue.webp",
+     "preview": "titles/title_lower_blue_s.webp",
+     "label": "Name bar blue"
+    },
+    {
+     "id": "title_lower_pink",
+     "file": "titles/title_lower_pink.webp",
+     "preview": "titles/title_lower_pink_s.webp",
+     "label": "Name bar pink"
+    },
+    {
+     "id": "title_day_in_life",
+     "file": "titles/title_day_in_life.webp",
+     "preview": "titles/title_day_in_life_s.webp",
+     "label": "Day in my life"
+    },
+    {
+     "id": "title_intro_countdown",
+     "file": "titles/title_intro_countdown.webp",
+     "preview": "titles/title_intro_countdown_s.webp",
+     "label": "Intro ring"
+    },
+    {
+     "id": "title_welcome",
+     "file": "titles/title_welcome.webp",
+     "preview": "titles/title_welcome_s.webp",
+     "label": "Welcome"
+    },
+    {
+     "id": "title_lets_begin",
+     "file": "titles/title_lets_begin.webp",
+     "preview": "titles/title_lets_begin_s.webp",
+     "label": "Let's begin"
+    }
+   ]
+  },
+  {
+   "id": "hands",
+   "label": "Hands",
+   "stickers": [
+    {
+     "id": "hand_wave",
+     "file": "hands/hand_wave.webp",
+     "preview": "hands/hand_wave_s.webp",
+     "label": "Waving hand"
+    },
+    {
+     "id": "hand_wave_hi",
+     "file": "hands/hand_wave_hi.webp",
+     "preview": "hands/hand_wave_hi_s.webp",
+     "label": "Hi hand"
+    },
+    {
+     "id": "hand_thumb_up",
+     "file": "hands/hand_thumb_up.webp",
+     "preview": "hands/hand_thumb_up_s.webp",
+     "label": "Thumbs up"
+    },
+    {
+     "id": "hand_thumb_down",
+     "file": "hands/hand_thumb_down.webp",
+     "preview": "hands/hand_thumb_down_s.webp",
+     "label": "Thumbs down"
+    },
+    {
+     "id": "hand_peace",
+     "file": "hands/hand_peace.webp",
+     "preview": "hands/hand_peace_s.webp",
+     "label": "Peace"
+    },
+    {
+     "id": "hand_ok",
+     "file": "hands/hand_ok.webp",
+     "preview": "hands/hand_ok_s.webp",
+     "label": "OK hand"
+    },
+    {
+     "id": "hand_rock",
+     "file": "hands/hand_rock.webp",
+     "preview": "hands/hand_rock_s.webp",
+     "label": "Rock on"
+    },
+    {
+     "id": "hand_love_sign",
+     "file": "hands/hand_love_sign.webp",
+     "preview": "hands/hand_love_sign_s.webp",
+     "label": "Love sign hand"
+    },
+    {
+     "id": "hand_call_me",
+     "file": "hands/hand_call_me.webp",
+     "preview": "hands/hand_call_me_s.webp",
+     "label": "Call me"
+    },
+    {
+     "id": "hand_stop",
+     "file": "hands/hand_stop.webp",
+     "preview": "hands/hand_stop_s.webp",
+     "label": "Stop hand"
+    },
+    {
+     "id": "hand_fist",
+     "file": "hands/hand_fist.webp",
+     "preview": "hands/hand_fist_s.webp",
+     "label": "Power fist"
+    },
+    {
+     "id": "hand_point_up",
+     "file": "hands/hand_point_up.webp",
+     "preview": "hands/hand_point_up_s.webp",
+     "label": "Pointing up"
+    },
+    {
+     "id": "hand_point_down",
+     "file": "hands/hand_point_down.webp",
+     "preview": "hands/hand_point_down_s.webp",
+     "label": "Pointing down"
+    },
+    {
+     "id": "hand_point_left",
+     "file": "hands/hand_point_left.webp",
+     "preview": "hands/hand_point_left_s.webp",
+     "label": "Pointing left"
+    },
+    {
+     "id": "hand_point_right",
+     "file": "hands/hand_point_right.webp",
+     "preview": "hands/hand_point_right_s.webp",
+     "label": "Pointing right"
+    },
+    {
+     "id": "hand_fingers_crossed",
+     "file": "hands/hand_fingers_crossed.webp",
+     "preview": "hands/hand_fingers_crossed_s.webp",
+     "label": "Fingers crossed"
+    },
+    {
+     "id": "hand_clap",
+     "file": "hands/hand_clap.webp",
+     "preview": "hands/hand_clap_s.webp",
+     "label": "Clapping hands"
+    },
+    {
+     "id": "hand_pray",
+     "file": "hands/hand_pray.webp",
+     "preview": "hands/hand_pray_s.webp",
+     "label": "Thank you hands"
+    },
+    {
+     "id": "hand_heart_hands",
+     "file": "hands/hand_heart_hands.webp",
+     "preview": "hands/hand_heart_hands_s.webp",
+     "label": "Heart hands"
+    },
+    {
+     "id": "hand_finger_heart",
+     "file": "hands/hand_finger_heart.webp",
+     "preview": "hands/hand_finger_heart_s.webp",
+     "label": "Finger heart"
+    },
+    {
+     "id": "hand_high_five",
+     "file": "hands/hand_high_five.webp",
+     "preview": "hands/hand_high_five_s.webp",
+     "label": "High five"
+    },
+    {
+     "id": "hand_fist_bump",
+     "file": "hands/hand_fist_bump.webp",
+     "preview": "hands/hand_fist_bump_s.webp",
+     "label": "Fist bump"
+    },
+    {
+     "id": "hand_writing",
+     "file": "hands/hand_writing.webp",
+     "preview": "hands/hand_writing_s.webp",
+     "label": "Writing hand"
+    },
+    {
+     "id": "hand_phone",
+     "file": "hands/hand_phone.webp",
+     "preview": "hands/hand_phone_s.webp",
+     "label": "Hand with phone"
+    },
+    {
+     "id": "hand_hold_heart",
+     "file": "hands/hand_hold_heart.webp",
+     "preview": "hands/hand_hold_heart_s.webp",
+     "label": "Giving a heart"
+    },
+    {
+     "id": "hand_money",
+     "file": "hands/hand_money.webp",
+     "preview": "hands/hand_money_s.webp",
+     "label": "Hand with money"
+    },
+    {
+     "id": "hand_magic",
+     "file": "hands/hand_magic.webp",
+     "preview": "hands/hand_magic_s.webp",
+     "label": "Hand with wand"
+    }
+   ]
+  },
+  {
+   "id": "shop",
+   "label": "Shopping & sale",
+   "stickers": [
+    {
+     "id": "shop_50_off",
+     "file": "shop/shop_50_off.webp",
+     "preview": "shop/shop_50_off_s.webp",
+     "label": "50 percent off"
+    },
+    {
+     "id": "shop_70_off",
+     "file": "shop/shop_70_off.webp",
+     "preview": "shop/shop_70_off_s.webp",
+     "label": "70 percent off"
+    },
+    {
+     "id": "shop_30_off",
+     "file": "shop/shop_30_off.webp",
+     "preview": "shop/shop_30_off_s.webp",
+     "label": "30 percent off tag"
+    },
+    {
+     "id": "shop_sale_tag",
+     "file": "shop/shop_sale_tag.webp",
+     "preview": "shop/shop_sale_tag_s.webp",
+     "label": "Sale tag"
+    },
+    {
+     "id": "shop_mega_sale",
+     "file": "shop/shop_mega_sale.webp",
+     "preview": "shop/shop_mega_sale_s.webp",
+     "label": "Mega sale"
+    },
+    {
+     "id": "shop_flash_sale",
+     "file": "shop/shop_flash_sale.webp",
+     "preview": "shop/shop_flash_sale_s.webp",
+     "label": "Flash sale"
+    },
+    {
+     "id": "shop_new_arrival",
+     "file": "shop/shop_new_arrival.webp",
+     "preview": "shop/shop_new_arrival_s.webp",
+     "label": "New arrival"
+    },
+    {
+     "id": "shop_sold_out",
+     "file": "shop/shop_sold_out.webp",
+     "preview": "shop/shop_sold_out_s.webp",
+     "label": "Sold out stamp"
+    },
+    {
+     "id": "shop_buy_1_get_1",
+     "file": "shop/shop_buy_1_get_1.webp",
+     "preview": "shop/shop_buy_1_get_1_s.webp",
+     "label": "Buy one get one"
+    },
+    {
+     "id": "shop_free_shipping",
+     "file": "shop/shop_free_shipping.webp",
+     "preview": "shop/shop_free_shipping_s.webp",
+     "label": "Free shipping"
+    },
+    {
+     "id": "shop_package",
+     "file": "shop/shop_package.webp",
+     "preview": "shop/shop_package_s.webp",
+     "label": "Parcel arrives"
+    },
+    {
+     "id": "shop_package_open",
+     "file": "shop/shop_package_open.webp",
+     "preview": "shop/shop_package_open_s.webp",
+     "label": "Surprise box"
+    },
+    {
+     "id": "shop_store",
+     "file": "shop/shop_store.webp",
+     "preview": "shop/shop_store_s.webp",
+     "label": "Little shop"
+    },
+    {
+     "id": "shop_open_sign",
+     "file": "shop/shop_open_sign.webp",
+     "preview": "shop/shop_open_sign_s.webp",
+     "label": "Open sign"
+    },
+    {
+     "id": "shop_five_stars",
+     "file": "shop/shop_five_stars.webp",
+     "preview": "shop/shop_five_stars_s.webp",
+     "label": "Five stars"
+    },
+    {
+     "id": "shop_review",
+     "file": "shop/shop_review.webp",
+     "preview": "shop/shop_review_s.webp",
+     "label": "Great review"
+    },
+    {
+     "id": "shop_best_price",
+     "file": "shop/shop_best_price.webp",
+     "preview": "shop/shop_best_price_s.webp",
+     "label": "Best price"
+    },
+    {
+     "id": "shop_guarantee",
+     "file": "shop/shop_guarantee.webp",
+     "preview": "shop/shop_guarantee_s.webp",
+     "label": "Quality badge"
+    },
+    {
+     "id": "shop_coupon",
+     "file": "shop/shop_coupon.webp",
+     "preview": "shop/shop_coupon_s.webp",
+     "label": "Coupon"
+    },
+    {
+     "id": "shop_gift_card",
+     "file": "shop/shop_gift_card.webp",
+     "preview": "shop/shop_gift_card_s.webp",
+     "label": "Gift card"
+    },
+    {
+     "id": "shop_piggy",
+     "file": "shop/shop_piggy.webp",
+     "preview": "shop/shop_piggy_s.webp",
+     "label": "Piggy bank"
+    },
+    {
+     "id": "shop_money_stack",
+     "file": "shop/shop_money_stack.webp",
+     "preview": "shop/shop_money_stack_s.webp",
+     "label": "Money stack"
+    },
+    {
+     "id": "shop_checkout",
+     "file": "shop/shop_checkout.webp",
+     "preview": "shop/shop_checkout_s.webp",
+     "label": "Checkout"
+    },
+    {
+     "id": "shop_add_cart",
+     "file": "shop/shop_add_cart.webp",
+     "preview": "shop/shop_add_cart_s.webp",
+     "label": "Add to cart"
+    },
+    {
+     "id": "shop_percent",
+     "file": "shop/shop_percent.webp",
+     "preview": "shop/shop_percent_s.webp",
+     "label": "Percent balloon"
+    },
+    {
+     "id": "shop_barcode",
+     "file": "shop/shop_barcode.webp",
+     "preview": "shop/shop_barcode_s.webp",
+     "label": "Barcode scan"
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "label": "Food",
+   "stickers": [
+    {
+     "id": "food_burger",
+     "file": "food/food_burger.webp",
+     "preview": "food/food_burger_s.webp",
+     "label": "Cheeseburger"
+    },
+    {
+     "id": "food_pizza",
+     "file": "food/food_pizza.webp",
+     "preview": "food/food_pizza_s.webp",
+     "label": "Pizza slice"
+    },
+    {
+     "id": "food_fries",
+     "file": "food/food_fries.webp",
+     "preview": "food/food_fries_s.webp",
+     "label": "French fries"
+    },
+    {
+     "id": "food_hotdog",
+     "file": "food/food_hotdog.webp",
+     "preview": "food/food_hotdog_s.webp",
+     "label": "Hot dog"
+    },
+    {
+     "id": "food_taco",
+     "file": "food/food_taco.webp",
+     "preview": "food/food_taco_s.webp",
+     "label": "Taco"
+    },
+    {
+     "id": "food_sushi",
+     "file": "food/food_sushi.webp",
+     "preview": "food/food_sushi_s.webp",
+     "label": "Salmon sushi"
+    },
+    {
+     "id": "food_sushi_roll",
+     "file": "food/food_sushi_roll.webp",
+     "preview": "food/food_sushi_roll_s.webp",
+     "label": "Sushi roll"
+    },
+    {
+     "id": "food_ramen",
+     "file": "food/food_ramen.webp",
+     "preview": "food/food_ramen_s.webp",
+     "label": "Ramen bowl"
+    },
+    {
+     "id": "food_egg",
+     "file": "food/food_egg.webp",
+     "preview": "food/food_egg_s.webp",
+     "label": "Fried egg"
+    },
+    {
+     "id": "food_pancakes",
+     "file": "food/food_pancakes.webp",
+     "preview": "food/food_pancakes_s.webp",
+     "label": "Pancakes"
+    },
+    {
+     "id": "food_croissant",
+     "file": "food/food_croissant.webp",
+     "preview": "food/food_croissant_s.webp",
+     "label": "Croissant"
+    },
+    {
+     "id": "food_sandwich",
+     "file": "food/food_sandwich.webp",
+     "preview": "food/food_sandwich_s.webp",
+     "label": "Sandwich"
+    },
+    {
+     "id": "food_avocado",
+     "file": "food/food_avocado.webp",
+     "preview": "food/food_avocado_s.webp",
+     "label": "Happy avocado"
+    },
+    {
+     "id": "food_strawberry",
+     "file": "food/food_strawberry.webp",
+     "preview": "food/food_strawberry_s.webp",
+     "label": "Strawberry"
+    },
+    {
+     "id": "food_cherries",
+     "file": "food/food_cherries.webp",
+     "preview": "food/food_cherries_s.webp",
+     "label": "Cherries"
+    },
+    {
+     "id": "food_grapes",
+     "file": "food/food_grapes.webp",
+     "preview": "food/food_grapes_s.webp",
+     "label": "Grapes"
+    },
+    {
+     "id": "food_lemon",
+     "file": "food/food_lemon.webp",
+     "preview": "food/food_lemon_s.webp",
+     "label": "Lemon"
+    },
+    {
+     "id": "food_orange_slice",
+     "file": "food/food_orange_slice.webp",
+     "preview": "food/food_orange_slice_s.webp",
+     "label": "Orange slice"
+    },
+    {
+     "id": "food_banana",
+     "file": "food/food_banana.webp",
+     "preview": "food/food_banana_s.webp",
+     "label": "Banana"
+    },
+    {
+     "id": "food_chili",
+     "file": "food/food_chili.webp",
+     "preview": "food/food_chili_s.webp",
+     "label": "Hot chilli"
+    },
+    {
+     "id": "food_noodle_box",
+     "file": "food/food_noodle_box.webp",
+     "preview": "food/food_noodle_box_s.webp",
+     "label": "Noodle box"
+    },
+    {
+     "id": "food_kebab",
+     "file": "food/food_kebab.webp",
+     "preview": "food/food_kebab_s.webp",
+     "label": "BBQ skewer"
+    },
+    {
+     "id": "food_salad",
+     "file": "food/food_salad.webp",
+     "preview": "food/food_salad_s.webp",
+     "label": "Salad bowl"
+    },
+    {
+     "id": "food_cheese",
+     "file": "food/food_cheese.webp",
+     "preview": "food/food_cheese_s.webp",
+     "label": "Cheese"
+    },
+    {
+     "id": "food_mushroom",
+     "file": "food/food_mushroom.webp",
+     "preview": "food/food_mushroom_s.webp",
+     "label": "Mushroom"
+    }
+   ]
+  },
+  {
+   "id": "sweets",
+   "label": "Sweets & drinks",
+   "stickers": [
+    {
+     "id": "sweet_donut",
+     "file": "sweets/sweet_donut.webp",
+     "preview": "sweets/sweet_donut_s.webp",
+     "label": "Pink donut"
+    },
+    {
+     "id": "sweet_donut_choco",
+     "file": "sweets/sweet_donut_choco.webp",
+     "preview": "sweets/sweet_donut_choco_s.webp",
+     "label": "Chocolate donut"
+    },
+    {
+     "id": "sweet_cupcake",
+     "file": "sweets/sweet_cupcake.webp",
+     "preview": "sweets/sweet_cupcake_s.webp",
+     "label": "Cupcake"
+    },
+    {
+     "id": "sweet_cookie",
+     "file": "sweets/sweet_cookie.webp",
+     "preview": "sweets/sweet_cookie_s.webp",
+     "label": "Chocolate cookie"
+    },
+    {
+     "id": "sweet_macarons",
+     "file": "sweets/sweet_macarons.webp",
+     "preview": "sweets/sweet_macarons_s.webp",
+     "label": "Macarons"
+    },
+    {
+     "id": "sweet_ice_cone",
+     "file": "sweets/sweet_ice_cone.webp",
+     "preview": "sweets/sweet_ice_cone_s.webp",
+     "label": "Three scoop cone"
+    },
+    {
+     "id": "sweet_soft_serve",
+     "file": "sweets/sweet_soft_serve.webp",
+     "preview": "sweets/sweet_soft_serve_s.webp",
+     "label": "Soft serve"
+    },
+    {
+     "id": "sweet_lollipop",
+     "file": "sweets/sweet_lollipop.webp",
+     "preview": "sweets/sweet_lollipop_s.webp",
+     "label": "Swirl lollipop"
+    },
+    {
+     "id": "sweet_candy",
+     "file": "sweets/sweet_candy.webp",
+     "preview": "sweets/sweet_candy_s.webp",
+     "label": "Wrapped candy"
+    },
+    {
+     "id": "sweet_chocolate",
+     "file": "sweets/sweet_chocolate.webp",
+     "preview": "sweets/sweet_chocolate_s.webp",
+     "label": "Chocolate bar"
+    },
+    {
+     "id": "sweet_cotton_candy",
+     "file": "sweets/sweet_cotton_candy.webp",
+     "preview": "sweets/sweet_cotton_candy_s.webp",
+     "label": "Cotton candy"
+    },
+    {
+     "id": "sweet_boba",
+     "file": "sweets/sweet_boba.webp",
+     "preview": "sweets/sweet_boba_s.webp",
+     "label": "Bubble tea"
+    },
+    {
+     "id": "sweet_boba_matcha",
+     "file": "sweets/sweet_boba_matcha.webp",
+     "preview": "sweets/sweet_boba_matcha_s.webp",
+     "label": "Matcha bubble tea"
+    },
+    {
+     "id": "sweet_iced_coffee",
+     "file": "sweets/sweet_iced_coffee.webp",
+     "preview": "sweets/sweet_iced_coffee_s.webp",
+     "label": "Iced coffee"
+    },
+    {
+     "id": "sweet_smoothie",
+     "file": "sweets/sweet_smoothie.webp",
+     "preview": "sweets/sweet_smoothie_s.webp",
+     "label": "Berry smoothie"
+    },
+    {
+     "id": "sweet_soda",
+     "file": "sweets/sweet_soda.webp",
+     "preview": "sweets/sweet_soda_s.webp",
+     "label": "Fizzy soda"
+    },
+    {
+     "id": "sweet_milkshake",
+     "file": "sweets/sweet_milkshake.webp",
+     "preview": "sweets/sweet_milkshake_s.webp",
+     "label": "Milkshake"
+    },
+    {
+     "id": "sweet_hot_choco",
+     "file": "sweets/sweet_hot_choco.webp",
+     "preview": "sweets/sweet_hot_choco_s.webp",
+     "label": "Hot chocolate"
+    },
+    {
+     "id": "sweet_tea",
+     "file": "sweets/sweet_tea.webp",
+     "preview": "sweets/sweet_tea_s.webp",
+     "label": "Cup of tea"
+    },
+    {
+     "id": "sweet_cocktail",
+     "file": "sweets/sweet_cocktail.webp",
+     "preview": "sweets/sweet_cocktail_s.webp",
+     "label": "Pink cocktail"
+    },
+    {
+     "id": "sweet_beer",
+     "file": "sweets/sweet_beer.webp",
+     "preview": "sweets/sweet_beer_s.webp",
+     "label": "Cheers mugs"
+    },
+    {
+     "id": "sweet_jelly",
+     "file": "sweets/sweet_jelly.webp",
+     "preview": "sweets/sweet_jelly_s.webp",
+     "label": "Wobbly jelly"
+    },
+    {
+     "id": "sweet_waffle",
+     "file": "sweets/sweet_waffle.webp",
+     "preview": "sweets/sweet_waffle_s.webp",
+     "label": "Waffle"
+    }
+   ]
+  },
+  {
+   "id": "travel",
+   "label": "Travel",
+   "stickers": [
+    {
+     "id": "travel_suitcase",
+     "file": "travel/travel_suitcase.webp",
+     "preview": "travel/travel_suitcase_s.webp",
+     "label": "Travel suitcase"
+    },
+    {
+     "id": "travel_passport",
+     "file": "travel/travel_passport.webp",
+     "preview": "travel/travel_passport_s.webp",
+     "label": "Passport"
+    },
+    {
+     "id": "travel_boarding_pass",
+     "file": "travel/travel_boarding_pass.webp",
+     "preview": "travel/travel_boarding_pass_s.webp",
+     "label": "Boarding pass"
+    },
+    {
+     "id": "travel_hot_air_balloon",
+     "file": "travel/travel_hot_air_balloon.webp",
+     "preview": "travel/travel_hot_air_balloon_s.webp",
+     "label": "Hot air balloon"
+    },
+    {
+     "id": "travel_train",
+     "file": "travel/travel_train.webp",
+     "preview": "travel/travel_train_s.webp",
+     "label": "Bullet train"
+    },
+    {
+     "id": "travel_bus",
+     "file": "travel/travel_bus.webp",
+     "preview": "travel/travel_bus_s.webp",
+     "label": "School bus"
+    },
+    {
+     "id": "travel_camper",
+     "file": "travel/travel_camper.webp",
+     "preview": "travel/travel_camper_s.webp",
+     "label": "Camper van"
+    },
+    {
+     "id": "travel_scooter",
+     "file": "travel/travel_scooter.webp",
+     "preview": "travel/travel_scooter_s.webp",
+     "label": "Scooter"
+    },
+    {
+     "id": "travel_bicycle",
+     "file": "travel/travel_bicycle.webp",
+     "preview": "travel/travel_bicycle_s.webp",
+     "label": "Bicycle"
+    },
+    {
+     "id": "travel_ship",
+     "file": "travel/travel_ship.webp",
+     "preview": "travel/travel_ship_s.webp",
+     "label": "Cruise ship"
+    },
+    {
+     "id": "travel_sailboat",
+     "file": "travel/travel_sailboat.webp",
+     "preview": "travel/travel_sailboat_s.webp",
+     "label": "Sailboat"
+    },
+    {
+     "id": "travel_map",
+     "file": "travel/travel_map.webp",
+     "preview": "travel/travel_map_s.webp",
+     "label": "Map and route"
+    },
+    {
+     "id": "travel_compass",
+     "file": "travel/travel_compass.webp",
+     "preview": "travel/travel_compass_s.webp",
+     "label": "Compass"
+    },
+    {
+     "id": "travel_tent",
+     "file": "travel/travel_tent.webp",
+     "preview": "travel/travel_tent_s.webp",
+     "label": "Camping night"
+    },
+    {
+     "id": "travel_mountains",
+     "file": "travel/travel_mountains.webp",
+     "preview": "travel/travel_mountains_s.webp",
+     "label": "Mountain sunrise"
+    },
+    {
+     "id": "travel_beach",
+     "file": "travel/travel_beach.webp",
+     "preview": "travel/travel_beach_s.webp",
+     "label": "Beach holiday"
+    },
+    {
+     "id": "travel_eiffel",
+     "file": "travel/travel_eiffel.webp",
+     "preview": "travel/travel_eiffel_s.webp",
+     "label": "Paris tower"
+    },
+    {
+     "id": "travel_pyramids",
+     "file": "travel/travel_pyramids.webp",
+     "preview": "travel/travel_pyramids_s.webp",
+     "label": "Pyramids"
+    },
+    {
+     "id": "travel_signpost",
+     "file": "travel/travel_signpost.webp",
+     "preview": "travel/travel_signpost_s.webp",
+     "label": "Adventure sign"
+    },
+    {
+     "id": "travel_vacation_mode",
+     "file": "travel/travel_vacation_mode.webp",
+     "preview": "travel/travel_vacation_mode_s.webp",
+     "label": "Vacation mode"
+    },
+    {
+     "id": "travel_lets_travel",
+     "file": "travel/travel_lets_travel.webp",
+     "preview": "travel/travel_lets_travel_s.webp",
+     "label": "Let's travel"
+    },
+    {
+     "id": "travel_helicopter",
+     "file": "travel/travel_helicopter.webp",
+     "preview": "travel/travel_helicopter_s.webp",
+     "label": "Helicopter"
+    },
+    {
+     "id": "travel_ferris_wheel",
+     "file": "travel/travel_ferris_wheel.webp",
+     "preview": "travel/travel_ferris_wheel_s.webp",
+     "label": "Ferris wheel"
+    },
+    {
+     "id": "travel_love_travel",
+     "file": "travel/travel_love_travel.webp",
+     "preview": "travel/travel_love_travel_s.webp",
+     "label": "Travel heart"
+    }
+   ]
+  },
+  {
+   "id": "nature",
+   "label": "Weather & nature",
+   "stickers": [
+    {
+     "id": "nature_sun",
+     "file": "nature/nature_sun.webp",
+     "preview": "nature/nature_sun_s.webp",
+     "label": "Sunny day"
+    },
+    {
+     "id": "nature_sun_cloud",
+     "file": "nature/nature_sun_cloud.webp",
+     "preview": "nature/nature_sun_cloud_s.webp",
+     "label": "Sun and cloud"
+    },
+    {
+     "id": "nature_rain",
+     "file": "nature/nature_rain.webp",
+     "preview": "nature/nature_rain_s.webp",
+     "label": "Rain cloud"
+    },
+    {
+     "id": "nature_storm",
+     "file": "nature/nature_storm.webp",
+     "preview": "nature/nature_storm_s.webp",
+     "label": "Thunderstorm"
+    },
+    {
+     "id": "nature_snow_cloud",
+     "file": "nature/nature_snow_cloud.webp",
+     "preview": "nature/nature_snow_cloud_s.webp",
+     "label": "Snow cloud"
+    },
+    {
+     "id": "nature_wind",
+     "file": "nature/nature_wind.webp",
+     "preview": "nature/nature_wind_s.webp",
+     "label": "Windy cloud"
+    },
+    {
+     "id": "nature_rainbow",
+     "file": "nature/nature_rainbow.webp",
+     "preview": "nature/nature_rainbow_s.webp",
+     "label": "Rainbow clouds"
+    },
+    {
+     "id": "nature_tornado",
+     "file": "nature/nature_tornado.webp",
+     "preview": "nature/nature_tornado_s.webp",
+     "label": "Tornado"
+    },
+    {
+     "id": "nature_umbrella",
+     "file": "nature/nature_umbrella.webp",
+     "preview": "nature/nature_umbrella_s.webp",
+     "label": "Umbrella in rain"
+    },
+    {
+     "id": "nature_thermometer",
+     "file": "nature/nature_thermometer.webp",
+     "preview": "nature/nature_thermometer_s.webp",
+     "label": "Hot thermometer"
+    },
+    {
+     "id": "nature_moon_sleep",
+     "file": "nature/nature_moon_sleep.webp",
+     "preview": "nature/nature_moon_sleep_s.webp",
+     "label": "Sleepy moon"
+    },
+    {
+     "id": "nature_planet_earth",
+     "file": "nature/nature_planet_earth.webp",
+     "preview": "nature/nature_planet_earth_s.webp",
+     "label": "Happy Earth"
+    },
+    {
+     "id": "nature_cactus",
+     "file": "nature/nature_cactus.webp",
+     "preview": "nature/nature_cactus_s.webp",
+     "label": "Dancing cactus"
+    },
+    {
+     "id": "nature_sprout",
+     "file": "nature/nature_sprout.webp",
+     "preview": "nature/nature_sprout_s.webp",
+     "label": "Growing plant"
+    },
+    {
+     "id": "nature_tree",
+     "file": "nature/nature_tree.webp",
+     "preview": "nature/nature_tree_s.webp",
+     "label": "Leafy tree"
+    },
+    {
+     "id": "nature_autumn_leaf",
+     "file": "nature/nature_autumn_leaf.webp",
+     "preview": "nature/nature_autumn_leaf_s.webp",
+     "label": "Maple leaf"
+    },
+    {
+     "id": "nature_volcano",
+     "file": "nature/nature_volcano.webp",
+     "preview": "nature/nature_volcano_s.webp",
+     "label": "Volcano"
+    },
+    {
+     "id": "nature_ocean_wave",
+     "file": "nature/nature_ocean_wave.webp",
+     "preview": "nature/nature_ocean_wave_s.webp",
+     "label": "Big wave"
+    },
+    {
+     "id": "nature_campfire",
+     "file": "nature/nature_campfire.webp",
+     "preview": "nature/nature_campfire_s.webp",
+     "label": "Campfire"
+    },
+    {
+     "id": "nature_bee",
+     "file": "nature/nature_bee.webp",
+     "preview": "nature/nature_bee_s.webp",
+     "label": "Busy bee"
+    },
+    {
+     "id": "nature_ladybug",
+     "file": "nature/nature_ladybug.webp",
+     "preview": "nature/nature_ladybug_s.webp",
+     "label": "Ladybird"
+    },
+    {
+     "id": "nature_caterpillar",
+     "file": "nature/nature_caterpillar.webp",
+     "preview": "nature/nature_caterpillar_s.webp",
+     "label": "Caterpillar"
+    },
+    {
+     "id": "nature_mushrooms",
+     "file": "nature/nature_mushrooms.webp",
+     "preview": "nature/nature_mushrooms_s.webp",
+     "label": "Glowing mushrooms"
+    },
+    {
+     "id": "nature_recycle",
+     "file": "nature/nature_recycle.webp",
+     "preview": "nature/nature_recycle_s.webp",
+     "label": "Go green"
+    }
+   ]
+  },
+  {
+   "id": "sports",
+   "label": "Sports & fitness",
+   "stickers": [
+    {
+     "id": "sport_basketball",
+     "file": "sports/sport_basketball.webp",
+     "preview": "sports/sport_basketball_s.webp",
+     "label": "Basketball"
+    },
+    {
+     "id": "sport_tennis",
+     "file": "sports/sport_tennis.webp",
+     "preview": "sports/sport_tennis_s.webp",
+     "label": "Tennis ball"
+    },
+    {
+     "id": "sport_volleyball",
+     "file": "sports/sport_volleyball.webp",
+     "preview": "sports/sport_volleyball_s.webp",
+     "label": "Volleyball"
+    },
+    {
+     "id": "sport_cricket",
+     "file": "sports/sport_cricket.webp",
+     "preview": "sports/sport_cricket_s.webp",
+     "label": "Cricket bat and ball"
+    },
+    {
+     "id": "sport_baseball",
+     "file": "sports/sport_baseball.webp",
+     "preview": "sports/sport_baseball_s.webp",
+     "label": "Baseball"
+    },
+    {
+     "id": "sport_american_ball",
+     "file": "sports/sport_american_ball.webp",
+     "preview": "sports/sport_american_ball_s.webp",
+     "label": "American football"
+    },
+    {
+     "id": "sport_bowling",
+     "file": "sports/sport_bowling.webp",
+     "preview": "sports/sport_bowling_s.webp",
+     "label": "Strike"
+    },
+    {
+     "id": "sport_boxing",
+     "file": "sports/sport_boxing.webp",
+     "preview": "sports/sport_boxing_s.webp",
+     "label": "Boxing glove"
+    },
+    {
+     "id": "sport_dumbbell",
+     "file": "sports/sport_dumbbell.webp",
+     "preview": "sports/sport_dumbbell_s.webp",
+     "label": "Dumbbell"
+    },
+    {
+     "id": "sport_kettlebell",
+     "file": "sports/sport_kettlebell.webp",
+     "preview": "sports/sport_kettlebell_s.webp",
+     "label": "Kettlebell"
+    },
+    {
+     "id": "sport_gym_time",
+     "file": "sports/sport_gym_time.webp",
+     "preview": "sports/sport_gym_time_s.webp",
+     "label": "Gym time"
+    },
+    {
+     "id": "sport_no_pain",
+     "file": "sports/sport_no_pain.webp",
+     "preview": "sports/sport_no_pain_s.webp",
+     "label": "No pain no gain"
+    },
+    {
+     "id": "sport_muscle",
+     "file": "sports/sport_muscle.webp",
+     "preview": "sports/sport_muscle_s.webp",
+     "label": "Strong arm"
+    },
+    {
+     "id": "sport_skateboard",
+     "file": "sports/sport_skateboard.webp",
+     "preview": "sports/sport_skateboard_s.webp",
+     "label": "Skateboard trick"
+    },
+    {
+     "id": "sport_roller_skate",
+     "file": "sports/sport_roller_skate.webp",
+     "preview": "sports/sport_roller_skate_s.webp",
+     "label": "Roller skate"
+    },
+    {
+     "id": "sport_ping_pong",
+     "file": "sports/sport_ping_pong.webp",
+     "preview": "sports/sport_ping_pong_s.webp",
+     "label": "Table tennis"
+    },
+    {
+     "id": "sport_badminton",
+     "file": "sports/sport_badminton.webp",
+     "preview": "sports/sport_badminton_s.webp",
+     "label": "Badminton"
+    },
+    {
+     "id": "sport_golf",
+     "file": "sports/sport_golf.webp",
+     "preview": "sports/sport_golf_s.webp",
+     "label": "Hole in one"
+    },
+    {
+     "id": "sport_goal",
+     "file": "sports/sport_goal.webp",
+     "preview": "sports/sport_goal_s.webp",
+     "label": "Goal!"
+    },
+    {
+     "id": "sport_scoreboard",
+     "file": "sports/sport_scoreboard.webp",
+     "preview": "sports/sport_scoreboard_s.webp",
+     "label": "Scoreboard"
+    },
+    {
+     "id": "sport_trophy",
+     "file": "sports/sport_trophy.webp",
+     "preview": "sports/sport_trophy_s.webp",
+     "label": "Winner cup"
+    },
+    {
+     "id": "sport_whistle",
+     "file": "sports/sport_whistle.webp",
+     "preview": "sports/sport_whistle_s.webp",
+     "label": "Whistle"
+    },
+    {
+     "id": "sport_heart_rate",
+     "file": "sports/sport_heart_rate.webp",
+     "preview": "sports/sport_heart_rate_s.webp",
+     "label": "Workout heart"
+    },
+    {
+     "id": "sport_jump_rope",
+     "file": "sports/sport_jump_rope.webp",
+     "preview": "sports/sport_jump_rope_s.webp",
+     "label": "Skipping rope"
+    },
+    {
+     "id": "sport_yoga_mat",
+     "file": "sports/sport_yoga_mat.webp",
+     "preview": "sports/sport_yoga_mat_s.webp",
+     "label": "Yoga time"
+    }
+   ]
+  },
+  {
+   "id": "gaming",
+   "label": "Gaming",
+   "stickers": [
+    {
+     "id": "game_over",
+     "file": "gaming/game_over.webp",
+     "preview": "gaming/game_over_s.webp",
+     "label": "Game over"
+    },
+    {
+     "id": "game_level_up",
+     "file": "gaming/game_level_up.webp",
+     "preview": "gaming/game_level_up_s.webp",
+     "label": "Level up"
+    },
+    {
+     "id": "game_press_start",
+     "file": "gaming/game_press_start.webp",
+     "preview": "gaming/game_press_start_s.webp",
+     "label": "Press start"
+    },
+    {
+     "id": "game_gg",
+     "file": "gaming/game_gg.webp",
+     "preview": "gaming/game_gg_s.webp",
+     "label": "GG"
+    },
+    {
+     "id": "game_victory",
+     "file": "gaming/game_victory.webp",
+     "preview": "gaming/game_victory_s.webp",
+     "label": "Victory"
+    },
+    {
+     "id": "game_loading",
+     "file": "gaming/game_loading.webp",
+     "preview": "gaming/game_loading_s.webp",
+     "label": "Loading"
+    },
+    {
+     "id": "game_hp_bar",
+     "file": "gaming/game_hp_bar.webp",
+     "preview": "gaming/game_hp_bar_s.webp",
+     "label": "Health bar"
+    },
+    {
+     "id": "game_xp_bar",
+     "file": "gaming/game_xp_bar.webp",
+     "preview": "gaming/game_xp_bar_s.webp",
+     "label": "XP bar"
+    },
+    {
+     "id": "game_pixel_heart",
+     "file": "gaming/game_pixel_heart.webp",
+     "preview": "gaming/game_pixel_heart_s.webp",
+     "label": "Pixel heart"
+    },
+    {
+     "id": "game_pixel_coin",
+     "file": "gaming/game_pixel_coin.webp",
+     "preview": "gaming/game_pixel_coin_s.webp",
+     "label": "Pixel coin"
+    },
+    {
+     "id": "game_pixel_alien",
+     "file": "gaming/game_pixel_alien.webp",
+     "preview": "gaming/game_pixel_alien_s.webp",
+     "label": "Pixel alien"
+    },
+    {
+     "id": "game_pixel_sword",
+     "file": "gaming/game_pixel_sword.webp",
+     "preview": "gaming/game_pixel_sword_s.webp",
+     "label": "Pixel sword"
+    },
+    {
+     "id": "game_arcade",
+     "file": "gaming/game_arcade.webp",
+     "preview": "gaming/game_arcade_s.webp",
+     "label": "Arcade machine"
+    },
+    {
+     "id": "game_joystick",
+     "file": "gaming/game_joystick.webp",
+     "preview": "gaming/game_joystick_s.webp",
+     "label": "Joystick"
+    },
+    {
+     "id": "game_dice",
+     "file": "gaming/game_dice.webp",
+     "preview": "gaming/game_dice_s.webp",
+     "label": "Rolling dice"
+    },
+    {
+     "id": "game_treasure",
+     "file": "gaming/game_treasure.webp",
+     "preview": "gaming/game_treasure_s.webp",
+     "label": "Treasure chest"
+    },
+    {
+     "id": "game_potion_red",
+     "file": "gaming/game_potion_red.webp",
+     "preview": "gaming/game_potion_red_s.webp",
+     "label": "Health potion"
+    },
+    {
+     "id": "game_potion_blue",
+     "file": "gaming/game_potion_blue.webp",
+     "preview": "gaming/game_potion_blue_s.webp",
+     "label": "Magic potion"
+    },
+    {
+     "id": "game_bomb",
+     "file": "gaming/game_bomb.webp",
+     "preview": "gaming/game_bomb_s.webp",
+     "label": "Ticking bomb"
+    },
+    {
+     "id": "game_crosshair",
+     "file": "gaming/game_crosshair.webp",
+     "preview": "gaming/game_crosshair_s.webp",
+     "label": "Crosshair"
+    },
+    {
+     "id": "game_gem",
+     "file": "gaming/game_gem.webp",
+     "preview": "gaming/game_gem_s.webp",
+     "label": "Magic gem"
+    },
+    {
+     "id": "game_headset",
+     "file": "gaming/game_headset.webp",
+     "preview": "gaming/game_headset_s.webp",
+     "label": "Gaming headset"
+    },
+    {
+     "id": "game_player_one",
+     "file": "gaming/game_player_one.webp",
+     "preview": "gaming/game_player_one_s.webp",
+     "label": "Player one"
+    },
+    {
+     "id": "game_new_record",
+     "file": "gaming/game_new_record.webp",
+     "preview": "gaming/game_new_record_s.webp",
+     "label": "New high score"
+    }
+   ]
+  },
+  {
+   "id": "beauty",
+   "label": "Beauty & fashion",
+   "stickers": [
+    {
+     "id": "beauty_lipstick",
+     "file": "beauty/beauty_lipstick.webp",
+     "preview": "beauty/beauty_lipstick_s.webp",
+     "label": "Red lipstick"
+    },
+    {
+     "id": "beauty_lips_gloss",
+     "file": "beauty/beauty_lips_gloss.webp",
+     "preview": "beauty/beauty_lips_gloss_s.webp",
+     "label": "Glossy lips"
+    },
+    {
+     "id": "beauty_nail_polish",
+     "file": "beauty/beauty_nail_polish.webp",
+     "preview": "beauty/beauty_nail_polish_s.webp",
+     "label": "Nail polish"
+    },
+    {
+     "id": "beauty_perfume",
+     "file": "beauty/beauty_perfume.webp",
+     "preview": "beauty/beauty_perfume_s.webp",
+     "label": "Perfume"
+    },
+    {
+     "id": "beauty_mirror",
+     "file": "beauty/beauty_mirror.webp",
+     "preview": "beauty/beauty_mirror_s.webp",
+     "label": "Hand mirror"
+    },
+    {
+     "id": "beauty_brush",
+     "file": "beauty/beauty_brush.webp",
+     "preview": "beauty/beauty_brush_s.webp",
+     "label": "Makeup brush"
+    },
+    {
+     "id": "beauty_eyeshadow",
+     "file": "beauty/beauty_eyeshadow.webp",
+     "preview": "beauty/beauty_eyeshadow_s.webp",
+     "label": "Eyeshadow palette"
+    },
+    {
+     "id": "beauty_mascara",
+     "file": "beauty/beauty_mascara.webp",
+     "preview": "beauty/beauty_mascara_s.webp",
+     "label": "Mascara eye"
+    },
+    {
+     "id": "beauty_hairdryer",
+     "file": "beauty/beauty_hairdryer.webp",
+     "preview": "beauty/beauty_hairdryer_s.webp",
+     "label": "Hair dryer"
+    },
+    {
+     "id": "beauty_comb_hair",
+     "file": "beauty/beauty_comb_hair.webp",
+     "preview": "beauty/beauty_comb_hair_s.webp",
+     "label": "Hair brush"
+    },
+    {
+     "id": "beauty_high_heel",
+     "file": "beauty/beauty_high_heel.webp",
+     "preview": "beauty/beauty_high_heel_s.webp",
+     "label": "High heel"
+    },
+    {
+     "id": "beauty_sneaker",
+     "file": "beauty/beauty_sneaker.webp",
+     "preview": "beauty/beauty_sneaker_s.webp",
+     "label": "Fresh sneaker"
+    },
+    {
+     "id": "beauty_handbag",
+     "file": "beauty/beauty_handbag.webp",
+     "preview": "beauty/beauty_handbag_s.webp",
+     "label": "Handbag"
+    },
+    {
+     "id": "beauty_sunglasses",
+     "file": "beauty/beauty_sunglasses.webp",
+     "preview": "beauty/beauty_sunglasses_s.webp",
+     "label": "Pink sunglasses"
+    },
+    {
+     "id": "beauty_dress",
+     "file": "beauty/beauty_dress.webp",
+     "preview": "beauty/beauty_dress_s.webp",
+     "label": "Party dress"
+    },
+    {
+     "id": "beauty_tshirt",
+     "file": "beauty/beauty_tshirt.webp",
+     "preview": "beauty/beauty_tshirt_s.webp",
+     "label": "T-shirt"
+    },
+    {
+     "id": "beauty_ring",
+     "file": "beauty/beauty_ring.webp",
+     "preview": "beauty/beauty_ring_s.webp",
+     "label": "Diamond ring"
+    },
+    {
+     "id": "beauty_pearls",
+     "file": "beauty/beauty_pearls.webp",
+     "preview": "beauty/beauty_pearls_s.webp",
+     "label": "Pearl necklace"
+    },
+    {
+     "id": "beauty_earrings",
+     "file": "beauty/beauty_earrings.webp",
+     "preview": "beauty/beauty_earrings_s.webp",
+     "label": "Earrings"
+    },
+    {
+     "id": "beauty_watch",
+     "file": "beauty/beauty_watch.webp",
+     "preview": "beauty/beauty_watch_s.webp",
+     "label": "Luxury watch"
+    },
+    {
+     "id": "beauty_face_mask",
+     "file": "beauty/beauty_face_mask.webp",
+     "preview": "beauty/beauty_face_mask_s.webp",
+     "label": "Spa face"
+    },
+    {
+     "id": "beauty_crown",
+     "file": "beauty/beauty_crown.webp",
+     "preview": "beauty/beauty_crown_s.webp",
+     "label": "Queen crown"
+    },
+    {
+     "id": "beauty_queen",
+     "file": "beauty/beauty_queen.webp",
+     "preview": "beauty/beauty_queen_s.webp",
+     "label": "Queen"
+    }
+   ]
+  },
+  {
+   "id": "sea",
+   "label": "Sea & wild animals",
+   "stickers": [
+    {
+     "id": "sea_fish",
+     "file": "sea/sea_fish.webp",
+     "preview": "sea/sea_fish_s.webp",
+     "label": "Clown fish"
+    },
+    {
+     "id": "sea_octopus",
+     "file": "sea/sea_octopus.webp",
+     "preview": "sea/sea_octopus_s.webp",
+     "label": "Happy octopus"
+    },
+    {
+     "id": "sea_jellyfish",
+     "file": "sea/sea_jellyfish.webp",
+     "preview": "sea/sea_jellyfish_s.webp",
+     "label": "Jellyfish"
+    },
+    {
+     "id": "sea_whale",
+     "file": "sea/sea_whale.webp",
+     "preview": "sea/sea_whale_s.webp",
+     "label": "Little whale"
+    },
+    {
+     "id": "sea_dolphin",
+     "file": "sea/sea_dolphin.webp",
+     "preview": "sea/sea_dolphin_s.webp",
+     "label": "Jumping dolphin"
+    },
+    {
+     "id": "sea_shark",
+     "file": "sea/sea_shark.webp",
+     "preview": "sea/sea_shark_s.webp",
+     "label": "Baby shark"
+    },
+    {
+     "id": "sea_turtle",
+     "file": "sea/sea_turtle.webp",
+     "preview": "sea/sea_turtle_s.webp",
+     "label": "Sea turtle"
+    },
+    {
+     "id": "sea_crab",
+     "file": "sea/sea_crab.webp",
+     "preview": "sea/sea_crab_s.webp",
+     "label": "Dancing crab"
+    },
+    {
+     "id": "sea_seahorse",
+     "file": "sea/sea_seahorse.webp",
+     "preview": "sea/sea_seahorse_s.webp",
+     "label": "Seahorse"
+    },
+    {
+     "id": "sea_pufferfish",
+     "file": "sea/sea_pufferfish.webp",
+     "preview": "sea/sea_pufferfish_s.webp",
+     "label": "Puffer fish"
+    },
+    {
+     "id": "sea_mermaid_tail",
+     "file": "sea/sea_mermaid_tail.webp",
+     "preview": "sea/sea_mermaid_tail_s.webp",
+     "label": "Mermaid tail"
+    },
+    {
+     "id": "wild_unicorn",
+     "file": "sea/wild_unicorn.webp",
+     "preview": "sea/wild_unicorn_s.webp",
+     "label": "Unicorn"
+    },
+    {
+     "id": "wild_dino",
+     "file": "sea/wild_dino.webp",
+     "preview": "sea/wild_dino_s.webp",
+     "label": "Baby dino"
+    },
+    {
+     "id": "wild_owl",
+     "file": "sea/wild_owl.webp",
+     "preview": "sea/wild_owl_s.webp",
+     "label": "Wise owl"
+    },
+    {
+     "id": "wild_monkey",
+     "file": "sea/wild_monkey.webp",
+     "preview": "sea/wild_monkey_s.webp",
+     "label": "Cheeky monkey"
+    },
+    {
+     "id": "wild_elephant",
+     "file": "sea/wild_elephant.webp",
+     "preview": "sea/wild_elephant_s.webp",
+     "label": "Baby elephant"
+    },
+    {
+     "id": "wild_giraffe",
+     "file": "sea/wild_giraffe.webp",
+     "preview": "sea/wild_giraffe_s.webp",
+     "label": "Giraffe"
+    },
+    {
+     "id": "wild_sloth",
+     "file": "sea/wild_sloth.webp",
+     "preview": "sea/wild_sloth_s.webp",
+     "label": "Sleepy sloth"
+    },
+    {
+     "id": "wild_hedgehog",
+     "file": "sea/wild_hedgehog.webp",
+     "preview": "sea/wild_hedgehog_s.webp",
+     "label": "Hedgehog"
+    },
+    {
+     "id": "wild_snail",
+     "file": "sea/wild_snail.webp",
+     "preview": "sea/wild_snail_s.webp",
+     "label": "Snail"
+    },
+    {
+     "id": "wild_lovebirds",
+     "file": "sea/wild_lovebirds.webp",
+     "preview": "sea/wild_lovebirds_s.webp",
+     "label": "Lovebirds"
+    },
+    {
+     "id": "wild_paw_heart",
+     "file": "sea/wild_paw_heart.webp",
+     "preview": "sea/wild_paw_heart_s.webp",
+     "label": "Paw heart"
     }
    ]
   },

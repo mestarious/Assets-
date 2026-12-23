@@ -1,5 +1,5 @@
 // Pieces shared by the social, icon, party and festival packs.
-import { F, GOLD, at, ci, ease, el, frac, fx, heart, lg, life, ln, map, p, rng, rr, seg, tx, w, cos, sin, max } from './lib.mjs';
+import { F, GOLD, at, ci, ease, el, frac, fx, heart, lg, life, ln, map, p, rng, rr, seg, tx, w, cos, sin, max, min } from './lib.mjs';
 
 export const sh = (o = .38) => F.shadow(11, 12, o);
 /** Centred art with a soft shadow. */
@@ -22,3 +22,12 @@ export const finger = (x, y, s, r = -12) => at(x, y, { s, r }, p('M-14 58L-46 14
 export const bow = (k, dark) => p('M0 0C-34 -70 -130 -70 -126 -8C-122 62 -34 52 0 8C34 52 122 62 126 -8C130 -70 34 -70 0 0Z', lg(k)) + p('M-20 0C-50 -20 -80 -24 -104 -10M20 0C50 -20 80 -24 104 -10', 'none', `stroke="${dark}" stroke-width="5" stroke-linecap="round" opacity=".5"`) + rr(0, 2, 44, 46, 18, dark);
 export const avatar = (r, bg, skin, hair, top) => ci(0, 0, r, lg(bg)) + el(0, r * .74, r * .58, r * .3, top) + ci(0, -r * .1, r * .36, skin) + p(`M${-r * .4} ${-r * .08}C${-r * .5} ${-r * .66} ${r * .5} ${-r * .66} ${r * .4} ${-r * .08}C${r * .2} ${-r * .32} ${-r * .1} ${-r * .28} ${-r * .4} ${-r * .08}Z`, hair);
 export { GOLD, max, seg };
+/** Soft 3D look for flat shapes, and a diagonal gradient. */
+export const puff = (d, ...x) => fx(F.puff(d, .8, .3), ...x), D = (k, a = 0, b = 0, e = 1, f = 1) => lg(k, a, b, e, f);
+export const STEEL = ['#ffffff', '#c9cfdd', '#7d869c', '#dfe4ef', '#8a92a8'], WOOD = ['#e3ab6e', '#b0703a', '#7a4520'];
+/** Eyelids closing once per loop: 1 open, .08 shut. */
+export const blink = (t, a = .6) => max(.08, 1 - click(t, a, .03));
+/** Small happy face. */
+export const kawaii = (t, x, y, s = 1, k = '#3a1c1c', gap = 34) => at(x, y, { s }, [-gap, gap].map(e => at(e, 0, { sy: blink(t) }, ci(0, 0, 11, k), ci(-3, -4, 4))), ln('M-12 9Q0 23 12 9', k, 5.5), [-gap - 20, gap + 20].map(e => el(e, 13, 12, 8, '#ff6f8d', 'opacity=".55"')));
+/** Twinkles at [x, y, size] points, spread over the loop. */
+export const glints = (t, pts, k = '#fff') => pts.map(([x, y, r], i) => { const q = max(0, w(t, i / pts.length)) ** 1.2; return q < .02 ? '' : at(x, y, { s: q, r: q * 25 }, p(`M0 ${-r}Q${r * .1} ${-r * .1} ${r} 0Q${r * .1} ${r * .1} 0 ${r}Q${-r * .1} ${r * .1} ${-r} 0Q${-r * .1} ${-r * .1} 0 ${-r}Z`, k)); }).join('');

@@ -10,7 +10,7 @@ import { packs, trending } from './packs.mjs';
 const { chromium } = createRequire(import.meta.url)('playwright');
 const FRAMES = 24;
 /** Lettering faces from planner/fonts (all SIL Open Font License). */
-const FONTS = { Pacifico: 'pacifico-400', Lobster: 'lobster-400', 'Great Vibes': 'great-vibes-400', Creepster: 'creepster-400', Bangers: 'bangers-400', Monoton: 'monoton-400', Limelight: 'limelight-400', Chewy: 'chewy-400', Righteous: 'righteous-400', 'Yeseva One': 'yeseva-one-400', 'Mountains of Christmas': 'mountains-of-christmas-700', Baloo: 'baloo-2-700' };
+const FONTS = { Pacifico: 'pacifico-400', Lobster: 'lobster-400', 'Great Vibes': 'great-vibes-400', Creepster: 'creepster-400', Bangers: 'bangers-400', Monoton: 'monoton-400', Limelight: 'limelight-400', Chewy: 'chewy-400', Righteous: 'righteous-400', 'Yeseva One': 'yeseva-one-400', 'Mountains of Christmas': 'mountains-of-christmas-700', Baloo: 'baloo-2-700', 'Press Start 2P': 'press-start-2p-400', 'Bebas Neue': 'bebas-neue-400', 'Permanent Marker': 'permanent-marker-400', Fredoka: 'fredoka-600', Orbitron: 'orbitron-700', 'Bowlby One': 'bowlby-one-400', 'Caveat Brush': 'caveat-brush-400', 'Kaushan Script': 'kaushan-script-400', Audiowide: 'audiowide-400', 'Abril Fatface': 'abril-fatface-400', Satisfy: 'satisfy-400', Rye: 'rye-400', 'Special Elite': 'special-elite-400', 'Cinzel Decorative': 'cinzel-decorative-700' };
 const faces = Object.entries(FONTS).map(([name, file]) => `@font-face{font-family:'${name}';src:url(data:font/woff2;base64,${readFileSync(new URL(`../../planner/fonts/${file}.woff2`, import.meta.url), 'base64')})}`).join('');
 const [out, ...only] = process.argv.slice(2);
 if (!out) throw new Error('usage: build.mjs <frames folder> [ids]');
