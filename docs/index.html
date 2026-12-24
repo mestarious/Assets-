@@ -54,8 +54,15 @@
   <a class="giant neon" href="#top" aria-label="Ozair, back to top">Ozair</a>
   <p class="subtitle">Entrepreneur &amp; Engineer</p>
   <p>Screens are the real apps, filled with sample data.</p>
+  <div class="counter" id="counter" aria-label="Visitor count"></div>
 </footer>
 <script src="apps.js"></script>
 <script src="main.js"></script>
+<script>
+fetch('https://api.counterapi.dev/v1/mestarious-apps/visits/up')
+  .then(r=>r.json())
+  .then(d=>{document.getElementById('counter').innerHTML='<b>'+(1100+(d.count||0)).toLocaleString()+'</b> visitors'})
+  .catch(()=>{});
+</script>
 </body>
 </html>

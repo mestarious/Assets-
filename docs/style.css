@@ -71,6 +71,7 @@ footer{background:var(--ink);color:#fff;padding:80px var(--pad) 40px;overflow:hi
 .neon{color:#00ffc8;text-shadow:0 0 10px #00ffc880,0 0 40px #00ffc840,0 0 80px #00ffc820}
 .subtitle{font-size:clamp(18px,2.4vw,32px);font-weight:500;letter-spacing:.18em;text-transform:uppercase;margin-top:8px;color:#ffffffcc}
 footer p{margin-top:28px}footer a{color:#00ffc8}.nojs{padding:60px var(--pad)}
+.counter{margin-top:40px;font-size:14px;color:#ffffff88;letter-spacing:.06em}.counter b{color:#00ffc8;font-weight:600}
 
 @media(max-width:899px){
   nav{font-size:14px}nav a{padding:0 9px}.mark{display:none}
