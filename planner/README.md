@@ -37,6 +37,10 @@ https://raw.githubusercontent.com/mestarious/Assets-/ccr-4d94eaae-mlnl01/<file>
   A picture with `over` has a word printed across it and is still in `blank`. A word with `hint`
   ("Tap to add a picture") goes once there is a picture. `room` is how much wider a word may grow.
 - `looks` are the outlines of what is tapped in a group, for colouring in just the star or the face.
+- `writing-fonts.json` lists the fonts people can pick for what they type, in groups. Each font comes in parts by
+  script (`range` is the CSS `unicode-range`) and in two weights; `arabic` ones also have the Urdu letters and `pashto`
+  ones the Pashto letters; `scale` is how much smaller to write a tall font. All are SIL OFL or Apache 2.0, with the
+  licence beside the font. Add one in `tools/build_writing_fonts.mjs`; never replace a file that is already there.
 - `fonts.json` lists the fonts of the printed words and `emoji.json` the stickers by group (`emoji/<code>.webp`).
 - Save what people write by field `id`, and never change an id once it is live.
 
