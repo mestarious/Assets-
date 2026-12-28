@@ -58,15 +58,78 @@
   <a class="giant neon" href="#top" aria-label="Ozair, back to top">Ozair</a>
   <p class="subtitle">Entrepreneur &amp; Engineer</p>
   <p>Screens are the real apps, filled with sample data.</p>
-  <div class="counter" id="counter" aria-label="Visitor count"></div>
+  <div class="counter" id="counter" aria-live="polite" title="Starting total: 1,150. New visits are counted at most once per browser per 24 hours when local storage is available.">Loading visitor count…</div>
 </footer>
 <script src="apps.js"></script>
 <script src="main.js"></script>
 <script>
-fetch('https://api.counterapi.dev/v1/mestarious-apps/visits/up')
-  .then(r=>r.json())
-  .then(d=>{document.getElementById('counter').innerHTML='<b>'+(1100+(d.count||0)).toLocaleString()+'</b> visitors'})
-  .catch(()=>{});
+(() => {
+  const counter = document.getElementById('counter');
+  const BASELINE = 1150; // Owner-supplied starting total, not measured by the new API.
+  const API = 'https://countapi.mileshilliard.com/api/v1';
+  const KEY = 'mestarious-assets-apps-visits-20261228-v2';
+  const STORAGE = 'mestarious:visitor-counter:v2';
+  const DAY = 24 * 60 * 60 * 1000;
+
+  function readState() {
+    try { return JSON.parse(localStorage.getItem(STORAGE) || '{}') || {}; }
+    catch { return {}; }
+  }
+
+  function saveState(state) {
+    try { localStorage.setItem(STORAGE, JSON.stringify(state)); }
+    catch { /* Private browsers may disable storage. */ }
+  }
+
+  function show(count, stale = false) {
+    const number = document.createElement('b');
+    number.textContent = (BASELINE + count).toLocaleString('en-US');
+    counter.replaceChildren(number, stale ? ' visits (last recorded)' : ' visits');
+  }
+
+  async function request(action) {
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 8000);
+    try {
+      const response = await fetch(API + '/' + action + '/' + KEY, {
+        cache: 'no-store', credentials: 'omit',
+        referrerPolicy: 'no-referrer', signal: controller.signal
+      });
+      if (!response.ok) throw new Error('Counter HTTP ' + response.status);
+      const data = await response.json();
+      if (typeof data.value !== 'number' &&
+          !(typeof data.value === 'string' && /^\d+$/.test(data.value))) {
+        throw new Error('Invalid counter response');
+      }
+      const count = Number(data.value);
+      if (!Number.isSafeInteger(count) || count < 0 || count > Number.MAX_SAFE_INTEGER - BASELINE) throw new Error('Invalid count');
+      return count;
+    } finally {
+      clearTimeout(timeout);
+    }
+  }
+
+  async function update() {
+    const state = readState();
+    const now = Date.now();
+    const alreadyCounted = Number.isFinite(state.lastVisit) && state.lastVisit <= now && now - state.lastVisit < DAY;
+    try {
+      const count = await request(alreadyCounted ? 'get' : 'hit');
+      saveState({ lastVisit: alreadyCounted ? state.lastVisit : now, count });
+      show(count);
+    } catch {
+      if (Number.isSafeInteger(state.count) && state.count >= 0 && state.count <= Number.MAX_SAFE_INTEGER - BASELINE) show(state.count, true);
+      else counter.textContent = 'Visitor count temporarily unavailable';
+    }
+  }
+
+  // Avoid simultaneous tabs counting the same browser twice where Web Locks is supported.
+  if (navigator.locks && navigator.locks.request) {
+    navigator.locks.request(STORAGE, update).catch(update);
+  } else {
+    update();
+  }
+})();
 </script>
 </body>
 </html>
