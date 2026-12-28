@@ -4,7 +4,7 @@ const DARK = '#111113', LIGHT = '#ffffff';
 const CHAPTERS = [
   { id: 'faith', title: 'Faith', text: 'Prayer, Quran and remembrance, built to work without a connection.', apps: [
     { id: 'muslim360', name: 'Muslim 360', on: 'Android, iOS', bg: '#12357e', ink: LIGHT, text: 'A daily companion for the whole deen, from Fajr to the last dhikr of the night.',
-      has: ['Prayer times, adhan and Qibla', 'Quran, hadith, azkar and 99 Names', 'Ramadan, Hajj, Umrah and zakat guides'] },
+      has: ['Prayer times, adhan and Qibla', 'Quran, hadith, azkar and 99 Names', 'Ramadan, Hajj, Umrah and zakat guides'], link: 'https://play.google.com/store/apps/details?id=com.muslim360.myapp' },
     { id: 'quran', name: 'Quran & Azan', on: 'Android, iOS', bg: '#0c6b40', ink: LIGHT, text: 'A focused Quran reader with prayer times that ring even when the app is closed.',
       has: ['Uthmani and IndoPak scripts with colour tajweed', 'Full adhans from Makkah, Madinah and Al-Aqsa', 'Khatm planner and memorisation tracker'] },
   ] },
