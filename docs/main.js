@@ -13,7 +13,7 @@ $('#chapters').innerHTML = CHAPTERS.map(c => `
     <div class="icons">${c.apps.map(a => `<a href="#${a.id}" aria-label="${a.name}">${icon(a)}</a>`).join('')}</div></div>
   <div class="track" style="--n:${c.apps.length}"><div class="stage">
     ${c.apps.map(a => `<article class="panel" id="${a.id}" ${colours(a)}><div class="inner">
-      <div class="copy">${icon(a)}<h3>${a.name}</h3><p>${a.text}</p><ul>${a.has.map(h => `<li>${h}</li>`).join('')}</ul><p class="on">${a.on}</p></div>
+      <div class="copy">${icon(a)}<h3>${a.name}</h3><p>${a.text}</p><ul>${a.has.map(h => `<li>${h}</li>`).join('')}</ul><p class="on">${a.on}</p>${a.link ? `<a class="dl" href="${a.link}" target="_blank" rel="noopener">Download on Google Play</a>` : ''}</div>
       <div class="phones">${shot(a, 2, 'b')}${shot(a, 3, 'c')}${shot(a, 1, 'a')}</div></div></article>`).join('')}
     <div class="rail">${c.apps.map(a => `<a href="#${a.id}" aria-label="${a.name}">${icon(a)}</a>`).join('')}</div>
   </div></div>

@@ -24,7 +24,7 @@ const CHAPTERS = [
   ] },
   { id: 'create', title: 'Create', text: 'Cut video, build posters, clean up sound, and play it all back.', apps: [
     { id: 'catcut', name: 'Catcut', on: 'Android, iOS in progress', bg: '#df150b', ink: LIGHT, text: 'A full timeline editor for video on your phone, exporting up to 4K.',
-      has: ['50 built-in transitions and 42 filters', 'Text, captions, stickers and keyframes', 'Green screen, stabilisation and speed ramps'] },
+      has: ['50 built-in transitions and 42 filters', 'Text, captions, stickers and keyframes', 'Green screen, stabilisation and speed ramps'], link: 'https://play.google.com/store/apps/details?id=com.catcut.videoeditor' },
     { id: 'video', name: 'Video Editor', on: 'Android, iOS', bg: '#f7c4d8', ink: DARK, text: 'Layered editing that stays on the device, with no account and no watermark.',
       has: ['Auto captions made on the phone', 'Music Match writes a track to fit your cuts', 'Masks, blending and chroma key'] },
     { id: 'photo', name: 'Photo Editor 360', on: 'Android, iOS', bg: '#19c3d3', ink: DARK, text: 'Posters and photo edits with type you can bend, tilt and light.',

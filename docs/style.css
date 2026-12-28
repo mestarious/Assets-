@@ -18,6 +18,11 @@ nav a:hover,nav a.here{color:var(--sun)}nav a:focus-visible{outline-offset:-4px}
 .lead{position:relative;z-index:2;width:min(46%,680px)}
 h1{font-size:clamp(50px,7.4vw,124px)}
 .lead p{font-size:clamp(18px,1.5vw,23px);max-width:30em;margin:28px 0 32px}
+.featured{display:flex;align-items:center;gap:14px;background:var(--ink);color:#fff;text-decoration:none;padding:14px 20px;border-radius:18px;margin-bottom:18px;max-width:360px;transition:transform .2s}
+.featured:hover{transform:translateY(-3px)}.featured img{width:52px;height:52px;border-radius:14px;flex:none}
+.featured b{display:block;font-size:17px;line-height:1.2}.featured span{font-size:14px;color:#ffffffaa}
+.dl{display:inline-block;background:#fff;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;padding:12px 22px;border-radius:12px;margin-top:14px;transition:transform .2s}
+.dl:hover{transform:translateY(-3px)}.dl:active{transform:none}
 .btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;padding:16px 26px;border-radius:14px;transition:transform .2s}
 .btn:hover{transform:translateY(-3px)}.btn:active{transform:none}
 .wall{position:absolute;z-index:1;left:51%;top:-32%;width:max(62vw,760px);display:grid;grid-template-columns:repeat(4,1fr);gap:22px;transform:rotate(12deg)}
