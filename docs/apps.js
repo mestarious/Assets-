@@ -40,7 +40,7 @@ const CHAPTERS = [
   ] },
   { id: 'work', title: 'Work', text: 'Drawings, documents and calculations, on site or on the move.', apps: [
     { id: 'engineer', name: 'Engineer 360', on: 'Android', bg: '#ffc400', ink: DARK, text: 'Civil, electrical and mechanical calculations that work with no signal on site.',
-      has: ['More than 450 calculators with diagrams', 'Bill of quantities and site diary', 'DWG viewer and PDF tools inside'] },
+      has: ['More than 450 calculators with diagrams', 'Bill of quantities and site diary', 'DWG viewer and PDF tools inside'], link: 'https://play.google.com/store/apps/details?id=com.civilconstruction.estimator' },
     { id: 'dwg', name: 'DWG Free View', on: 'Android', bg: '#bb0f2a', ink: LIGHT, text: 'Open a CAD drawing on your phone, measure it and mark it up.',
       has: ['Reads DWG and DXF files', 'Snapped distance, area and angle', 'Layers, notes and revision clouds'] },
     { id: 'pdf', name: 'PDF Desk', on: 'Android', bg: '#d9d6ff', ink: DARK, text: 'PDF, Word, Excel, PowerPoint and text files, all opened in one offline app.',
