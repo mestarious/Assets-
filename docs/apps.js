@@ -6,11 +6,11 @@ const CHAPTERS = [
     { id: 'muslim360', name: 'Muslim 360', on: 'Android, iOS', bg: '#12357e', ink: LIGHT, text: 'A daily companion for the whole deen, from Fajr to the last dhikr of the night.',
       has: ['Prayer times, adhan and Qibla', 'Quran, hadith, azkar and 99 Names', 'Ramadan, Hajj, Umrah and zakat guides'], link: 'https://play.google.com/store/apps/details?id=com.muslim360.myapp' },
     { id: 'quran', name: 'Quran & Azan', on: 'Android, iOS', bg: '#0c6b40', ink: LIGHT, text: 'A focused Quran reader with prayer times that ring even when the app is closed.',
-      has: ['Uthmani and IndoPak scripts with colour tajweed', 'Full adhans from Makkah, Madinah and Al-Aqsa', 'Khatm planner and memorisation tracker'] },
+      has: ['Uthmani and IndoPak scripts with colour tajweed', 'Full adhans from Makkah, Madinah and Al-Aqsa', 'Khatm planner and memorisation tracker'], link: 'https://play.google.com/store/apps/details?id=com.quranandazan.app' },
   ] },
   { id: 'habits', title: 'Habits', text: 'Wake up, move, focus, put the phone down, sleep, write about it.', apps: [
     { id: 'discipline', name: 'Discipline 360', on: 'Android', bg: '#d90b0b', ink: LIGHT, text: 'You against your lazy self, scored every day. Miss one of the three and the lazy self wins.',
-      has: ['Alarms you can only stop by finishing a mission', 'Step goal, focus timer and journal', 'Blocks the apps that waste your time'] },
+      has: ['Alarms you can only stop by finishing a mission', 'Step goal, focus timer and journal', 'Blocks the apps that waste your time'], link: 'https://play.google.com/store/apps/details?id=com.discipline360.app' },
     { id: 'wealth', name: 'Wealth Discipline 360', on: 'Android, iOS', bg: '#bfe8d4', ink: DARK, text: 'Wake on time, do the One Thing, make one money move, close the day.',
       has: ['Daily score and a 66-day path', 'Pay yourself first, with a savings record', 'Private: no account and no internet permission'] },
     { id: 'doomscroll', name: 'Stop Doomscroll', on: 'Android', bg: '#2450f5', ink: LIGHT, text: 'Set a daily attention budget. Reach for a feed and the app makes you pause first.',
